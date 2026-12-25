@@ -1,0 +1,277 @@
+{
+  "combined": 75444,
+  "zh": 0,
+  "extract_only": 172,
+  "nsor": {
+    "scans": {
+      "utf16": [
+        [
+          "0x20c3c4",
+          "ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでと"
+        ],
+        [
+          "0x20c480",
+          "ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデト"
+        ],
+        [
+          "0x22ad82",
+          "脆そ脆カ脆ロ脆"
+        ]
+      ],
+      "cp932": [],
+      "utf8_runs": []
+    },
+    "noncanonical_s2u": 379,
+    "noncanonical_u2s": 0,
+    "debug": 3,
+    "locked": 21,
+    "by_source": {
+      "event_script": 40302,
+      "tablepack": 8935,
+      "tutorial": 565,
+      "eboot": 917,
+      "trophy": 70
+    }
+  },
+  "nsoa": {
+    "scans": {
+      "utf16": [
+        [
+          "0x1bf20e",
+          "灡ば猺癡づ琱楲瀮杮"
+        ],
+        [
+          "0x1e0332",
+          "ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでと"
+        ],
+        [
+          "0x1e03ee",
+          "ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデト"
+        ],
+        [
+          "0x20a88e",
+          "ゅ脍ィ脍チ脍"
+        ]
+      ],
+      "cp932": [],
+      "utf8_runs": [
+        [
+          "0x1de877",
+          "プロジェク"
+        ],
+        [
+          "0x1de895",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1de8b0",
+          "・剣"
+        ],
+        [
+          "0x1de8bf",
+          "異邦人"
+        ],
+        [
+          "0x1de9a7",
+          "プロジェク"
+        ],
+        [
+          "0x1de9c5",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1de9e0",
+          "・剣"
+        ],
+        [
+          "0x1de9ef",
+          "異邦人"
+        ],
+        [
+          "0x1debbf",
+          "プロジェク"
+        ],
+        [
+          "0x1debdd",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1debf8",
+          "・剣"
+        ],
+        [
+          "0x1dec07",
+          "異邦人"
+        ],
+        [
+          "0x1ded93",
+          "プロジェク"
+        ],
+        [
+          "0x1dedb1",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1dedcc",
+          "・剣"
+        ],
+        [
+          "0x1deddb",
+          "異邦人"
+        ],
+        [
+          "0x1df4df",
+          "プロジェク"
+        ],
+        [
+          "0x1df4fd",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1df518",
+          "・剣"
+        ],
+        [
+          "0x1df527",
+          "異邦人"
+        ],
+        [
+          "0x1df64b",
+          "プロジェク"
+        ],
+        [
+          "0x1df669",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1df684",
+          "・剣"
+        ],
+        [
+          "0x1df693",
+          "異邦人"
+        ],
+        [
+          "0x1df6f7",
+          "プロジェク"
+        ],
+        [
+          "0x1df715",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1df730",
+          "・剣"
+        ],
+        [
+          "0x1df73f",
+          "異邦人"
+        ],
+        [
+          "0x1df7f3",
+          "プロジェク"
+        ],
+        [
+          "0x1df811",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1df82c",
+          "・剣"
+        ],
+        [
+          "0x1df83b",
+          "異邦人"
+        ],
+        [
+          "0x1df9c7",
+          "プロジェク"
+        ],
+        [
+          "0x1df9e5",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1dfa00",
+          "・剣"
+        ],
+        [
+          "0x1dfa0f",
+          "異邦人"
+        ],
+        [
+          "0x1ef7bf",
+          "プロジェク"
+        ],
+        [
+          "0x1ef7dd",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1ef7f8",
+          "・剣"
+        ],
+        [
+          "0x1ef807",
+          "異邦人"
+        ],
+        [
+          "0x1ef85f",
+          "プロジェク"
+        ],
+        [
+          "0x1ef87d",
+          "異邦人シリーズ"
+        ],
+        [
+          "0x1ef898",
+          "・剣"
+        ],
+        [
+          "0x1ef8a7",
+          "異邦人"
+        ]
+      ]
+    },
+    "noncanonical_s2u": 379,
+    "noncanonical_u2s": 0,
+    "debug": 28,
+    "locked": 28,
+    "by_source": {
+      "event_script": 17861,
+      "tablepack": 4661,
+      "tutorial": 687,
+      "eboot": 1344,
+      "trophy": 100
+    }
+  },
+  "standalone_exe": {
+    "bundle": 1344,
+    "original": 1322,
+    "matched": 1322,
+    "same_offset": 0,
+    "only_bundle": [
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Battle\\BackGround\\BattleBG.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Battle\\Encount\\CallEncount.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\ChrData\\ChrMake\\chrMakeData.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\ChrData\\Portrait\\portrait.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\effect\\effect.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\effect\\encBloodDraw.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Event\\Execute\\CEvent.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Event\\NPC\\drawNpc.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Event\\Riddle\\CRiddle.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\GDI\\Fade.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\help\\helpMain.cpp",
+      "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Platform\\Vita\\execSaveLoadVita.cpp"
+    ]
+  },
+  "switch_not_used": {
+    "01_eventtext_jp": 609,
+    "02_tablepack_jp": 7,
+    "03_tutorial_jp": 7,
+    "04_main_exe_ui_jp": 240,
+    "05_readme_jp": 33
+  },
+  "unmatched_event_speaker_name_hits": 542,
+  "b131": 32
+}

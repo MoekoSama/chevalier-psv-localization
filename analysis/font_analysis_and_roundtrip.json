@@ -1,0 +1,129 @@
+{
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "ttf_source": "C:\\Windows\\Fonts\\msyh.ttc",
+  "games": {
+    "nsor": {
+      "game": "nsor",
+      "title_jp": "蒼き翼のシュバリエ",
+      "exf1_identity_roundtrip": "PASS",
+      "tbl_identity_roundtrip": "PASS",
+      "ttf_source": "C:\\Windows\\Fonts\\msyh.ttc",
+      "gb2312_and_punct_target": 6792,
+      "cp932_verified_slots": 3403,
+      "newly_allocated_slots": 3389,
+      "reclaimed_unused_ibm_slots": 9,
+      "u2s_asymmetric_entries": 0,
+      "s2u_compat_aliases": 377,
+      "verified_utf8_corpus_chars": 1299,
+      "coverage_percent": 100.0,
+      "fonts": {
+        "fontdata_fontdata01.exp": {
+          "cell": [
+            30,
+            30
+          ],
+          "half_w": 15,
+          "orig_bytes": 5742628,
+          "rebuilt_bytes": 8588780,
+          "orig_glyphs": 7809,
+          "rebuilt_glyphs": 11189,
+          "unified_cjk_glyphs": 6767,
+          "output_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\fontdata_fontdata01.exp"
+        },
+        "fontdata_fontdata02.exp": {
+          "cell": [
+            20,
+            20
+          ],
+          "half_w": 10,
+          "orig_bytes": 2617363,
+          "rebuilt_bytes": 3937108,
+          "orig_glyphs": 7809,
+          "rebuilt_glyphs": 11189,
+          "unified_cjk_glyphs": 6767,
+          "output_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\fontdata_fontdata02.exp"
+        }
+      },
+      "tables": {
+        "table_sjis2uni.tbl": {
+          "orig_pairs": 11529,
+          "rebuilt_pairs": 11219,
+          "path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\table_sjis2uni.tbl"
+        },
+        "table_uni2sjis.tbl": {
+          "orig_pairs": 11529,
+          "rebuilt_pairs": 10842,
+          "path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\table_uni2sjis.tbl"
+        }
+      },
+      "charmap_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\custom_charmap.json",
+      "previews": [
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\preview_original_glyphs.png",
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\preview_chinese_glyphs_fontdata01.png",
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsor\\preview_chinese_glyphs_fontdata02.png"
+      ]
+    },
+    "nsoa": {
+      "game": "nsoa",
+      "title_jp": "新釈・剣の街の異邦人",
+      "exf1_identity_roundtrip": "PASS",
+      "tbl_identity_roundtrip": "PASS",
+      "ttf_source": "C:\\Windows\\Fonts\\msyh.ttc",
+      "gb2312_and_punct_target": 6792,
+      "cp932_verified_slots": 3403,
+      "newly_allocated_slots": 3389,
+      "reclaimed_unused_ibm_slots": 9,
+      "u2s_asymmetric_entries": 0,
+      "s2u_compat_aliases": 377,
+      "verified_utf8_corpus_chars": 1391,
+      "coverage_percent": 100.0,
+      "fonts": {
+        "fontdata_fontdata01.exp": {
+          "cell": [
+            32,
+            32
+          ],
+          "half_w": 22,
+          "orig_bytes": 6751153,
+          "rebuilt_bytes": 10014634,
+          "orig_glyphs": 7788,
+          "rebuilt_glyphs": 11168,
+          "unified_cjk_glyphs": 6767,
+          "output_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\fontdata_fontdata01.exp"
+        },
+        "fontdata_fontdata02.exp": {
+          "cell": [
+            24,
+            24
+          ],
+          "half_w": 17,
+          "orig_bytes": 3894072,
+          "rebuilt_bytes": 5623897,
+          "orig_glyphs": 7809,
+          "rebuilt_glyphs": 11189,
+          "unified_cjk_glyphs": 6767,
+          "output_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\fontdata_fontdata02.exp"
+        }
+      },
+      "tables": {
+        "table_sjis2uni.tbl": {
+          "orig_pairs": 11529,
+          "rebuilt_pairs": 11219,
+          "path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\table_sjis2uni.tbl"
+        },
+        "table_uni2sjis.tbl": {
+          "orig_pairs": 11529,
+          "rebuilt_pairs": 10842,
+          "path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\table_uni2sjis.tbl"
+        }
+      },
+      "charmap_path": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\custom_charmap.json",
+      "previews": [
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\preview_original_glyphs.png",
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\preview_chinese_glyphs_fontdata01.png",
+        "E:\\Gemini\\pcsg01281-chevalier\\outputs\\font_demo\\nsoa\\preview_chinese_glyphs_fontdata02.png"
+      ]
+    }
+  }
+}

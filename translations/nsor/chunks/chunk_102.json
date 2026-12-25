@@ -1,0 +1,7077 @@
+[
+  {
+    "id": "nsor/eboot/0698_2056f0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敏捷性 ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 10,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1b43e6ed02a3b623",
+    "meta": {
+      "file_offset": "0x2056F0",
+      "orig_bytes": 10,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0699_2056fc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "運 ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 4,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "0436035199d35fa9",
+    "meta": {
+      "file_offset": "0x2056FC",
+      "orig_bytes": 4,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0700_205704",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "最大ＨＰ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "6fa6fa4a62bb7ae3",
+    "meta": {
+      "file_offset": "0x205704",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0701_205714",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "最大ＭＰ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "640eb5588ce32a2c",
+    "meta": {
+      "file_offset": "0x205714",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0702_205724",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "経験値",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 9,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "6ab86fa3b08bda82",
+    "meta": {
+      "file_offset": "0x205724",
+      "orig_bytes": 9,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0703_205730",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "円卓の生徒\n　　　　　―闇を打ち払いし者たち",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 64,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "891b4fe20d482fcb",
+    "meta": {
+      "file_offset": "0x205730",
+      "orig_bytes": 64,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0704_205774",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒から騎士へ。\n　\nアルダに光を取り戻した彼らは、\n名実共に『円卓の騎士』となった。\n　\nそしてその後も、\n世界に多く貢献したと伝えられる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 201,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "b96a6ee530979fb2",
+    "meta": {
+      "file_offset": "0x205774",
+      "orig_bytes": 201,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0705_205840",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "　　　　　円卓の絆と、　　　　　\n　\n　　　それぞれの思いを胸に。　　\n　\n　　　　それぞれの道を――　　　",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 154,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "c26d9eba591198c3",
+    "meta": {
+      "file_offset": "0x205840",
+      "orig_bytes": 154,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0706_2058dc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊先生名＊>・ランドライト\n　　　　　　　　　―物語を紡ぐ者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 87,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "163f8e0026b122d7",
+    "meta": {
+      "file_offset": "0x2058DC",
+      "orig_bytes": 87,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0707_205934",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "王国の復興の後、\n<＊先生名＊>の姿もまた、\n歴史から消えている。\n　\n王女と密会している。\n　\n妖精や人形と旅をする姿を見た。\n　\nエルフの里で余生を\n過ごしている。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 230,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "07f2164dbaa17bee",
+    "meta": {
+      "file_offset": "0x205934",
+      "orig_bytes": 230,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0708_205a1c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "噂は絶えなかったが、\n真実を知る者は一人しかいない。\n　\nそう、それは自身である者。\n　\nその中にこそ、\n　　　　　　あるべきなのだから。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 195,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "4cdd5c4b0d9facbc",
+    "meta": {
+      "file_offset": "0x205A1C",
+      "orig_bytes": 195,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0709_205ae0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊サウル＊>・ハイフィールド\n　　　　　―心優しき円卓の継承者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 90,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "ab8fb075dba4c509",
+    "meta": {
+      "file_offset": "0x205AE0",
+      "orig_bytes": 90,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0710_205b3c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "父の遺志を継ぎ王国の騎士に。\n　\n戦乱となれば進んで先頭に立ち、\n命を顧みず弱きを救った。\n　\n名誉の負傷で戦場を退いた後も、\n彼は多くの騎士を育て\n「円卓の教え」を伝えた。\n　\n彼の周囲はいつも、彼を慕う多くの\n生徒の声で満たされていたという。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 349,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "394873b6cc5a3492",
+    "meta": {
+      "file_offset": "0x205B3C",
+      "orig_bytes": 349,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0711_205c9c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊エルサ＊>・アーレンティール\n　　　　　　　　―魔を統べる聖者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 93,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "bfacf91369be2a69",
+    "meta": {
+      "file_offset": "0x205C9C",
+      "orig_bytes": 93,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0712_205cfc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "偉大な騎士と賢者、\nその血を受け継ぐ者。\nそして、エルフの長となる者。\n　\nその者には大きな使命があった。\n　\n魔力は光も闇も等しく育てる。\nそして卑しき魔力は、\n闇を再び呼び覚ます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 260,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "60f6d5475e379f16",
+    "meta": {
+      "file_offset": "0x205CFC",
+      "orig_bytes": 260,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0713_205e04",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "彼女は魔を見張る灯台となり、\nこれからも世界を\n照らしていくだろう。\n　\n母の魂と父との誓いを胸に。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 142,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "9ef5529ef1a85b5e",
+    "meta": {
+      "file_offset": "0x205E04",
+      "orig_bytes": 142,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0714_205e94",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊ロロン＊>\n　　　　　　―病と闘う小さき天使",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "22997a139acc7c7d",
+    "meta": {
+      "file_offset": "0x205E94",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0715_205ed8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "闇の傷跡として、\n大地に残された風土病。\n　\n彼女は癒しの力をもって、\nどんな病とも闘った。\n　\n病があれば大陸のどこへでも赴き、\nたとえ患者が闇の住人であっても、\n分け隔てなく。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 254,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "e56e5934118490b6",
+    "meta": {
+      "file_offset": "0x205ED8",
+      "orig_bytes": 254,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0716_205fd8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "晩年、フェニックス医療基金が\n設立された後も、彼女は第一線で\n病と闘ったといわれる。\n　\nリトルマザーと謳われる\n　　　　　　　　　　その日まで。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 209,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "303d19e9ea93179e",
+    "meta": {
+      "file_offset": "0x205FD8",
+      "orig_bytes": 209,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0717_2060ac",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊ルーミ＊>・Ｃ・グロムバルク\n　　　―聡明にして公平無私の女王",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 93,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "0c606bce9c06efda",
+    "meta": {
+      "file_offset": "0x2060AC",
+      "orig_bytes": 93,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0718_20610c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "光の加護の元、\n大国の女王となった<＊ルーミ＊>。\n　\n後の歴史は、彼女の時代の統治を\n高く評価している。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 147,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "230102ce03d8c69b",
+    "meta": {
+      "file_offset": "0x20610C",
+      "orig_bytes": 147,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0719_2061a0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "特に女王制から議会制による\n民主統治への移行。\n　\nそして運河によって砂漠を\n穀倉地へと変えた手腕。\n　\nまたエルフを信じ、\nその知恵を活かした点は、\n賞賛をもって語られている。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 251,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "a0337149fed49662",
+    "meta": {
+      "file_offset": "0x2061A0",
+      "orig_bytes": 251,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0720_20629c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "しかし歴史書に、彼女の私生活を\n記す行はほとんどない。\n　\n後に女王を退いた彼女は、\n短い言葉を残している。\n　\n「我が身は女王だったが、\n　　心はいつも円卓と共にあった」",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 244,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "e1ae19a6d90cf5d4",
+    "meta": {
+      "file_offset": "0x20629C",
+      "orig_bytes": 244,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0721_206394",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊バーゴ＊>・フィンブルタール\n　　　　　　　　　―航海時代の父",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 93,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "bb63bfe010bf4ac9",
+    "meta": {
+      "file_offset": "0x206394",
+      "orig_bytes": 93,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0722_2063f4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "大海を渡る！\n　\nそれが怖れをもって\n語られた時代は、\n一人の男によって幕を閉じた。\n　\n水や海獣に臆さない\nそのドワーフは、\n海運ギルド『バスクル』を統べ、\n互いを知らない大陸の\n架け橋となった。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 277,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "a6cb3350934266c3",
+    "meta": {
+      "file_offset": "0x2063F4",
+      "orig_bytes": 277,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0723_20650c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "それから時は流れ―\n　\n今も世界中の船には、\n航海の無事を祈る\n同じ言葉が刻まれている。\n　\n『光の加護を受けし船』",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 162,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "7e6d69ed4cc6a983",
+    "meta": {
+      "file_offset": "0x20650C",
+      "orig_bytes": 162,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0724_2065b0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊ミンツ＊>・フェアグリン\n　　　　　　　―学問を照らす太陽",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 87,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "318653ab7a87e4a9",
+    "meta": {
+      "file_offset": "0x2065B0",
+      "orig_bytes": 87,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0725_206608",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "王女は彼に言った。\n　\n王都に学問の殿堂を\n築いて欲しいと。\n　\n彼が持つエルフの知恵は、\n王国の復興と発展を促進し、\n学問の歴史を１００年\n早めたともいわれる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 227,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "4dd77d57c9db3148",
+    "meta": {
+      "file_offset": "0x206608",
+      "orig_bytes": 227,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0726_2066ec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ゆえに彼は天才と\n呼ばれる事も多かったが、\nその度にそれを否定したという。\n　\nエルフの寿命は長い。\nだからその分、\n知識も経験も多い。\n　\nそして、良き友たちと\n出会うチャンスも多い、と。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 267,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "0eaa966b3480693a",
+    "meta": {
+      "file_offset": "0x2066EC",
+      "orig_bytes": 267,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0727_2067f8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊ポポログ＊>\n　　　―世界で一番大きい家族の長",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "c49aa5e845f71f2a",
+    "meta": {
+      "file_offset": "0x2067F8",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0728_206840",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "闇が倒れた後、彼は冒険家として\n名を馳せ、加えて行商ギルドに\nよって大きな富をつかんだ。\n　\nだが「家族」という願いが、\n誰の胸にもあると知った時、\n彼は使命を感じずには\nいられなかったという。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 277,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "dbdbc4c86c225153",
+    "meta": {
+      "file_offset": "0x206840",
+      "orig_bytes": 277,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0729_206958",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "そうして、彼の私財は\n大陸中の孤児を家族に\nするためのものとなった。\n　\nその孤児院は、\n空を飛ぶ美しい城。\n　\n名を『ロンドエール』という。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 199,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "a3ecedbee06f29c9",
+    "meta": {
+      "file_offset": "0x206958",
+      "orig_bytes": 199,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0730_206a20",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊マイ＊>・セーリュー\n　　　　　　　　　　―女王の懐刀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 81,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "c44fcff61b53d582",
+    "meta": {
+      "file_offset": "0x206A20",
+      "orig_bytes": 81,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0731_206a74",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "私は騎士の長に過ぎない。\n主君とは導く民を持つ者。\n　\n<＊先生名＊>の言葉に彼女は\n真に仕えるべき存在に気づいた。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 162,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "924cad1dabbc60b1",
+    "meta": {
+      "file_offset": "0x206A74",
+      "orig_bytes": 162,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0732_206b18",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "その後王国にも\n幾度か戦乱が起き、女王の命が\n脅かされる場面もあった。\n　\nそんな折、彼女は真っ先に\nその身を挺した。\n　\nかつて自分にそうした\n　　　　　<＊先生名＊>のように。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 250,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "25cd72e293ebf99d",
+    "meta": {
+      "file_offset": "0x206B18",
+      "orig_bytes": 250,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0733_206c14",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊チュップ＊>\n　　　　　　　　―大地を癒す妖精",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "9cde818c65cc4ad2",
+    "meta": {
+      "file_offset": "0x206C14",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0734_206c5c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "光が照らし、すべての生命が\n自らの意思で生きられる時代。\n　\nしかしこれまで、\n闇の支配は長かった。\n　\nその後遺症は今も\n大地や命を蝕んでいる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 205,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "b786b5e93079944a",
+    "meta": {
+      "file_offset": "0x206C5C",
+      "orig_bytes": 205,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0735_206d2c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "彼女は竜の力をもって\n闇を浄化するため、\n今もこの世界に小さな身体を\n羽ばたかせている。\n　\n<＊先生名＊>と共にいたい、\n　　その想いを大切に育てながら。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 218,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "c3bca2900b18f2d1",
+    "meta": {
+      "file_offset": "0x206D2C",
+      "orig_bytes": 218,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0736_206e08",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊マァリン＊>\n　　　　　　　―眠りにつく不死鳥",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "0a7511e60bd9cc8a",
+    "meta": {
+      "file_offset": "0x206E08",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0737_206e50",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "光が闇に勝利してしばらくの後、\n彼女を見た者はいない。\n　\n光の城より、\nいつ、どこへ去ったのか。\n　\nそれを知る者はいない。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 177,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "64c8ab9ad1dd16e8",
+    "meta": {
+      "file_offset": "0x206E50",
+      "orig_bytes": 177,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0738_206f04",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "古の言い伝えには、こうある。\n　\n“闇が失せる時、\n　　　　　　　光もまた姿を失う”\n　\n言い伝えはこう続く。\n　\n“光も闇も心に住まう”と。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 199,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "f7c77fc4f09e974c",
+    "meta": {
+      "file_offset": "0x206F04",
+      "orig_bytes": 199,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0739_206fcc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "フューミ渓谷",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "f0f1012eeac9fbbe",
+    "meta": {
+      "file_offset": "0x206FCC",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0740_206fe0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "モルロック",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 15,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "44602669a5dcc03e",
+    "meta": {
+      "file_offset": "0x206FE0",
+      "orig_bytes": 15,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0741_206ff0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "イーンシリン",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "bdefc48ed5e5f839",
+    "meta": {
+      "file_offset": "0x206FF0",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0742_207004",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "エセルガルド",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e4c48d9b3e6a64ea",
+    "meta": {
+      "file_offset": "0x207004",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0743_207018",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "バルハール大坑道",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 24,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "9f998541ca674fa5",
+    "meta": {
+      "file_offset": "0x207018",
+      "orig_bytes": 24,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0744_207034",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "エスリンの神殿",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 21,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "0c1e38a07b64f43b",
+    "meta": {
+      "file_offset": "0x207034",
+      "orig_bytes": 21,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0745_20704c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "死霊の道",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "01d20bfab0ba54d9",
+    "meta": {
+      "file_offset": "0x20704C",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0746_20705c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ドレイゴオル",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d14b05f48d5d1acb",
+    "meta": {
+      "file_offset": "0x20705C",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0747_207070",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "鏡の迷宮",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "16f8132198ac1b4d",
+    "meta": {
+      "file_offset": "0x207070",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0748_207080",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "冥府の城",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "df6a4a118da9942e",
+    "meta": {
+      "file_offset": "0x207080",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0749_207090",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "神の座",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 9,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3e37866c65664589",
+    "meta": {
+      "file_offset": "0x207090",
+      "orig_bytes": 9,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0750_20709c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "現在よりも新しいバージョンで作成されたセーブデータ\nです。セーブデータをロードするためには、アプリケー\nションを最新バージョンにアップデートしてください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 227,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "3abb7e8832237d75",
+    "meta": {
+      "file_offset": "0x20709C",
+      "orig_bytes": 227,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0751_207180",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "セーブデータに含まれる追加コンテンツと\nインストール済みのコンテンツが一致しないため、\nこのセーブデータは使用できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 179,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "490759cea2358830",
+    "meta": {
+      "file_offset": "0x207180",
+      "orig_bytes": 179,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0752_207234",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "以前に適用した追加コンテンツを\n全て再ダウンロードしてください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 94,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "496618d8678fa34b",
+    "meta": {
+      "file_offset": "0x207234",
+      "orig_bytes": 94,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0753_207294",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "このセーブデータは体験版で使用できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3da5c800121d8694",
+    "meta": {
+      "file_offset": "0x207294",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0754_2072d4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ＮＧをクリアしました。\nここまでのプレイをセーブしますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 85,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "b8a7ee34ba081618",
+    "meta": {
+      "file_offset": "0x2072D4",
+      "orig_bytes": 85,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0755_20732c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "\nクリアセーブデータ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 28,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "df053ec7fc1654f4",
+    "meta": {
+      "file_offset": "0x20732C",
+      "orig_bytes": 28,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0756_207350",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "破損したシステムデータを読み込みました。\n環境設定を初期化します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 97,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "267f026ebc3bc9f2",
+    "meta": {
+      "file_offset": "0x207350",
+      "orig_bytes": 97,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0757_2073b4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "システムデータの保存中です。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e9bee381c4547214",
+    "meta": {
+      "file_offset": "0x2073B4",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0758_2073e0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "システムデータを保存しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "9f4bad032ab763f6",
+    "meta": {
+      "file_offset": "0x2073E0",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0759_20743c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "友好的なモンスターと会話します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "34ed6cbc1e889a31",
+    "meta": {
+      "file_offset": "0x20743C",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0760_207470",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "友好的なモンスターにアイテムを使います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 60,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "676761dff074ee9f",
+    "meta": {
+      "file_offset": "0x207470",
+      "orig_bytes": 60,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0761_2074b0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "この場から立ち去ります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8ba228cdb4a12caf",
+    "meta": {
+      "file_offset": "0x2074B0",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0762_2074d8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "自分と生徒たちの情報を確認します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7ed08568f31dae33",
+    "meta": {
+      "file_offset": "0x2074D8",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0763_20750c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "現在いる場所を調べます。《便利な操作：迷宮移動中に〇ボタン》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 90,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7e3ab77fba20ddb7",
+    "meta": {
+      "file_offset": "0x20750C",
+      "orig_bytes": 90,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0764_207568",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "作戦や課題の内容、進行状況を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "5ca83d842004ca0d",
+    "meta": {
+      "file_offset": "0x207568",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0765_2075a8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "円卓の生徒の経験した様々な情報を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a2beebcf0754146d",
+    "meta": {
+      "file_offset": "0x2075A8",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0766_2075f0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "セーブやロード、ゲーム内環境設定の変更が行えます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 75,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "4ed7ac750f85503c",
+    "meta": {
+      "file_offset": "0x2075F0",
+      "orig_bytes": 75,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0767_20763c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "迷宮の地図を見ます。《便利な操作：迷宮移動中に□ボタン》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 84,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "53a5373eac435c88",
+    "meta": {
+      "file_offset": "0x20763C",
+      "orig_bytes": 84,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0768_207694",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルを使用してアイテムの呪いを解きます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "da6b2b7f60548c80",
+    "meta": {
+      "file_offset": "0x207694",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0769_2076d4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "現在のデータを保存します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "bdace119d681fb75",
+    "meta": {
+      "file_offset": "0x2076D4",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0770_2076fc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "セーブデータをロードします。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d2e6bda1fa85fdca",
+    "meta": {
+      "file_offset": "0x2076FC",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0771_207728",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "タイトル画面に戻ります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "76e36bd4c9b1edb9",
+    "meta": {
+      "file_offset": "0x207728",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0772_207750",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ゲーム内の環境設定を変更できます。設定を変更後にＯＫを選ぶと有効になります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 114,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "65eeb0ad4d8cc361",
+    "meta": {
+      "file_offset": "0x207750",
+      "orig_bytes": 114,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0773_2077c4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "メンバーを決定して迷宮へ向かいます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1b133ddf0127146f",
+    "meta": {
+      "file_offset": "0x2077C4",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0774_2077fc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "村の取引所を訪ねます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7a90b092b1a67a57",
+    "meta": {
+      "file_offset": "0x2077FC",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0775_207820",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "村長であるボーノンの家を訪れます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "48ffc394a279cd4c",
+    "meta": {
+      "file_offset": "0x207820",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0776_207854",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "エルフの交易所を訪ねます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d4beaada9b6c16db",
+    "meta": {
+      "file_offset": "0x207854",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0777_20787c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "エルフの長のいる大樹の館を訪れます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "9713c24a89c342e5",
+    "meta": {
+      "file_offset": "0x20787C",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0778_2078b4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "付近を往来する行商人を訪ねます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "2966df4cb5e0fa8c",
+    "meta": {
+      "file_offset": "0x2078B4",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0779_2078e8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ピロスの待つ正門前を訪れます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "b362f848f8de6da6",
+    "meta": {
+      "file_offset": "0x2078E8",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0780_207918",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ドワーフの商店を訪ねます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "b837061b811dfd1c",
+    "meta": {
+      "file_offset": "0x207918",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0781_207940",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "一族の長、ギルバロを訪れます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "18b3513133bb2d65",
+    "meta": {
+      "file_offset": "0x207940",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0782_207970",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "街の商店を訪ねます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d63f99a44f7f7e1f",
+    "meta": {
+      "file_offset": "0x207970",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0783_207990",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "グロムバルク王宮を訪れます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "0defb4bd0e893f4d",
+    "meta": {
+      "file_offset": "0x207990",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0784_2079bc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ロンドエールへ帰還します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "75ae239187820618",
+    "meta": {
+      "file_offset": "0x2079BC",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0785_2079e4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "アイテムを使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "48ea057a0c7b8d61",
+    "meta": {
+      "file_offset": "0x2079E4",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0786_207a08",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルを使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "829482420f07e58e",
+    "meta": {
+      "file_offset": "0x207A08",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0787_207a28",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スキルを使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "5c672d489b3c6891",
+    "meta": {
+      "file_offset": "0x207A28",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0788_207a48",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "自分や生徒たちの装備を変更します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "41639400bccc9734",
+    "meta": {
+      "file_offset": "0x207A48",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0789_207a7c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "習得スペルやスキルを確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "599895b9e6e994cc",
+    "meta": {
+      "file_offset": "0x207A7C",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0790_207ab0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "自分や生徒たちの並び順を変更できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 57,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "fac719959751dbeb",
+    "meta": {
+      "file_offset": "0x207AB0",
+      "orig_bytes": 57,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0791_207aec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "道具袋のアイテムを使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "b495b2f6c9db37a4",
+    "meta": {
+      "file_offset": "0x207AEC",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0792_207b1c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "道具袋のアイテムを捨てます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1186621b560aed41",
+    "meta": {
+      "file_offset": "0x207B1C",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0793_207b48",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "アイテムを購入します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e64827d1de0075ae",
+    "meta": {
+      "file_offset": "0x207B48",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0794_207b6c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "アイテムを売却します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "0b3f28f01854b031",
+    "meta": {
+      "file_offset": "0x207B6C",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0795_207b90",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒を部屋へ呼び出します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ac42c0810a8d2832",
+    "meta": {
+      "file_offset": "0x207B90",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0796_207bb8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "自分や生徒のプロフィールを見る事が出来ます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "44c77e4c1acd2fe0",
+    "meta": {
+      "file_offset": "0x207BB8",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0797_207bfc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "自分の転生を行う事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e4de86773dfd4f1e",
+    "meta": {
+      "file_offset": "0x207BFC",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0798_207c2c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒たちの集まる団らんの場です。掲示板や円卓辞典があります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 90,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3193d818ac9fc12d",
+    "meta": {
+      "file_offset": "0x207C2C",
+      "orig_bytes": 90,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0799_207c88",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "魔法の炉や調合釜がある地下室です。アイテム管理が行える倉庫もあります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 105,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ec49653d127618dd",
+    "meta": {
+      "file_offset": "0x207C88",
+      "orig_bytes": 105,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0800_207cf4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "<＊先生名＊>の部屋です。生徒を呼び、面談や食事をする事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 98,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ff491cf534089a66",
+    "meta": {
+      "file_offset": "0x207CF4",
+      "orig_bytes": 98,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0801_207d58",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "アルダの世界地図です。次の目的地を決める事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 81,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8d416a53eb70a564",
+    "meta": {
+      "file_offset": "0x207D58",
+      "orig_bytes": 81,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0802_207dac",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "現在ロンドエールのある拠点へ移動します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 60,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "584d69020ef46c98",
+    "meta": {
+      "file_offset": "0x207DAC",
+      "orig_bytes": 60,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0803_207dec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "魔法の炉に武具を投入する事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 57,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d8c5f8edbc7c19a8",
+    "meta": {
+      "file_offset": "0x207DEC",
+      "orig_bytes": 57,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0804_207e28",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "調合釜で食品（調合品）の調合・合成・分解を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 78,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "da8d9967d9e93e44",
+    "meta": {
+      "file_offset": "0x207E28",
+      "orig_bytes": 78,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0805_207e78",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "倉庫にアイテムを保管できます。必要のないものは預けておきましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 99,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "c14f2a756239c6a2",
+    "meta": {
+      "file_offset": "0x207E78",
+      "orig_bytes": 99,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0806_207edc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ギム（ＧＰ）を預けたり、引き出したりできます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a23d878480791b47",
+    "meta": {
+      "file_offset": "0x207EDC",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0807_207f24",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒と面談を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "4d170feaf51974d7",
+    "meta": {
+      "file_offset": "0x207F24",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0808_207f48",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒と食事を行い、絆を深めます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "126d0f769f80eabf",
+    "meta": {
+      "file_offset": "0x207F48",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0809_207f7c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "呼び出した生徒の転生を行う事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 60,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7d27f5fd2be3a0ed",
+    "meta": {
+      "file_offset": "0x207F7C",
+      "orig_bytes": 60,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0810_207fbc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "生徒を退室させます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "f22fdf501559f9a2",
+    "meta": {
+      "file_offset": "0x207FBC",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0811_207fdc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "道具袋のアイテムから調合を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "dd1a91e05c38e89c",
+    "meta": {
+      "file_offset": "0x207FDC",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0812_208014",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "倉庫の中にあるアイテムから調合を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ab1b303bb89d00e6",
+    "meta": {
+      "file_offset": "0x208014",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0813_208054",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "調合品のレシピを見る事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "45927bbe437751ac",
+    "meta": {
+      "file_offset": "0x208054",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0814_208088",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "どれを仕掛けますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d0042cfdf096bf51",
+    "meta": {
+      "file_offset": "0x208088",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0815_2080a8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "調合品から別の調合品を作り出します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "2c56fdf8aeb97967",
+    "meta": {
+      "file_offset": "0x2080A8",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0816_2080e0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "調合品の合成を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8c71fb1499ff55be",
+    "meta": {
+      "file_offset": "0x2080E0",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0817_208108",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "調合品の分解を行います。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e5c17e1d95a932db",
+    "meta": {
+      "file_offset": "0x208108",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0818_208130",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "手持ちのギム（ＧＰ）を預ける事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "93d22108144d18e8",
+    "meta": {
+      "file_offset": "0x208130",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0819_208170",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "預けたギム（ＧＰ）を引き出す事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "f7dae2f2784cd545",
+    "meta": {
+      "file_offset": "0x208170",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0820_2081b0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スキルの習得情報を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "af063cbf6d96a1d9",
+    "meta": {
+      "file_offset": "0x2081B0",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0821_2081e4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルの習得情報を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7822a92c261b54f1",
+    "meta": {
+      "file_offset": "0x2081E4",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0822_208218",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ユニオンスキルの習得情報を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 60,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "92941514f675eeba",
+    "meta": {
+      "file_offset": "0x208218",
+      "orig_bytes": 60,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0823_208258",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "クラスのレベルを確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3971cce82ac9fcd2",
+    "meta": {
+      "file_offset": "0x208258",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0824_208288",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ゲームの難易度を変更できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "519ca70d1faaa047",
+    "meta": {
+      "file_offset": "0x208288",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0825_2082b8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "戦闘やステータスで入力したコマンドを記憶しておくかどうか選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 99,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "f9e16d930b117d94",
+    "meta": {
+      "file_offset": "0x2082B8",
+      "orig_bytes": 99,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0826_20831c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "プレイ中に再生するＢＧＭの種類を選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "4cce7f0c9c47c68a",
+    "meta": {
+      "file_offset": "0x20831C",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0827_20835c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "キャラがダメージを受けた時にボイスを再生するかどうか選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 93,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "5c450be527db0e7e",
+    "meta": {
+      "file_offset": "0x20835C",
+      "orig_bytes": 93,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0828_2083bc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "迷宮移動時に方向キー下を入力した時の動作を選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 78,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d01c085606f967eb",
+    "meta": {
+      "file_offset": "0x2083BC",
+      "orig_bytes": 78,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0829_20840c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "迷宮移動時に出るミニマップを表示するかどうか選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 81,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "defb8e35819907d2",
+    "meta": {
+      "file_offset": "0x20840C",
+      "orig_bytes": 81,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0830_208460",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ＢＧＭとＳＥの音量を方向キー左右で変更できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 72,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e2e7275e81526f8f",
+    "meta": {
+      "file_offset": "0x208460",
+      "orig_bytes": 72,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0831_2084ac",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "設定を変更する場合はＯＫを選びます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "af1e9e0332b8dd88",
+    "meta": {
+      "file_offset": "0x2084AC",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0832_2084e4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "迷宮から拠点へ帰還した時に出る拠点リザルトを表示するかどうか選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 105,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "006130c334c94901",
+    "meta": {
+      "file_offset": "0x2084E4",
+      "orig_bytes": 105,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0833_208550",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "装備変更時に装備できないアイテムを表示するかどうか選べます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 90,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "40aefde19d69a461",
+    "meta": {
+      "file_offset": "0x208550",
+      "orig_bytes": 90,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0834_2085ac",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "名前を変更します。苗字は固定です。\n文字数は５文字以内で記号は使用できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 115,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "c21eb59aec8cce8d",
+    "meta": {
+      "file_offset": "0x2085AC",
+      "orig_bytes": 115,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0835_208620",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "性別を変更します。\n変更できるのは主人公だけです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 73,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "3db44bf5e2cded94",
+    "meta": {
+      "file_offset": "0x208620",
+      "orig_bytes": 73,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0836_20866c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ビジュアルを変更します。\nシナリオの内容、イベントビジュアル、能力には影響しません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 124,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "a6fc5e4f4cd38103",
+    "meta": {
+      "file_offset": "0x20866C",
+      "orig_bytes": 124,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0837_2086ec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "メインクラスを変更します。\n主人公はヴァリアントから変更できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 100,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "8df8b4756c6e22a9",
+    "meta": {
+      "file_offset": "0x2086EC",
+      "orig_bytes": 100,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0838_208754",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "転生時、サブクラスを変更します。\n主人公以外はソウルランクが５以上ないと変更できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 130,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "e958b0c6deba2900",
+    "meta": {
+      "file_offset": "0x208754",
+      "orig_bytes": 130,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0839_2087d8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "能力の元となる種族の魂を選びます。\n選んだ魂によって基礎特性値などが決まります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 118,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "17df58f9a0bec731",
+    "meta": {
+      "file_offset": "0x2087D8",
+      "orig_bytes": 118,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0840_208850",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "魂の元型で選んだ種族の基礎特性値にボーナスポイントを配分します。\nボーナスポイントはメインクラスのレベルで決定します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 175,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "e447d3f256021e0f",
+    "meta": {
+      "file_offset": "0x208850",
+      "orig_bytes": 175,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0841_208900",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "キャラクターメイキングを完了します。\n未確定の項目が残っている場合は完了することができません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 139,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "74c59ed637840808",
+    "meta": {
+      "file_offset": "0x208900",
+      "orig_bytes": 139,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0842_20898c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "方向キー左右でビジュアルを選択後、○ボタンで決定します。\nシナリオの内容、イベントビジュアル、能力には影響しません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 172,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "761a49e73430fd52",
+    "meta": {
+      "file_offset": "0x20898C",
+      "orig_bytes": 172,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0843_208a3c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "前衛に立って仲間たちを指揮する光の守護者。\n攻守ともに優れており特別なスペルも使用できる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 133,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "bd0e904fd5d7d28a",
+    "meta": {
+      "file_offset": "0x208A3C",
+      "orig_bytes": 133,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0844_208ac4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "前衛での近接戦を得意とする生粋の戦士。\n強力な武器を扱い瞬間破壊力は最強。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 109,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "b5b78ae55852dd5a",
+    "meta": {
+      "file_offset": "0x208AC4",
+      "orig_bytes": 109,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0845_208b34",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "前衛で敵の攻撃から仲間を守る聖騎士。\n槍や剣を用いた攻撃も得意としている。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 109,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "719384b9f8e0c4b2",
+    "meta": {
+      "file_offset": "0x208B34",
+      "orig_bytes": 109,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0846_208ba4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "前衛に立って異国の剣術で敵を狩る戦士。\n得意の二刀流で敵の群れを次々となぎ倒す。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 118,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "dd888d7a6a0d33c6",
+    "meta": {
+      "file_offset": "0x208BA4",
+      "orig_bytes": 118,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0847_208c1c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "弓による遠距離攻撃を得意とする狩人。\nトレジャーハンターとしての能力も優秀。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 112,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "f135a4e3ae1ed384",
+    "meta": {
+      "file_offset": "0x208C1C",
+      "orig_bytes": 112,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0848_208c90",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敵を攻撃するスペルに長けた魔法使い。\n非力なため、前衛に立つことは向いてない。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 115,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "9d330241ed7375e3",
+    "meta": {
+      "file_offset": "0x208C90",
+      "orig_bytes": 115,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0849_208d04",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "仲間を回復するスペルに長けた癒し手。\n鈍器を扱えるので前衛で戦うこともできる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 115,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "5f74124be09289ce",
+    "meta": {
+      "file_offset": "0x208D04",
+      "orig_bytes": 115,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0850_208d78",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敵を状態異常にするスペルに長けた錬金術師。\nアイテムの扱いが得意でどこでも調合ができる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 130,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "1b9a0dcda10c47c6",
+    "meta": {
+      "file_offset": "0x208D78",
+      "orig_bytes": 130,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0851_208dfc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "竜の守護の下、魔物を操ることができるクラス。\n自然の力で様々な現象を起こすスペルも使える。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 133,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "d965ab3168e5753a",
+    "meta": {
+      "file_offset": "0x208DFC",
+      "orig_bytes": 133,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0852_208e84",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "サブクラスを設定しません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "0556af4ed5fc5ff6",
+    "meta": {
+      "file_offset": "0x208E84",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0853_208eac",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ヒューマンの能力を秘めた元型。平均的な能力を持つ。\n＜基礎特性値：力９　知９　神９　体９　敏９　運９＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 151,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "313e38b6fa3ac3fa",
+    "meta": {
+      "file_offset": "0x208EAC",
+      "orig_bytes": 151,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0854_208f44",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "エルフの能力を秘めた元型。知性に秀でた後衛型。\n＜基礎特性値：力７　知１３　神９　体７　敏８　運９＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 148,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "ca7dd9d02caf2f13",
+    "meta": {
+      "file_offset": "0x208F44",
+      "orig_bytes": 148,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0855_208fdc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ドワーフの能力を秘めた元型。力と体力に秀でた前衛型。\n＜基礎特性値：力１３　知５　神８　体１３　敏６　運７＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 160,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "bd7696c8f641c5a2",
+    "meta": {
+      "file_offset": "0x208FDC",
+      "orig_bytes": 160,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0856_209080",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ミグミィの能力を秘めた元型。神秘性と敏捷性に秀でた後衛型。\n＜基礎特性値：力６　知６　神１３　体６　敏１１　運１０＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 172,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "0b2beb0bb1775659",
+    "meta": {
+      "file_offset": "0x209080",
+      "orig_bytes": 172,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0857_209130",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ネイの能力を秘めた元型。敏捷性に秀でた前衛型。\n＜基礎特性値：力９　知７　神６　体９　敏１２　運９＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 148,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "802780695a1eaa4d",
+    "meta": {
+      "file_offset": "0x209130",
+      "orig_bytes": 148,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0858_2091c8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "フェアリーの能力を秘めた元型。敏捷性と運に秀でた後衛型。\n＜基礎特性値：力５　知９　神９　体５　敏１３　運１１＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 166,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "63655aba94da1208",
+    "meta": {
+      "file_offset": "0x2091C8",
+      "orig_bytes": 166,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0859_209270",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "セラフの能力を秘めた元型。神の化身以外はこの魂を宿せない。\n＜基礎特性値：力１０　知１０　神１０　体１０　敏１０　運１０＞",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 181,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "bc427c38a6049300",
+    "meta": {
+      "file_offset": "0x209270",
+      "orig_bytes": 181,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0860_209328",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "武器攻撃やヴァリアント呪文のダメージに影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 135,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "b4827c77914a9541",
+    "meta": {
+      "file_offset": "0x209328",
+      "orig_bytes": 135,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0861_2093b0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "最大ＭＰやウィザード呪文を中心とした各種呪文の効果に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 156,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "615930e7d23a1a3b",
+    "meta": {
+      "file_offset": "0x2093B0",
+      "orig_bytes": 156,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0862_209450",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "最大ＭＰやヒーラー呪文を中心とした各種呪文の効果に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 153,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "1cfd4a6091905d40",
+    "meta": {
+      "file_offset": "0x209450",
+      "orig_bytes": 153,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0863_2094ec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "最大ＨＰや防御に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 102,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "1f99f64ad13ce1dd",
+    "meta": {
+      "file_offset": "0x2094EC",
+      "orig_bytes": 102,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0864_209554",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "命中や戦闘の行動順に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 108,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "8c7d7a509006c5d2",
+    "meta": {
+      "file_offset": "0x209554",
+      "orig_bytes": 108,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0865_2095c4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "宝箱の中身や一部呪文の効果など様々な箇所に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 141,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "ce8b64b1b6fa6941",
+    "meta": {
+      "file_offset": "0x2095C4",
+      "orig_bytes": 141,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0866_209654",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "現状のボーナスポイントの配分で特性値を確定します。\nボーナスポイントを全て配分していないと完了できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 157,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "a5493967ab636d95",
+    "meta": {
+      "file_offset": "0x209654",
+      "orig_bytes": 157,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0867_2096f4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "装備を変更します。この行動でターンは消費しません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 75,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7745160c10e53ce3",
+    "meta": {
+      "file_offset": "0x2096F4",
+      "orig_bytes": 75,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0868_209740",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "使用者以外のＭＰを完全に回復する。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e78afb22afea2883",
+    "meta": {
+      "file_offset": "0x209740",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0869_209774",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "全員の状態とＨＰがすべて回復する。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "6d1fe3b708bae1fb",
+    "meta": {
+      "file_offset": "0x209774",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0870_2097a8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルを無効化する障壁が出現する。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "2fd38795cf82f6f7",
+    "meta": {
+      "file_offset": "0x2097A8",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0871_2097dc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "特殊攻撃を無効化する障壁が出現する。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 54,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "993f0ea7beba116b",
+    "meta": {
+      "file_offset": "0x2097DC",
+      "orig_bytes": 54,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0872_209814",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "隊全員の回避が増大する。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "150ef17544e3ae52",
+    "meta": {
+      "file_offset": "0x209814",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0873_20983c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "隊全員のスペル効果が強化される。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "84011aa52c1c4c64",
+    "meta": {
+      "file_offset": "0x20983C",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0874_209870",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "神秘の力でユニオンゲージが溜まる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ba9b07bd5df178fd",
+    "meta": {
+      "file_offset": "0x209870",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0875_2098a4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "方向キー：カーソル移動",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1ebd4d224e85577b",
+    "meta": {
+      "file_offset": "0x2098A4",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0876_2098c8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "これまでに取得したアイテムの情報を見る事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 78,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a82cd658be8286d6",
+    "meta": {
+      "file_offset": "0x2098C8",
+      "orig_bytes": 78,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0877_209918",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "これまでに遭遇したモンスターの情報を見る事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 81,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a3421fbe6030739a",
+    "meta": {
+      "file_offset": "0x209918",
+      "orig_bytes": 81,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0878_20996c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "これまでに探索した迷宮の地図を見る事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 72,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a789d28fc6676fd8",
+    "meta": {
+      "file_offset": "0x20996C",
+      "orig_bytes": 72,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0879_2099b8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "これまでの戦歴を見る事ができます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d89601ca6d9c077b",
+    "meta": {
+      "file_offset": "0x2099B8",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0880_2099ec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "使命の遂行に役立つ、様々な情報を確認できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "71c7558bda7bbb94",
+    "meta": {
+      "file_offset": "0x2099EC",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0881_209a34",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰がスペルを使用しますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a4e817259083e7a4",
+    "meta": {
+      "file_offset": "0x209A34",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0882_209a5c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敵に攻撃します。レンジの長い武器を装備すれば、後列にも攻撃できます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 102,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7b498e2c7662dc8a",
+    "meta": {
+      "file_offset": "0x209A5C",
+      "orig_bytes": 102,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0883_209ac4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敵の攻撃を防御します。回避率も上がります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "57bd9b757a41f872",
+    "meta": {
+      "file_offset": "0x209AC4",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0884_209b04",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルを使用します。スペルなら後列にも攻撃もできます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 81,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "bc9a08e67d2787af",
+    "meta": {
+      "file_offset": "0x209B04",
+      "orig_bytes": 81,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0885_209b58",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "敵から逃走を試みます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 33,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a7ed6fa861fee66d",
+    "meta": {
+      "file_offset": "0x209B58",
+      "orig_bytes": 33,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0886_209b7c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "ユニオンスキルを使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "65b6a2bdc3727e78",
+    "meta": {
+      "file_offset": "0x209B7C",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0887_209ba8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "呪いを解かずに宝箱を開きます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d862adaca726a68b",
+    "meta": {
+      "file_offset": "0x209BA8",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0888_209bd8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペルもしくはアイテムを使用して呪いを解きます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 72,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "309cbb074cbdae08",
+    "meta": {
+      "file_offset": "0x209BD8",
+      "orig_bytes": 72,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0889_209c24",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "呪いの宝箱を開けずに立ち去ります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3fd3d8ba4173b377",
+    "meta": {
+      "file_offset": "0x209C24",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0890_209c58",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "スペル「リファイン」または「クリーンカース」を使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 87,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "871a46787298eac9",
+    "meta": {
+      "file_offset": "0x209C58",
+      "orig_bytes": 87,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0891_209cb0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "アイテム「宝箱の鍵」を使用します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "110911168dffe7e4",
+    "meta": {
+      "file_offset": "0x209CB0",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0892_209ce4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰がこじ開けますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 30,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d105dfc1e30a5e7d",
+    "meta": {
+      "file_offset": "0x209CE4",
+      "orig_bytes": 30,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0893_209d04",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "購入するアイテムを選択して下さい。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d57479cb2179f267",
+    "meta": {
+      "file_offset": "0x209D04",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0894_209d38",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "売却するアイテムを選択して下さい。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "895ada2d0862c32b",
+    "meta": {
+      "file_offset": "0x209D38",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0895_209d6c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰を呼びますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 24,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7213b23af3984129",
+    "meta": {
+      "file_offset": "0x209D6C",
+      "orig_bytes": 24,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0896_209d88",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰のプロフィールを見ますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "848c5cec76d746f1",
+    "meta": {
+      "file_offset": "0x209D88",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0897_209db4",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰の状態を確認しますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "11e4b42261b55924",
+    "meta": {
+      "file_offset": "0x209DB4",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0898_209ddc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "クエスト内容を確認し、受領や報告ができます。《ＬＲ：タブ切替》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 93,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "c83f7b827e84c825",
+    "meta": {
+      "file_offset": "0x209DDC",
+      "orig_bytes": 93,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0899_209e3c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "クエストを選んで決定すると、進行状況を確認できます。《ＬＲ：タブ切替》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 105,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "32a9ab26d0db34c5",
+    "meta": {
+      "file_offset": "0x209E3C",
+      "orig_bytes": 105,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0900_209ea8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "どの項目を確認しますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "27728f9e7f3b4f1e",
+    "meta": {
+      "file_offset": "0x209EA8",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0901_209ed0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰の装備を変更しますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1d2e39c824093357",
+    "meta": {
+      "file_offset": "0x209ED0",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0902_209ef8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "《左右キー：桁の移動 / 上下キー：金額の入力》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "1b7f4234d1554f43",
+    "meta": {
+      "file_offset": "0x209EF8",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0903_209f3c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "移動先を選択し、決定して下さい。《方向キー：カーソル移動》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 87,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ec4d0930501016cd",
+    "meta": {
+      "file_offset": "0x209F3C",
+      "orig_bytes": 87,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0904_209f94",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "隊に入る生徒を選択して下さい。隊のメンバーの並び順の変更もできます。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 102,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "59589cc34fd1a633",
+    "meta": {
+      "file_offset": "0x209F94",
+      "orig_bytes": 102,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0905_209ffc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "習得できるスキルの一覧です。灰色のものは未習得。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 72,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "fc5e42cf6d6b651e",
+    "meta": {
+      "file_offset": "0x209FFC",
+      "orig_bytes": 72,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0906_20a048",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "習得できるユニオンスキルの一覧です。灰色のものは未習得。《ＬＲ：タブ切替》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 111,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8d97d2c776263952",
+    "meta": {
+      "file_offset": "0x20A048",
+      "orig_bytes": 111,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0907_20a0b8",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "習得できるスペルの一覧です。灰色のものは未習得。《ＬＲ：タブ切替》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 99,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "dec39347fbb5ee41",
+    "meta": {
+      "file_offset": "0x20A0B8",
+      "orig_bytes": 99,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0908_20a11c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "各クラスのレベルの一覧です。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ec26b0d4291be5d9",
+    "meta": {
+      "file_offset": "0x20A11C",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0909_20a148",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰が「リファイン」または「クリーンカース」を使いますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 84,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "00dcfe8679f6e479",
+    "meta": {
+      "file_offset": "0x20A148",
+      "orig_bytes": 84,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0910_20a1a0",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "隊の並び順を決定して下さい。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7209fa21da168aa2",
+    "meta": {
+      "file_offset": "0x20A1A0",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0911_20a1cc",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "使用するスペルを選択して下さい。《ＬＲ：タブ切替》",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 75,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ed6dd1adc64a04c8",
+    "meta": {
+      "file_offset": "0x20A1CC",
+      "orig_bytes": 75,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0912_20a218",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰にスペルを使いますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "34c1846bf27bb00b",
+    "meta": {
+      "file_offset": "0x20A218",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0913_20a240",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "誰にアイテムを使いますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "247af0c036606594",
+    "meta": {
+      "file_offset": "0x20A240",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0914_20a268",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "使用するスキルを選択して下さい。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "049cf9ec83793457",
+    "meta": {
+      "file_offset": "0x20A268",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0915_20a29c",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "どのモンスターを帰しますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 42,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d96f567fb2267079",
+    "meta": {
+      "file_offset": "0x20A29C",
+      "orig_bytes": 42,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/eboot/0916_20b9ec",
+    "game": "nsor",
+    "source_file": "decrypted/eboot.bin",
+    "category": "eboot_ui",
+    "jp": "サインアウトされました。\n再度サインインしますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 73,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "264bac27a0623291",
+    "meta": {
+      "file_offset": "0x20B9EC",
+      "orig_bytes": 73,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsor/trophy/title-name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_header",
+    "jp": "蒼き翼のシュバリエ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7b4988b75a73e847",
+    "meta": {
+      "xml_tag": "title-name"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/title-detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_header",
+    "jp": "蒼き翼のシュバリエ トロフィーセット",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "281cd92dad1a6009",
+    "meta": {
+      "xml_tag": "title-detail"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t000_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "蒼き翼のシュバリエ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7b4988b75a73e847",
+    "meta": {
+      "trophy_id": "000",
+      "field": "name",
+      "ttype": "P"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t000_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "蒼き翼のシュバリエの全トロフィーを取得しました。ここまで遊んでくれてありがとうございます！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "7c4269f4874660bf",
+    "meta": {
+      "trophy_id": "000",
+      "field": "detail",
+      "ttype": "P"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t001_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "初めての生徒",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e7b6829fbb4568fa",
+    "meta": {
+      "trophy_id": "001",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t001_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "最初の生徒が仲間に加わりました。長い戦いの始まりです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "db1594a8bebd7bd8",
+    "meta": {
+      "trophy_id": "001",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t002_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "天駆ける城の復活",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f4670852a726a263",
+    "meta": {
+      "trophy_id": "002",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t002_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ロンドエールを手に入れました。円卓の騎士の伝説が蘇ります。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "abede0109fda66b9",
+    "meta": {
+      "trophy_id": "002",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t003_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "不死鳥のかけら",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d2f34a4f88f55316",
+    "meta": {
+      "trophy_id": "003",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t003_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "最初のリーアリスを解放しました。フェニックスの力を取り戻すに残りのリーアリスを探しましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3d03fc9f07827aff",
+    "meta": {
+      "trophy_id": "003",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t004_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "集う円卓の生徒達",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e1cdcaaf5e266743",
+    "meta": {
+      "trophy_id": "004",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t004_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "生徒の数が９人になりました。後は絆を深めるだけです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "729ecee8c684d3b4",
+    "meta": {
+      "trophy_id": "004",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t005_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "深まる絆",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e1b7a7d9e0d8ab84",
+    "meta": {
+      "trophy_id": "005",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t005_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "いずれかの生徒のソウルランクを５に上げました。サブクラスを活用してみましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c774b0987c91ac49",
+    "meta": {
+      "trophy_id": "005",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t006_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "竜の子との遭遇",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "bf1e21862033fb91",
+    "meta": {
+      "trophy_id": "006",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t006_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "魔王のしもべと化したオル=ペイデと遭遇しました。はたして救う事ができるでしょうか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8e01f1944a1d28d5",
+    "meta": {
+      "trophy_id": "006",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t007_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "伝説のシュバリエユース",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0991495b8a4a4088",
+    "meta": {
+      "trophy_id": "007",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t007_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "クラゼリオスとクランナリンを入手しました。しかしまだ伝説の武器は輝きを取り戻していません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f1f78fd9599417b5",
+    "meta": {
+      "trophy_id": "007",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t008_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "闇を切り裂く希望",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "13ce09f6a13aae2b",
+    "meta": {
+      "trophy_id": "008",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t008_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "精霊神の力で闇のヴェールを突破しました。ここから先は敵の本拠地です。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b39ae28de1d85729",
+    "meta": {
+      "trophy_id": "008",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t009_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "純白の乙女たち",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e2beb230aa542c9d",
+    "meta": {
+      "trophy_id": "009",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t009_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "生徒たちがシュバリエの力に目覚めました。決戦の時は近い…",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "14ee70da4916aa1e",
+    "meta": {
+      "trophy_id": "009",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t010_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "取り戻した平和",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "fe1cf34bd66fb9cc",
+    "meta": {
+      "trophy_id": "010",
+      "field": "name",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t010_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "魔王オル＝オーマを倒してエンディングを迎えました。百年越しの勝利です。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c4522a5a0cc969da",
+    "meta": {
+      "trophy_id": "010",
+      "field": "detail",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t011_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "最後の生徒",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c416fb5ada291ef7",
+    "meta": {
+      "trophy_id": "011",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t011_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "最後の生徒が加わりました。ビシバシと鍛えてあげましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "35f3f64b6f1e5b64",
+    "meta": {
+      "trophy_id": "011",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t012_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "永遠の絆",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2e6e01a8e496ac91",
+    "meta": {
+      "trophy_id": "012",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t012_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "いずれかの生徒のソウルランクを１０に上げました。更に仲良くなるとプレゼントがもらえるかもしれません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2b77206e8b60f67a",
+    "meta": {
+      "trophy_id": "012",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t013_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "冥府の王の覚醒",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3fa335e7a540ac35",
+    "meta": {
+      "trophy_id": "013",
+      "field": "name",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t013_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "冥府の王を倒しました。蘇ったらまた倒してやりましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "cebaf0d91bc60196",
+    "meta": {
+      "trophy_id": "013",
+      "field": "detail",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t014_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "竜を倒せし者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "23262bd95557cb84",
+    "meta": {
+      "trophy_id": "014",
+      "field": "name",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t014_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "神の座をクリアしました。しかしあなたはまだオブリスの本当の力を知らない…",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c881a7dc88db04ee",
+    "meta": {
+      "trophy_id": "014",
+      "field": "detail",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t015_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "試練を越えし者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1780042876319d28",
+    "meta": {
+      "trophy_id": "015",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t015_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "特殊訓練「人」を達成しました。それは百年前の「もしも」の可能性…",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0ddef80410a73340",
+    "meta": {
+      "trophy_id": "015",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t016_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "隠された武器庫",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "bd1c00af9082f683",
+    "meta": {
+      "trophy_id": "016",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t016_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "エセルガルドの隠された武器庫の財宝を発見しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3db65bb39e9c0d79",
+    "meta": {
+      "trophy_id": "016",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t017_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "アマイノダイスキ♪",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b5155fdef7ec043d",
+    "meta": {
+      "trophy_id": "017",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t017_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ムカブにチョコレートを与えました。クロイカタマリ、ダイスキ！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e26fb1f2fd1d6be2",
+    "meta": {
+      "trophy_id": "017",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t018_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "さまよえる太古の精霊",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b8d9b72c3240aa55",
+    "meta": {
+      "trophy_id": "018",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t018_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "エルダーウィスプを倒しました。稀に貴重な宝石を落とす事があるそうです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "952f862e1d625b8d",
+    "meta": {
+      "trophy_id": "018",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t019_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "ゴブリンハンター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "ed3bb7aabd52119d",
+    "meta": {
+      "trophy_id": "019",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t019_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "フューミ渓谷のトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0842108b4fa08e4c",
+    "meta": {
+      "trophy_id": "019",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t020_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "深緑を駆ける狩人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e18dabcbc2835541",
+    "meta": {
+      "trophy_id": "020",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t020_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "モルロックのトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "cbcea4aaf9b3af1d",
+    "meta": {
+      "trophy_id": "020",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t021_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "祭殿の守護者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a72f91ecbf820477",
+    "meta": {
+      "trophy_id": "021",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t021_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "イーンシリンのトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "82b6752a7e07019f",
+    "meta": {
+      "trophy_id": "021",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t022_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "死者にやすらぎを",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "20827035a336f16c",
+    "meta": {
+      "trophy_id": "022",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t022_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "エセルガルドのトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "57ed3fdd35503233",
+    "meta": {
+      "trophy_id": "022",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t023_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "廃坑の制圧者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "064a9371b0a12be0",
+    "meta": {
+      "trophy_id": "023",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t023_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "バルハール大坑道のトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "61bafaa0f6d7430a",
+    "meta": {
+      "trophy_id": "023",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t024_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "海底の覇者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "62e115d40de5106f",
+    "meta": {
+      "trophy_id": "024",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t024_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "エスリンの神殿のトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d5faf1e214a4c19d",
+    "meta": {
+      "trophy_id": "024",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t025_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "道が無ければ切り開け",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e28d16110e58db61",
+    "meta": {
+      "trophy_id": "025",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t025_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "死者の道のトラップポイントを全て制圧しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "44aeed6da076e2db",
+    "meta": {
+      "trophy_id": "025",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t026_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "許すまじ魔物ども",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "263f3dba40518394",
+    "meta": {
+      "trophy_id": "026",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t026_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "討伐クエストのランク９にしました。闇の魔物どもにかける慈悲はなし！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b661740baa3dd2d9",
+    "meta": {
+      "trophy_id": "026",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t027_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "炉の達人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "345c1a5aafa28fa9",
+    "meta": {
+      "trophy_id": "027",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t027_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "強化クエストのランク９にしました。高性能な武具ほど強化の加護を大きく受けるようです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "88190ab017b33408",
+    "meta": {
+      "trophy_id": "027",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t028_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "神殺しの斧",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "77ae885c774a777b",
+    "meta": {
+      "trophy_id": "028",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t028_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "バールスレイヤーを手に入れました。「神殺しの斧」という名にふさわしい威力です。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "cfd8ef0f27d613f3",
+    "meta": {
+      "trophy_id": "028",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t029_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "千年の刻を越えた究極の味",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6d6f598bbe138e0e",
+    "meta": {
+      "trophy_id": "029",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t029_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "神歴納豆を手に入れました。納豆への愛が極まっています。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a3e00ef55bb95025",
+    "meta": {
+      "trophy_id": "029",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t030_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "妖刀村正",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9b4c6fd0be5aacd7",
+    "meta": {
+      "trophy_id": "030",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t030_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "村正を手に入れてロンドエールへ持ち帰りました。伝説の妖刀で敵を一刀両断しましょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f70ebd62c126d5b8",
+    "meta": {
+      "trophy_id": "030",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t031_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "村正を超えたもの",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d9ab957ae64a9992",
+    "meta": {
+      "trophy_id": "031",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t031_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "大村正を手に入れてロンドエールへ持ち帰りました。その強運には感服するばかりです。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3eb5695cf6cceaa4",
+    "meta": {
+      "trophy_id": "031",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t032_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "好きで堪らないんだろう？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9554a3d363350554",
+    "meta": {
+      "trophy_id": "032",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t032_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "生徒に大好物の食事を食べさせました。生徒の心と胃袋をわしづかみにする姿は「食卓の騎士」と呼ぶに相応しいでしょう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2a4707a9b329e547",
+    "meta": {
+      "trophy_id": "032",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t033_name",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "四の五の言わずに食べろ！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3aaf8df88202871e",
+    "meta": {
+      "trophy_id": "033",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsor/trophy/t033_detail",
+    "game": "nsor",
+    "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "生徒に大嫌いな食事を食べさせました。イジメはほどほどに…",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5881ebf52effe996",
+    "meta": {
+      "trophy_id": "033",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "extract_only"
+    ]
+  }
+]

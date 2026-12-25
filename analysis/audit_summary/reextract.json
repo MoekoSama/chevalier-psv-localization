@@ -1,0 +1,75 @@
+{
+  "nsor": {
+    "event": {
+      "reextracted": 40302,
+      "existing": 40302,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "tables": {
+      "reextracted": 8935,
+      "existing": 8935,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "tutorial": {
+      "reextracted": 565,
+      "existing": 565,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "archive_extensions": {
+      ".dat": 24,
+      ".exp": 2,
+      ".exg": 406,
+      ".hed": 22,
+      ".gpd": 2,
+      ".lod": 2,
+      ".tbl": 2
+    },
+    "sound_extensions": {
+      ".at9": 76,
+      ".vag": 112
+    }
+  },
+  "nsoa": {
+    "event": {
+      "reextracted": 17861,
+      "existing": 17861,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "tables": {
+      "reextracted": 4661,
+      "existing": 4661,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "tutorial": {
+      "reextracted": 687,
+      "existing": 687,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "archive_extensions": {
+      ".dat": 32,
+      ".exp": 2,
+      ".exg": 436,
+      ".hed": 30,
+      ".fx": 1,
+      ".gpd": 3,
+      ".lod": 2,
+      ".tbl": 2
+    },
+    "sound_extensions": {
+      ".at9": 2262,
+      ".vag": 87
+    }
+  }
+}

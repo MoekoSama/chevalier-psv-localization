@@ -1,0 +1,29 @@
+{
+  "expected": 2910,
+  "actual": 2910,
+  "records": 2910,
+  "pass": 2910,
+  "fail": 0,
+  "issues": 0,
+  "counts": {
+    "nsor/loose_exg": 731,
+    "nsor/ypac_exg": 673,
+    "nsor/loose_png": 3,
+    "nsor/trophy_png": 35,
+    "nsoa/loose_exg": 554,
+    "nsoa/ypac_exg": 802,
+    "nsoa/loose_png": 4,
+    "nsoa/trophy_png": 50,
+    "shared/sce_sys_png": 58
+  },
+  "formats": {
+    "7 alpha=0": 271,
+    "7 alpha=1": 2405,
+    "0 alpha=0": 19,
+    "0 alpha=1": 65
+  },
+  "limitations": [
+    "PSARC reader reused from project; YPAC, TRP, EXGr and pixel decoding independently implemented.",
+    "Static comparison only; no runtime validation."
+  ]
+}

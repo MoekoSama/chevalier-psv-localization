@@ -1,0 +1,149 @@
+{
+  "zip": {
+    "json": 25107,
+    "json_zh": 0,
+    "merged_tsv": 25107,
+    "merged_zh": 0,
+    "modules": 25107,
+    "modules_zh": 25107,
+    "unchanged": 441
+  },
+  "tbl": {
+    "s2u": 11219,
+    "u2s": 10840,
+    "noncanonical": 379
+  },
+  "event_script": {
+    "vita": 17861,
+    "switch": 18429,
+    "literal_hits": 17808,
+    "hits": 17822,
+    "one_to_one_max": 17820,
+    "switch_hits": 18362,
+    "unique_vita": 12975,
+    "unique_hits": 12936,
+    "method": {
+      "scene_order": 17820,
+      "no_match": 39,
+      "conflict": 2
+    },
+    "flags": {
+      "platform_review": 32,
+      "unchanged": 161,
+      "missing_code": 4,
+      "item_escape": 14
+    },
+    "candidate": 17820,
+    "technical_pass": 17816,
+    "changed_no_flags": 15776,
+    "multi_translation": 1858
+  },
+  "tablepack": {
+    "vita": 4661,
+    "switch": 4661,
+    "literal_hits": 4654,
+    "hits": 4654,
+    "one_to_one_max": 4654,
+    "switch_hits": 4654,
+    "unique_vita": 3069,
+    "unique_hits": 3062,
+    "method": {
+      "table_offset": 4654,
+      "no_match": 7
+    },
+    "flags": {
+      "platform_review": 39,
+      "unchanged": 160
+    },
+    "candidate": 4654,
+    "technical_pass": 4654,
+    "changed_no_flags": 4036,
+    "multi_translation": 451
+  },
+  "tutorial": {
+    "vita": 687,
+    "switch": 656,
+    "literal_hits": 649,
+    "hits": 649,
+    "one_to_one_max": 649,
+    "switch_hits": 649,
+    "unique_vita": 682,
+    "unique_hits": 645,
+    "method": {
+      "tutorial_order": 649,
+      "no_match": 38
+    },
+    "flags": {
+      "unchanged": 4,
+      "platform_review": 11
+    },
+    "candidate": 649,
+    "technical_pass": 649,
+    "changed_no_flags": 634,
+    "multi_translation": 0
+  },
+  "eboot": {
+    "vita": 1344,
+    "switch": 1328,
+    "literal_hits": 1164,
+    "hits": 1164,
+    "one_to_one_max": 1088,
+    "switch_hits": 1088,
+    "unique_vita": 1267,
+    "unique_hits": 1088,
+    "method": {
+      "no_match": 180,
+      "unique_translation": 1164
+    },
+    "flags": {
+      "locked": 3,
+      "unchanged": 97,
+      "platform_review": 12
+    },
+    "candidate": 1164,
+    "technical_pass": 1161,
+    "changed_no_flags": 1052,
+    "multi_translation": 0
+  },
+  "trophy": {
+    "vita": 100,
+    "switch": 0,
+    "literal_hits": 0,
+    "hits": 0,
+    "one_to_one_max": 0,
+    "switch_hits": 0,
+    "unique_vita": 100,
+    "unique_hits": 0,
+    "method": {
+      "no_match": 100
+    },
+    "flags": {},
+    "candidate": 0,
+    "technical_pass": 0,
+    "changed_no_flags": 0,
+    "multi_translation": 0
+  },
+  "missing_chars": "呣啰",
+  "font1_chars": "",
+  "font2_chars": "",
+  "totals": {
+    "vita": 24653,
+    "switch": 25074,
+    "literal_hits": 24275,
+    "hits": 24289,
+    "one_to_one_max": 24211,
+    "switch_hits": 24753,
+    "candidate": 24287,
+    "technical_pass": 24280,
+    "changed_no_flags": 21498,
+    "multi_translation": 2309,
+    "flags": {
+      "platform_review": 94,
+      "unchanged": 422,
+      "missing_code": 4,
+      "item_escape": 14,
+      "locked": 3
+    },
+    "distinct_used_switch_ids": 24211
+  }
+}

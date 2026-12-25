@@ -1,0 +1,89 @@
+{
+  "PCSG01281": {
+    "APP_VER": "01.10",
+    "CONTENT_ID": "JP0091-PCSG01281_00-EXPDRPG2019NSORV",
+    "TITLE": "蒼き翼のシュバリエ",
+    "TITLE_ID": "PCSG01281"
+  },
+  "PCSG00878": {
+    "APP_VER": "01.20",
+    "CONTENT_ID": "JP0091-PCSG00878_00-NSOABLACKPALACE1",
+    "TITLE": "新釈・剣の街の異邦人 ～黒の宮殿～",
+    "TITLE_ID": "PCSG00878"
+  },
+  "shared_files": 18,
+  "same_files": 18,
+  "zip_sha256": "60c83b2219ecf04c3a981dd86d425200bf170dda880d123c533d4727bc5e2775",
+  "executables": {
+    "nsor": {
+      "file": "e:\\PSV游戏\\苍翼的骑士\\解密eboot\\PCSG01281\\eboot.bin",
+      "size": 2818040,
+      "sha256": "633f84aa087be0276c3c31b5df2097bfaa8218e239b625ffed8b97fb1905ca63",
+      "launch_string_offset": "0x20a4b8"
+    },
+    "nsoa": {
+      "file": "e:\\PSV游戏\\苍翼的骑士\\解密eboot\\PCSG01281\\nsoa.self",
+      "size": 2546932,
+      "sha256": "30b9186439de03f5c0bcf62d4c2cd46ec2caa98a4d72ceeece5510473c1053ba",
+      "launch_string_offset": "-0x1"
+    },
+    "standalone": {
+      "file": "E:\\PSV游戏\\剑之街的异邦人\\解密eboot\\PCSG00878\\eboot.bin",
+      "size": 2544372,
+      "sha256": "5e0a89fd496b0c2818e32c1fcec7dcfe79a38c2b4046bbf6649f54d934aafdd4",
+      "launch_string_offset": "-0x1"
+    }
+  },
+  "override_vs_pac": {
+    "nsor/event_script.dat": {
+      "loose": 2060036,
+      "packed": 2060056,
+      "same": false
+    },
+    "nsor/table_tablepack.hed": {
+      "loose": 1888,
+      "packed": 1888,
+      "same": false
+    },
+    "nsor/table_tablepack.dat": {
+      "loose": 239894,
+      "packed": 239876,
+      "same": false
+    },
+    "nsor/tutorial.dat": {
+      "loose": 34680,
+      "packed": 33852,
+      "same": false
+    },
+    "nsor/graphic_ed_ep_111.exg": {
+      "loose": 523358,
+      "packed": 523358,
+      "same": false
+    },
+    "nsoa/event_script.dat": {
+      "loose": 636544,
+      "packed": 635960,
+      "same": false
+    },
+    "nsoa/table_tablepack.hed": {
+      "loose": 1672,
+      "packed": 1672,
+      "same": false
+    },
+    "nsoa/table_tablepack.dat": {
+      "loose": 174636,
+      "packed": 173898,
+      "same": false
+    },
+    "nsoa/graphic_pc_portrait.hed": {
+      "loose": 41848,
+      "packed": 39112,
+      "same": false
+    },
+    "nsoa/graphic_pc_portrait.dat": {
+      "loose": 41364583,
+      "packed": 38714834,
+      "same": false
+    }
+  }
+}

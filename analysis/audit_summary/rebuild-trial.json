@@ -1,0 +1,40 @@
+{
+  "tested": 24280,
+  "changed": 23858,
+  "dropped_item_marker_accepted": true,
+  "wrong_game_silent_skip": true,
+  "written": {
+    "event_script": 17816,
+    "table_tablepack": 4654,
+    "tutorial": 649,
+    "nsoa.self": 1161
+  },
+  "verified_records": 73885,
+  "verified_trailers": 1600,
+  "file_sizes": {
+    "event_script.dat": [
+      636544,
+      548864
+    ],
+    "table_tablepack.dat": [
+      174636,
+      161088
+    ],
+    "table_tablepack.hed": [
+      1672,
+      1672
+    ],
+    "help_tutorial.dat": [
+      44084,
+      31592
+    ]
+  },
+  "verified_strings_including_originals": {
+    "event_script": 17861,
+    "tablepack": 4661,
+    "tutorial": 687,
+    "eboot": 1344
+  },
+  "non_roundtrip_chars": {},
+  "item_marker_occurrences": 14
+}

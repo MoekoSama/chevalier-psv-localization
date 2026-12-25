@@ -1,0 +1,60 @@
+{
+  "nsor": {
+    "changed_tables": [
+      "item.dat",
+      "spell.dat",
+      "trapenc.dat",
+      "trappoint.dat"
+    ],
+    "event_pac": 40301,
+    "event_loose": 40302
+  },
+  "nsoa": {
+    "changed_tables": [
+      "board.dat",
+      "drop.dat",
+      "encount.dat",
+      "enemy.dat",
+      "item.dat",
+      "portrait.dat",
+      "spell.dat"
+    ],
+    "event_pac": 17848,
+    "event_loose": 17861
+  },
+  "portrait": {
+    "pac": 543,
+    "loose": 580,
+    "added": 37,
+    "removed": 0,
+    "changed": 0
+  },
+  "palette_probe": {
+    "requested": [
+      17,
+      201,
+      97,
+      128
+    ],
+    "actual": [
+      1,
+      115,
+      168,
+      179
+    ],
+    "other_pixels_changed": 0
+  },
+  "translated_source_overwritten": true,
+  "invalid_json_guard_allows_overwrite": true,
+  "failed_build": {
+    "error": "Executable slot overflow on nsoa/eboot/0005_1bbcb0: 42 > 6 bytes",
+    "partial_files": [
+      "event_script.dat",
+      "help_tutorial.dat",
+      "table_tablepack.dat",
+      "table_tablepack.hed"
+    ]
+  },
+  "trophies_identical": true,
+  "pending": 373
+}

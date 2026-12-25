@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.1",
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "game": "nsoa",
+  "game_title_jp": "新釈・剣の街の異邦人",
+  "game_title_en": "Stranger of Sword City Revisited",
+  "total_records": 24653,
+  "unique_jp": 18025,
+  "total_jp_chars": 352015,
+  "locked_records": 26,
+  "sources": {
+    "event_script": {
+      "records": 17861,
+      "unique_jp": 12975,
+      "jp_chars": 222612,
+      "locked": 0
+    },
+    "tablepack_board": {
+      "records": 271,
+      "unique_jp": 154,
+      "jp_chars": 10926,
+      "locked": 0
+    },
+    "tablepack_class": {
+      "records": 99,
+      "unique_jp": 60,
+      "jp_chars": 915,
+      "locked": 0
+    },
+    "tablepack_enemy": {
+      "records": 1264,
+      "unique_jp": 759,
+      "jp_chars": 16960,
+      "locked": 0
+    },
+    "tablepack_floor": {
+      "records": 264,
+      "unique_jp": 121,
+      "jp_chars": 912,
+      "locked": 0
+    },
+    "tablepack_item": {
+      "records": 2136,
+      "unique_jp": 1476,
+      "jp_chars": 24704,
+      "locked": 0
+    },
+    "tablepack_pskill": {
+      "records": 96,
+      "unique_jp": 95,
+      "jp_chars": 1966,
+      "locked": 0
+    },
+    "tablepack_race": {
+      "records": 15,
+      "unique_jp": 15,
+      "jp_chars": 217,
+      "locked": 0
+    },
+    "tablepack_skill": {
+      "records": 232,
+      "unique_jp": 232,
+      "jp_chars": 3901,
+      "locked": 0
+    },
+    "tablepack_skillTree": {
+      "records": 72,
+      "unique_jp": 35,
+      "jp_chars": 1356,
+      "locked": 0
+    },
+    "tablepack_spell": {
+      "records": 200,
+      "unique_jp": 192,
+      "jp_chars": 2782,
+      "locked": 0
+    },
+    "tablepack_preset": {
+      "records": 12,
+      "unique_jp": 12,
+      "jp_chars": 53,
+      "locked": 0
+    },
+    "tutorial": {
+      "records": 687,
+      "unique_jp": 682,
+      "jp_chars": 19472,
+      "locked": 0
+    },
+    "eboot_ui": {
+      "records": 1344,
+      "unique_jp": 1267,
+      "jp_chars": 43699,
+      "locked": 26
+    },
+    "trophy_sfm": {
+      "records": 100,
+      "unique_jp": 100,
+      "jp_chars": 1540,
+      "locked": 0
+    }
+  }
+}

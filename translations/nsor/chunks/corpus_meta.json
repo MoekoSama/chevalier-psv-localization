@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "game": "nsor",
+  "game_title_jp": "蒼き翼のシュバリエ",
+  "game_title_en": "Savior of Sapphire Wings",
+  "total_records": 50789,
+  "unique_jp": 39682,
+  "total_jp_chars": 841653,
+  "locked_records": 19,
+  "sources": {
+    "event_script": {
+      "records": 40302,
+      "unique_jp": 30715,
+      "jp_chars": 499297,
+      "locked": 0
+    },
+    "tablepack_board": {
+      "records": 166,
+      "unique_jp": 135,
+      "jp_chars": 5244,
+      "locked": 0
+    },
+    "tablepack_chrprof": {
+      "records": 140,
+      "unique_jp": 132,
+      "jp_chars": 2307,
+      "locked": 0
+    },
+    "tablepack_chrtbl": {
+      "records": 26,
+      "unique_jp": 22,
+      "jp_chars": 129,
+      "locked": 0
+    },
+    "tablepack_class": {
+      "records": 44,
+      "unique_jp": 44,
+      "jp_chars": 1706,
+      "locked": 11
+    },
+    "tablepack_enemy": {
+      "records": 746,
+      "unique_jp": 487,
+      "jp_chars": 8343,
+      "locked": 0
+    },
+    "tablepack_exboard": {
+      "records": 4752,
+      "unique_jp": 4752,
+      "jp_chars": 241757,
+      "locked": 0
+    },
+    "tablepack_floor": {
+      "records": 377,
+      "unique_jp": 96,
+      "jp_chars": 1729,
+      "locked": 0
+    },
+    "tablepack_item": {
+      "records": 2076,
+      "unique_jp": 1384,
+      "jp_chars": 25158,
+      "locked": 0
+    },
+    "tablepack_partyskill": {
+      "records": 44,
+      "unique_jp": 44,
+      "jp_chars": 747,
+      "locked": 0
+    },
+    "tablepack_race": {
+      "records": 28,
+      "unique_jp": 28,
+      "jp_chars": 272,
+      "locked": 7
+    },
+    "tablepack_skill": {
+      "records": 169,
+      "unique_jp": 169,
+      "jp_chars": 2836,
+      "locked": 0
+    },
+    "tablepack_spell": {
+      "records": 207,
+      "unique_jp": 207,
+      "jp_chars": 3964,
+      "locked": 0
+    },
+    "tablepack_towndefault": {
+      "records": 25,
+      "unique_jp": 25,
+      "jp_chars": 106,
+      "locked": 0
+    },
+    "tablepack_trappoint": {
+      "records": 135,
+      "unique_jp": 34,
+      "jp_chars": 2815,
+      "locked": 0
+    },
+    "tutorial": {
+      "records": 565,
+      "unique_jp": 558,
+      "jp_chars": 15646,
+      "locked": 0
+    },
+    "eboot_ui": {
+      "records": 917,
+      "unique_jp": 916,
+      "jp_chars": 28178,
+      "locked": 1
+    },
+    "trophy_sfm": {
+      "records": 70,
+      "unique_jp": 69,
+      "jp_chars": 1419,
+      "locked": 0
+    }
+  }
+}

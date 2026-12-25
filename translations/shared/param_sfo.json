@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.1",
+  "title_id": "PCSG01281",
+  "entries": [
+    {
+      "id": "shared/param_sfo/TITLE",
+      "game": "shared",
+      "source_file": "sce_sys/param.sfo",
+      "category": "param_sfo",
+      "jp": "蒼き翼のシュバリエ",
+      "zh": "",
+      "speaker": "",
+      "encoding": "utf-8",
+      "max_bytes": 127,
+      "locked": false,
+      "rebuild_supported": false,
+      "controls": [],
+      "jp_sha256": "7b4988b75a73e847",
+      "meta": {
+        "key": "TITLE"
+      },
+      "translation_status": "pending_translation",
+      "review_status": "needs_review",
+      "review_flags": [
+        "extract_only"
+      ]
+    },
+    {
+      "id": "shared/param_sfo/STITLE",
+      "game": "shared",
+      "source_file": "sce_sys/param.sfo",
+      "category": "param_sfo",
+      "jp": "蒼き翼のシュバリエ",
+      "zh": "",
+      "speaker": "",
+      "encoding": "utf-8",
+      "max_bytes": 127,
+      "locked": false,
+      "rebuild_supported": false,
+      "controls": [],
+      "jp_sha256": "7b4988b75a73e847",
+      "meta": {
+        "key": "STITLE"
+      },
+      "translation_status": "pending_translation",
+      "review_status": "needs_review",
+      "review_flags": [
+        "extract_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "games": {
+    "nsor": {
+      "loose_exg_files": 406,
+      "loose_exg_pngs": 731,
+      "ypac_containers_with_exg": 19,
+      "ypac_exg_files": 672,
+      "ypac_exg_pngs": 673,
+      "loose_native_pngs": 3,
+      "trophy_pngs": 35,
+      "total_pngs": 1442
+    },
+    "nsoa": {
+      "loose_exg_files": 436,
+      "loose_exg_pngs": 554,
+      "ypac_containers_with_exg": 26,
+      "ypac_exg_files": 802,
+      "ypac_exg_pngs": 802,
+      "loose_native_pngs": 4,
+      "trophy_pngs": 50,
+      "total_pngs": 1410
+    }
+  },
+  "shared_sce_sys_pngs": 58,
+  "total_pngs": 2910
+}

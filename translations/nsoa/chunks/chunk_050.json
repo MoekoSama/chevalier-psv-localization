@@ -1,0 +1,4022 @@
+[
+  {
+    "id": "nsoa/eboot/1291_1dcf3c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "【現代への帰還者　計%s名】",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 38,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "%s"
+    ],
+    "jp_sha256": "0521bac869422eb6",
+    "meta": {
+      "file_offset": "0x1DCF3C",
+      "orig_bytes": 38,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1292_1dcf64",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　……それはまさしく奇跡だった……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 69,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "aa9d21923540cc46",
+    "meta": {
+      "file_offset": "0x1DCF64",
+      "orig_bytes": 69,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1293_1dcfac",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　白い宝珠の輝きは「彼女」の魂を\n　　　　　　　現代へと導いた。そして……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 127,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "8f70e8d984327680",
+    "meta": {
+      "file_offset": "0x1DCFAC",
+      "orig_bytes": 127,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1294_1dd02c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　　彼女は愛する者の所へ帰った。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d14f532178bae26f",
+    "meta": {
+      "file_offset": "0x1DD02C",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1295_1dd070",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　剣の街で抱いた想いを伝えるには\n　　　　　　　まだまだ年月が必要だろう。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 127,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "2c4ab2384cb1c58c",
+    "meta": {
+      "file_offset": "0x1DD070",
+      "orig_bytes": 127,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1296_1dd0f0",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　　でもいつか通じ合えるはず……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "4b37a46d034cef57",
+    "meta": {
+      "file_offset": "0x1DD0F0",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1297_1dd134",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　今の彼女にはそのための時間があるのだから。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 78,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "c4ebb666ce680bb5",
+    "meta": {
+      "file_offset": "0x1DD134",
+      "orig_bytes": 78,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1298_1dd184",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　　黒い宝珠の輝きは「彼」の魂を\n　　　　　　　　現代へと導いた。そして……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 130,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "3f868f5676dfef1b",
+    "meta": {
+      "file_offset": "0x1DD184",
+      "orig_bytes": 130,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1299_1dd208",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　　　彼はこの世界へと戻ってきた。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "89175b3f57cac845",
+    "meta": {
+      "file_offset": "0x1DD208",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1300_1dd24c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　だが、かつての日常には戻れなかった。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 72,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "6b5478cacce7d568",
+    "meta": {
+      "file_offset": "0x1DD24C",
+      "orig_bytes": 72,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1301_1dd298",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　やがて彼は特殊部隊に入り、戦火へ身を投じる。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 78,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "683c41c5621ef6e0",
+    "meta": {
+      "file_offset": "0x1DD298",
+      "orig_bytes": 78,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1302_1dd2e8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "　　　　　　いつか再び、血に塗れるその日まで\n　　　　　　『選ばれし者』として戦うために……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 136,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "517737d98e94ad53",
+    "meta": {
+      "file_offset": "0x1DD2E8",
+      "orig_bytes": 136,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1303_1dd374",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "来栖　アンナ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e4ec7c5216b5658b",
+    "meta": {
+      "file_offset": "0x1DD374",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1304_1dd388",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "維光　響",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 12,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "cf04d33df34b75e8",
+    "meta": {
+      "file_offset": "0x1DD388",
+      "orig_bytes": 12,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1305_1dd398",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "セーブデータをロード中……",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "a52e64140c8e19bc",
+    "meta": {
+      "file_offset": "0x1DD398",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1306_1dd3c0",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "データをロードしました！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "d66a7b752070e391",
+    "meta": {
+      "file_offset": "0x1DD3C0",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1307_1dd3e8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "このセーブデータを上書きしますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 51,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "00aac172129a3160",
+    "meta": {
+      "file_offset": "0x1DD3E8",
+      "orig_bytes": 51,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1308_1dd41c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "『剣の街の異邦人』のセーブデータを作成します。\nよろしいですか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 94,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "d314e242231b6735",
+    "meta": {
+      "file_offset": "0x1DD41C",
+      "orig_bytes": 94,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1309_1dd47c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "保存しています。\n本体の電源を切らないでください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 73,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "dec45cdbffd2d05d",
+    "meta": {
+      "file_offset": "0x1DD47C",
+      "orig_bytes": 73,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1310_1dd4c8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "データをセーブしました！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 36,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8448001554e4d9b6",
+    "meta": {
+      "file_offset": "0x1DD4C8",
+      "orig_bytes": 36,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1311_1dd4f0",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "サインアウトされました。\nサインインするまではランキングボードへのスコア登録は行われません。\n再度サインインしますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 173,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "35d0d1c9777f09fd",
+    "meta": {
+      "file_offset": "0x1DD4F0",
+      "orig_bytes": 173,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1312_1dd5a0",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "現在よりも新しいバージョンで作成されたセーブデータ\nです。セーブデータをロードするためには、アプリケー\nションを最新バージョンにアップデートしてください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 227,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "3abb7e8832237d75",
+    "meta": {
+      "file_offset": "0x1DD5A0",
+      "orig_bytes": 227,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1313_1dd684",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "セーブデータに含まれる追加コンテンツと\nインストール済みのコンテンツが一致しないため、\nこのセーブデータは使用できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 179,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "490759cea2358830",
+    "meta": {
+      "file_offset": "0x1DD684",
+      "orig_bytes": 179,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1314_1dd738",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "以前に適用した追加コンテンツを\n全て再ダウンロードしてください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 94,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "496618d8678fa34b",
+    "meta": {
+      "file_offset": "0x1DD738",
+      "orig_bytes": 94,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1315_1dd798",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "このセーブデータは体験版で使用できません。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 63,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3da5c800121d8694",
+    "meta": {
+      "file_offset": "0x1DD798",
+      "orig_bytes": 63,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_platform_review"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1316_1dd7d8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "ダミー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 9,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3dc3a7db094ce33f",
+    "meta": {
+      "file_offset": "0x1DD7D8",
+      "orig_bytes": 9,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1317_1dd7e4",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータを復元中です",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "aaae9a57979b0a2b",
+    "meta": {
+      "file_offset": "0x1DD7E4",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1318_1dd80c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータを保存中です",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 39,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "00c32912c76c704d",
+    "meta": {
+      "file_offset": "0x1DD80C",
+      "orig_bytes": 39,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1319_1dd834",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータを保存しました。\nオプションの設定が初期化されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 100,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "800f3e9bcb1cc4ae",
+    "meta": {
+      "file_offset": "0x1DD834",
+      "orig_bytes": 100,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1320_1dd89c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータに存在しないセーブデータを見つけました。\nシステムデータを更新します。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 124,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "b5f89ebd6ddd50c9",
+    "meta": {
+      "file_offset": "0x1DD89C",
+      "orig_bytes": 124,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1321_1dd91c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータを更新しています。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 48,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ccfc3be57389b049",
+    "meta": {
+      "file_offset": "0x1DD91C",
+      "orig_bytes": 48,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1322_1dd950",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "システムデータを保存しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 45,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "9f4bad032ab763f6",
+    "meta": {
+      "file_offset": "0x1DD950",
+      "orig_bytes": 45,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1323_1ddc18",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_debug",
+    "jp": "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\System\\effectLoad.cpp",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 148,
+    "locked": true,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "7de79780a3f9e83b",
+    "meta": {
+      "file_offset": "0x1DDC18",
+      "orig_bytes": 148,
+      "is_likely_debug": true,
+      "lock_reason": "source_path"
+    },
+    "translation_status": "locked",
+    "review_status": "not_applicable",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1324_1ddcc4",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_debug",
+    "jp": "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\System\\FileCache.cpp",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 147,
+    "locked": true,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "89ec5b730efe446f",
+    "meta": {
+      "file_offset": "0x1DDCC4",
+      "orig_bytes": 147,
+      "is_likely_debug": true,
+      "lock_reason": "source_path"
+    },
+    "translation_status": "locked",
+    "review_status": "not_applicable",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1325_1ddd68",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_debug",
+    "jp": "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\System\\gameFlag.cpp",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 146,
+    "locked": true,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "00ba642b6fa3b563",
+    "meta": {
+      "file_offset": "0x1DDD68",
+      "orig_bytes": 146,
+      "is_likely_debug": true,
+      "lock_reason": "source_path"
+    },
+    "translation_status": "locked",
+    "review_status": "not_applicable",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1326_1dddfc",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "範囲外の数値が指定されました(%d)\n",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 47,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "%d",
+      "\n"
+    ],
+    "jp_sha256": "d83dc81a78480187",
+    "meta": {
+      "file_offset": "0x1DDDFC",
+      "orig_bytes": 47,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1327_1de034",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_debug",
+    "jp": "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\System\\LoadTable.cpp",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 147,
+    "locked": true,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "2adcae84c57647b1",
+    "meta": {
+      "file_offset": "0x1DE034",
+      "orig_bytes": 147,
+      "is_likely_debug": true,
+      "lock_reason": "source_path"
+    },
+    "translation_status": "locked",
+    "review_status": "not_applicable",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1328_1de0c8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "ネットワークに接続できませんでした。\n再接続しますか？\nネットワーク機能が有効になっているか\n確認してください。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 162,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n",
+      "\n",
+      "\n"
+    ],
+    "jp_sha256": "4682ea58aa06cec3",
+    "meta": {
+      "file_offset": "0x1DE0C8",
+      "orig_bytes": 162,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1329_1de1cc",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "変更を反映せずに終了します。よろしいですか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 66,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "415e82433a2650c7",
+    "meta": {
+      "file_offset": "0x1DE1CC",
+      "orig_bytes": 66,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1330_1de210",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "ダミー施設",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 15,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "9c543f8e055f1581",
+    "meta": {
+      "file_offset": "0x1DE210",
+      "orig_bytes": 15,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1331_1de220",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "全景",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 6,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3daa593fc1281ddb",
+    "meta": {
+      "file_offset": "0x1DE220",
+      "orig_bytes": 6,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_unchanged"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1332_1de228",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "異邦人ギルド",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 18,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "e39e960f24a0c56d",
+    "meta": {
+      "file_offset": "0x1DE228",
+      "orig_bytes": 18,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1333_1de23c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "王宮",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 6,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "90166e33c26ef9f4",
+    "meta": {
+      "file_offset": "0x1DE23C",
+      "orig_bytes": 6,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1334_1de244",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "メデル商会",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 15,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "68ac6a4103a7ecf3",
+    "meta": {
+      "file_offset": "0x1DE244",
+      "orig_bytes": 15,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1335_1de254",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "居住区",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 9,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "324e33a74a11f606",
+    "meta": {
+      "file_offset": "0x1DE254",
+      "orig_bytes": 9,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_unchanged"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1336_1de260",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "団長室",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 9,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "ecd0746b07e29a86",
+    "meta": {
+      "file_offset": "0x1DE260",
+      "orig_bytes": 9,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1337_1de26c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "商店",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 6,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "61f96c6aac6a0745",
+    "meta": {
+      "file_offset": "0x1DE26C",
+      "orig_bytes": 6,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_unchanged"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1338_1de274",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "戻る",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 6,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "8fc7f899161b2076",
+    "meta": {
+      "file_offset": "0x1DE274",
+      "orig_bytes": 6,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1339_1de27c",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "%s に進入します。\nよろしいですか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 49,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "%s",
+      "\n"
+    ],
+    "jp_sha256": "4ccef7a5257e90ac",
+    "meta": {
+      "file_offset": "0x1DE27C",
+      "orig_bytes": 49,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "pending_translation",
+    "review_flags": []
+  },
+  {
+    "id": "nsoa/eboot/1340_1de2b0",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_debug",
+    "jp": "E:\\works\\古いプロジェクト\\剣の街の異邦人シリーズ\\新釈・剣の街の異邦人\\NewSoA\\SwordOfAlien\\SrcCode\\Town\\townMain.cpp",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 144,
+    "locked": true,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "50cc12f55615a1d1",
+    "meta": {
+      "file_offset": "0x1DE2B0",
+      "orig_bytes": 144,
+      "is_likely_debug": true,
+      "lock_reason": "source_path"
+    },
+    "translation_status": "locked",
+    "review_status": "not_applicable",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1341_1dec78",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "新釈・剣の街の異邦人 ～黒の宮殿～",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 49,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "5ffa5ba4777d1552",
+    "meta": {
+      "file_offset": "0x1DEC78",
+      "orig_bytes": 49,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1342_1df914",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "サインアウトされました。\n再度サインインしますか？",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 73,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "264bac27a0623291",
+    "meta": {
+      "file_offset": "0x1DF914",
+      "orig_bytes": 73,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/eboot/1343_2085b8",
+    "game": "nsoa",
+    "source_file": "decrypted/nsoa.self",
+    "category": "eboot_ui",
+    "jp": "剣の町の異邦人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": 21,
+    "locked": false,
+    "rebuild_supported": true,
+    "controls": [],
+    "jp_sha256": "3cee163015411c17",
+    "meta": {
+      "file_offset": "0x2085B8",
+      "orig_bytes": 21,
+      "is_likely_debug": false
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/title-name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_header",
+    "jp": "新釈・剣の街の異邦人 ～黒の宮殿～",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5ffa5ba4777d1552",
+    "meta": {
+      "xml_tag": "title-name"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/title-detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_header",
+    "jp": "新釈・剣の街の異邦人 トロフィーセット",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "acbbb2eb00ad64e1",
+    "meta": {
+      "xml_tag": "title-detail"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t000_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・剣の街の異邦人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b020c33d9487318c",
+    "meta": {
+      "trophy_id": "000",
+      "field": "name",
+      "ttype": "P"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t000_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "新釈・剣の街の異邦人　黒の宮殿の全トロフィーを取得しました。\nここまで遊んでくれてありがとう！",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [
+      "\n"
+    ],
+    "jp_sha256": "5b3cd569eb2c324c",
+    "meta": {
+      "trophy_id": "000",
+      "field": "detail",
+      "ttype": "P"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t001_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・異邦人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5c7e09f6cbd17fc8",
+    "meta": {
+      "trophy_id": "001",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t001_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "選ばれし者として異邦人ギルドに登録されました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a1acff58cc3bc6e5",
+    "meta": {
+      "trophy_id": "001",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t002_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・旅立ち",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e57462cd3b5321e9",
+    "meta": {
+      "trophy_id": "002",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t002_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "迷宮に潜む血統種の討伐を開始しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "601eb44e3994153e",
+    "meta": {
+      "trophy_id": "002",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t003_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・わしのともだち",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9f65c1b4099d8fd0",
+    "meta": {
+      "trophy_id": "003",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t003_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "グヌータからの依頼を達成しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "edc729a6f7e16867",
+    "meta": {
+      "trophy_id": "003",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t004_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・魂を削る粉末",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5999619ed2ff57c6",
+    "meta": {
+      "trophy_id": "004",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t004_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ラ・マンサを討伐し、クエスト【毒には毒を】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9dd955cb09e88e5e",
+    "meta": {
+      "trophy_id": "004",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t005_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・鬼教官",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b39d4206bb87b1dd",
+    "meta": {
+      "trophy_id": "005",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t005_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "甲冑兵の評価試験を行い、クエスト【甲冑兵との立ち会い】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f34c71b28c0b5175",
+    "meta": {
+      "trophy_id": "005",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t006_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・意図せぬ厄災",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9e308cbb2aed003c",
+    "meta": {
+      "trophy_id": "006",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t006_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "モノリスにて儀式を行い、クエスト【異界への扉】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "52d7c6aae998f444",
+    "meta": {
+      "trophy_id": "006",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t007_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・ドラゴンキラー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "97cc4a3148233bd4",
+    "meta": {
+      "trophy_id": "007",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t007_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "デスドラゴンを討伐し、クエスト【老人の助言】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c6099d2af349213b",
+    "meta": {
+      "trophy_id": "007",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t008_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・商会のなわばり",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0109503e5fed34de",
+    "meta": {
+      "trophy_id": "008",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t008_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "兄弟団からの依頼を達成し、クエスト【不死鳥の兄弟団】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "566e4ee1ae2a1171",
+    "meta": {
+      "trophy_id": "008",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t009_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・狂気の裏切り",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0cc7738517c07691",
+    "meta": {
+      "trophy_id": "009",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t009_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "廃者の谷に赴き、クエスト【キョウからの呼び出し】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a018d0c432cd0ebc",
+    "meta": {
+      "trophy_id": "009",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t010_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・アンナとの別離",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0bbb50c77887ae33",
+    "meta": {
+      "trophy_id": "010",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t010_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "クエスト【不意の旅立ち】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "691789bdaac3755b",
+    "meta": {
+      "trophy_id": "010",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t011_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・水底に沈む秘密",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5f83a1b6f26d6a88",
+    "meta": {
+      "trophy_id": "011",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t011_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "湖の最深部に辿り着き、マリリスの秘密を知りました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6f05429f99b8bc8e",
+    "meta": {
+      "trophy_id": "011",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t012_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・アルムの覚醒",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9f5b93427e858068",
+    "meta": {
+      "trophy_id": "012",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t012_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "老人の魔手から逃れ、クエスト【始まりの地へ】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c5a468bea2e18202",
+    "meta": {
+      "trophy_id": "012",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t013_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・凍りついた真実",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "524e4c6a7d2812ff",
+    "meta": {
+      "trophy_id": "013",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t013_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "氷結の廟の最深部へと到達しました。 ",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d12102c9c9e31149",
+    "meta": {
+      "trophy_id": "013",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t014_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・天空の船の墓場",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "319b3b854a666e24",
+    "meta": {
+      "trophy_id": "014",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t014_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "カロンを討伐し、クエスト【嵐の廟へ】を完了しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "97c3c124a4e644eb",
+    "meta": {
+      "trophy_id": "014",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t015_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・裏切り者の末路",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "f8d101ceab1e5c7e",
+    "meta": {
+      "trophy_id": "015",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t015_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ギルドを襲撃したキョウを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1c6d73c47cec050d",
+    "meta": {
+      "trophy_id": "015",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t016_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・神の御心",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "4b83d3512fc752fd",
+    "meta": {
+      "trophy_id": "016",
+      "field": "name",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t016_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ストーリーのエンディングに到達しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "61dd8b0a076be1d8",
+    "meta": {
+      "trophy_id": "016",
+      "field": "detail",
+      "ttype": "G"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t017_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・竜の神に選ばれし者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6017c96f7ea62201",
+    "meta": {
+      "trophy_id": "017",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t017_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "竜の神の試練を終え、運命の鎖から解き放たれました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e8799b9b91c3e825",
+    "meta": {
+      "trophy_id": "017",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t018_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "救済の始まり",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8e89633944483fef",
+    "meta": {
+      "trophy_id": "018",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t018_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "魂のかけらを入手しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1a6555e367520bd5",
+    "meta": {
+      "trophy_id": "018",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t019_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "白き魂の救済",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9a3d0dd95990d246",
+    "meta": {
+      "trophy_id": "019",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t019_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "迷える白き魂を救済しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "656dcaf452847092",
+    "meta": {
+      "trophy_id": "019",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t020_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "黒き魂の救済",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "df9403df78d3c74f",
+    "meta": {
+      "trophy_id": "020",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t020_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "迷える黒き魂を救済しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2026c7688431edff",
+    "meta": {
+      "trophy_id": "020",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t021_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "時を遡る奇跡",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "364aceeb68b23144",
+    "meta": {
+      "trophy_id": "021",
+      "field": "name",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t021_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "過去へ遡り、器の者との決戦を再体験しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d2118e6bf0215e46",
+    "meta": {
+      "trophy_id": "021",
+      "field": "detail",
+      "ttype": "S"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t022_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・血統種狩人",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e7fc6a12f3856eec",
+    "meta": {
+      "trophy_id": "022",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t022_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種の再討伐を行いました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1ccbc59562874bf7",
+    "meta": {
+      "trophy_id": "022",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t023_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・蝶採集家",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "be28c63be58747d4",
+    "meta": {
+      "trophy_id": "023",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t023_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "蝶の巣を発見しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "526fc6b7c89076c3",
+    "meta": {
+      "trophy_id": "023",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t024_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・幻の小刀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e71e3f6288b8d29d",
+    "meta": {
+      "trophy_id": "024",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t024_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "小村正を入手しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a5b6803cb1ee9c47",
+    "meta": {
+      "trophy_id": "024",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t025_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・幻の妖刀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "a3aac1d07cdb26c8",
+    "meta": {
+      "trophy_id": "025",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t025_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "幻の妖刀、村正を入手しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "fcd2525bcb447977",
+    "meta": {
+      "trophy_id": "025",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t026_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・忌まわしき呪刀",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6a7e4ffae74823cb",
+    "meta": {
+      "trophy_id": "026",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t026_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "呪われし最強の巨刀を入手しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b362197002194f08",
+    "meta": {
+      "trophy_id": "026",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t027_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・棚からぼた餅",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "5c0cfc1469b2d99b",
+    "meta": {
+      "trophy_id": "027",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t027_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "物干しから盗まれたグルルバの赤パンを取り戻しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "c2a5d87f3cb3383d",
+    "meta": {
+      "trophy_id": "027",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t028_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・漁夫の利",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6d27e5092c9b1698",
+    "meta": {
+      "trophy_id": "028",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t028_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "物干しから盗まれたアンナの下着を取り戻しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3e88e861520fa114",
+    "meta": {
+      "trophy_id": "028",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t029_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ｅランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "ca9b44dc542bbc72",
+    "meta": {
+      "trophy_id": "029",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t029_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ｅランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9e18147738044c26",
+    "meta": {
+      "trophy_id": "029",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t030_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ｄランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "6cc530bdd2aea433",
+    "meta": {
+      "trophy_id": "030",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t030_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ｄランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "e45972bab98d7ef2",
+    "meta": {
+      "trophy_id": "030",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t031_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ｃランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "2f01d65ab5bbaee4",
+    "meta": {
+      "trophy_id": "031",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t031_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ｃランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "9372358a01fbd8ca",
+    "meta": {
+      "trophy_id": "031",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t032_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ｂランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "93fde79e30df743b",
+    "meta": {
+      "trophy_id": "032",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t032_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ｂランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "212dda9d3ce9b9fe",
+    "meta": {
+      "trophy_id": "032",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t033_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ａランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b124f776581433ec",
+    "meta": {
+      "trophy_id": "033",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t033_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ａランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "42ec3f209e7c0c07",
+    "meta": {
+      "trophy_id": "033",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t034_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・Ｓランクアイテムコレクター",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "781760ed00473416",
+    "meta": {
+      "trophy_id": "034",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t034_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "Ｓランクの装備アイテムを手に入れました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "4990c1c8e8db18ad",
+    "meta": {
+      "trophy_id": "034",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t035_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・待ち伏せ初級者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3848a5993f1f28c0",
+    "meta": {
+      "trophy_id": "035",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t035_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "初めて待ち伏せ戦闘に勝利しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3416dc6a41869e17",
+    "meta": {
+      "trophy_id": "035",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t036_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・待ち伏せ中級者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d2c47d1ff48c9e1a",
+    "meta": {
+      "trophy_id": "036",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t036_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "待ち伏せ戦闘に２０回勝利しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "792ca47db49ab57b",
+    "meta": {
+      "trophy_id": "036",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t037_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・待ち伏せ上級者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d4bf8c8890e816ba",
+    "meta": {
+      "trophy_id": "037",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t037_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "待ち伏せ戦闘に５０回勝利しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "92a46e2ac9c5527e",
+    "meta": {
+      "trophy_id": "037",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t038_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "偉業への挑戦者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "bf347236aec4f41e",
+    "meta": {
+      "trophy_id": "038",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t038_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "初めて討伐チャレンジに成功しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "66a66a83ef9cfd49",
+    "meta": {
+      "trophy_id": "038",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t039_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "戦闘の熟達者",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "629112b0789b59c2",
+    "meta": {
+      "trophy_id": "039",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t039_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "討伐チャレンジに５回成功しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "433b155b0f3da38c",
+    "meta": {
+      "trophy_id": "039",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t040_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "防御は最大の攻撃なり",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8e553cb060e1d80d",
+    "meta": {
+      "trophy_id": "040",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t040_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ガードカウンターに１０回成功しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "189ff6d36a3d6e8e",
+    "meta": {
+      "trophy_id": "040",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t041_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・チョコレートマニア",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "3000465e3b4b70bb",
+    "meta": {
+      "trophy_id": "041",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t041_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種ムカブ・ザ・サードを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "38ec03d98c866c0f",
+    "meta": {
+      "trophy_id": "041",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t042_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・意外な強敵",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1b4963a81c968893",
+    "meta": {
+      "trophy_id": "042",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t042_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種ブルーヘッドを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "962e3fabc7c78ba6",
+    "meta": {
+      "trophy_id": "042",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t043_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・遅れてきた英雄",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "1f6d2c1cff5e14e1",
+    "meta": {
+      "trophy_id": "043",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t043_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種キャプテン・ゴーストを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0957a7443a19c02f",
+    "meta": {
+      "trophy_id": "043",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t044_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・大飯食らい",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "8bdfff2ccc2aacf5",
+    "meta": {
+      "trophy_id": "044",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t044_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種ユルムンガンドを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "0396d165f1626d57",
+    "meta": {
+      "trophy_id": "044",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t045_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・バタフライエフェクト",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "588cda105a20bdb7",
+    "meta": {
+      "trophy_id": "045",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t045_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "血統種トリコロールを討伐しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d9a3a2c3b82b2361",
+    "meta": {
+      "trophy_id": "045",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t046_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "逸品への道",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "d541706dcb8166e0",
+    "meta": {
+      "trophy_id": "046",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t046_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "ギリウスに装備品を１０回強化してもらいました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "28d8925ff27a4253",
+    "meta": {
+      "trophy_id": "046",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t047_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "新釈・サポートメンバー",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "b72a6611b0f7705a",
+    "meta": {
+      "trophy_id": "047",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t047_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "初めて自分でキャラクターを作りました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "41d5953bd41c9165",
+    "meta": {
+      "trophy_id": "047",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t048_name",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_name",
+    "jp": "ギルド警備員",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "06d2b0bdc1a3527f",
+    "meta": {
+      "trophy_id": "048",
+      "field": "name",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  },
+  {
+    "id": "nsoa/trophy/t048_detail",
+    "game": "nsoa",
+    "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
+    "category": "trophy_detail",
+    "jp": "初めてフリーマンの団員が誕生しました。",
+    "zh": "",
+    "speaker": "",
+    "encoding": "utf-8",
+    "max_bytes": null,
+    "locked": false,
+    "rebuild_supported": false,
+    "controls": [],
+    "jp_sha256": "04c9ecaccdadea2b",
+    "meta": {
+      "trophy_id": "048",
+      "field": "detail",
+      "ttype": "B"
+    },
+    "translation_status": "pending_translation",
+    "review_status": "needs_review",
+    "review_flags": [
+      "audit_manual_translation_required",
+      "audit_no_reference_match",
+      "extract_only"
+    ]
+  }
+]

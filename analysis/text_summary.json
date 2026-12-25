@@ -1,0 +1,238 @@
+{
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "games": {
+    "nsor": {
+      "game": "nsor",
+      "title_jp": "蒼き翼のシュバリエ",
+      "title_en": "Savior of Sapphire Wings",
+      "master_json": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\text_json\\nsor_all_text_zh_jp.json",
+      "total_records": 50789,
+      "unique_jp": 39682,
+      "total_jp_chars": 841653,
+      "locked_records": 19,
+      "sources": {
+        "event_script": {
+          "records": 40302,
+          "unique_jp": 30715,
+          "jp_chars": 499297,
+          "locked": 0
+        },
+        "tablepack_board": {
+          "records": 166,
+          "unique_jp": 135,
+          "jp_chars": 5244,
+          "locked": 0
+        },
+        "tablepack_chrprof": {
+          "records": 140,
+          "unique_jp": 132,
+          "jp_chars": 2307,
+          "locked": 0
+        },
+        "tablepack_chrtbl": {
+          "records": 26,
+          "unique_jp": 22,
+          "jp_chars": 129,
+          "locked": 0
+        },
+        "tablepack_class": {
+          "records": 44,
+          "unique_jp": 44,
+          "jp_chars": 1706,
+          "locked": 11
+        },
+        "tablepack_enemy": {
+          "records": 746,
+          "unique_jp": 487,
+          "jp_chars": 8343,
+          "locked": 0
+        },
+        "tablepack_exboard": {
+          "records": 4752,
+          "unique_jp": 4752,
+          "jp_chars": 241757,
+          "locked": 0
+        },
+        "tablepack_floor": {
+          "records": 377,
+          "unique_jp": 96,
+          "jp_chars": 1729,
+          "locked": 0
+        },
+        "tablepack_item": {
+          "records": 2076,
+          "unique_jp": 1384,
+          "jp_chars": 25158,
+          "locked": 0
+        },
+        "tablepack_partyskill": {
+          "records": 44,
+          "unique_jp": 44,
+          "jp_chars": 747,
+          "locked": 0
+        },
+        "tablepack_race": {
+          "records": 28,
+          "unique_jp": 28,
+          "jp_chars": 272,
+          "locked": 7
+        },
+        "tablepack_skill": {
+          "records": 169,
+          "unique_jp": 169,
+          "jp_chars": 2836,
+          "locked": 0
+        },
+        "tablepack_spell": {
+          "records": 207,
+          "unique_jp": 207,
+          "jp_chars": 3964,
+          "locked": 0
+        },
+        "tablepack_towndefault": {
+          "records": 25,
+          "unique_jp": 25,
+          "jp_chars": 106,
+          "locked": 0
+        },
+        "tablepack_trappoint": {
+          "records": 135,
+          "unique_jp": 34,
+          "jp_chars": 2815,
+          "locked": 0
+        },
+        "tutorial": {
+          "records": 565,
+          "unique_jp": 558,
+          "jp_chars": 15646,
+          "locked": 0
+        },
+        "eboot_ui": {
+          "records": 917,
+          "unique_jp": 916,
+          "jp_chars": 28178,
+          "locked": 1
+        },
+        "trophy_sfm": {
+          "records": 70,
+          "unique_jp": 69,
+          "jp_chars": 1419,
+          "locked": 0
+        }
+      }
+    },
+    "nsoa": {
+      "game": "nsoa",
+      "title_jp": "新釈・剣の街の異邦人",
+      "title_en": "Stranger of Sword City Revisited",
+      "master_json": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\text_json\\nsoa_all_text_zh_jp.json",
+      "total_records": 24653,
+      "unique_jp": 18025,
+      "total_jp_chars": 352015,
+      "locked_records": 26,
+      "sources": {
+        "event_script": {
+          "records": 17861,
+          "unique_jp": 12975,
+          "jp_chars": 222612,
+          "locked": 0
+        },
+        "tablepack_board": {
+          "records": 271,
+          "unique_jp": 154,
+          "jp_chars": 10926,
+          "locked": 0
+        },
+        "tablepack_class": {
+          "records": 99,
+          "unique_jp": 60,
+          "jp_chars": 915,
+          "locked": 0
+        },
+        "tablepack_enemy": {
+          "records": 1264,
+          "unique_jp": 759,
+          "jp_chars": 16960,
+          "locked": 0
+        },
+        "tablepack_floor": {
+          "records": 264,
+          "unique_jp": 121,
+          "jp_chars": 912,
+          "locked": 0
+        },
+        "tablepack_item": {
+          "records": 2136,
+          "unique_jp": 1476,
+          "jp_chars": 24704,
+          "locked": 0
+        },
+        "tablepack_pskill": {
+          "records": 96,
+          "unique_jp": 95,
+          "jp_chars": 1966,
+          "locked": 0
+        },
+        "tablepack_race": {
+          "records": 15,
+          "unique_jp": 15,
+          "jp_chars": 217,
+          "locked": 0
+        },
+        "tablepack_skill": {
+          "records": 232,
+          "unique_jp": 232,
+          "jp_chars": 3901,
+          "locked": 0
+        },
+        "tablepack_skillTree": {
+          "records": 72,
+          "unique_jp": 35,
+          "jp_chars": 1356,
+          "locked": 0
+        },
+        "tablepack_spell": {
+          "records": 200,
+          "unique_jp": 192,
+          "jp_chars": 2782,
+          "locked": 0
+        },
+        "tablepack_preset": {
+          "records": 12,
+          "unique_jp": 12,
+          "jp_chars": 53,
+          "locked": 0
+        },
+        "tutorial": {
+          "records": 687,
+          "unique_jp": 682,
+          "jp_chars": 19472,
+          "locked": 0
+        },
+        "eboot_ui": {
+          "records": 1344,
+          "unique_jp": 1267,
+          "jp_chars": 43699,
+          "locked": 26
+        },
+        "trophy_sfm": {
+          "records": 100,
+          "unique_jp": 100,
+          "jp_chars": 1540,
+          "locked": 0
+        }
+      }
+    }
+  },
+  "shared_param_sfo": {
+    "records": 2
+  },
+  "combined": {
+    "master_json": "E:\\Gemini\\pcsg01281-chevalier\\outputs\\text_json\\all_text_zh_jp.json",
+    "total_records": 75444,
+    "unique_jp": 56939,
+    "total_jp_chars": 1193686,
+    "locked_records": 45
+  }
+}

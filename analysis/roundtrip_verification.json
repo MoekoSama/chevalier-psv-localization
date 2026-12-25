@@ -1,0 +1,97 @@
+{
+  "title_id": "PCSG01281",
+  "app_ver": "01.10",
+  "containers": {
+    "psarc_archives": {
+      "nsor/image.pac": {
+        "entries": 460,
+        "bad_md5": 0
+      },
+      "nsor/sound.pac": {
+        "entries": 188,
+        "bad_md5": 0
+      },
+      "nsoa/image.pac": {
+        "entries": 508,
+        "bad_md5": 0
+      },
+      "nsoa/sound.pac": {
+        "entries": 2349,
+        "bad_md5": 0
+      }
+    },
+    "psarc_build_roundtrip": "PASS",
+    "tablepack_lzss_roundtrip": {
+      "nsor": 26,
+      "nsoa": 23
+    }
+  },
+  "r01_overwrite_guards": {
+    "per_source_zh_blocked": true,
+    "corrupted_json_blocked": true,
+    "existing_png_blocked": true
+  },
+  "text_pipelines": {
+    "nsor": {
+      "identity_rebuild": "PASS",
+      "tablepack_nonempty_identity_tables": 14,
+      "unlocked_player_eboot_messages_verified": 2,
+      "nsoa_item_marker_hits": null,
+      "live_zh_injection": {
+        "event_script": 3,
+        "table_tablepack": 1,
+        "tutorial": 1,
+        "eboot.bin": 1
+      },
+      "negative_tests_passed": 12
+    },
+    "nsoa": {
+      "identity_rebuild": "PASS",
+      "tablepack_nonempty_identity_tables": 11,
+      "unlocked_player_eboot_messages_verified": 2,
+      "nsoa_item_marker_hits": 14,
+      "live_zh_injection": {
+        "event_script": 4,
+        "table_tablepack": 1,
+        "tutorial": 1,
+        "nsoa.self": 1
+      },
+      "negative_tests_passed": 15
+    }
+  },
+  "image_pipelines": {
+    "manifest_pngs_verified": 2910,
+    "all_bgra_noop_byte_identical": 84,
+    "bmp8_alpha_localized_zero_outside_diff": 2,
+    "bmp8_opaque_alpha_rejection": 2,
+    "multiframe_roundtrip": 2,
+    "r05_full_palette_strict_rejected": true,
+    "r05_nearest_locked_zero_outside": true,
+    "r05_force_bgra_lossless": true
+  },
+  "font_pipelines": {
+    "nsor": {
+      "mapped_chars": 6792,
+      "u2s_asymmetric_entries": 0,
+      "s2u_compat_aliases": 377,
+      "ext_chars_luo_mu_verified": true,
+      "fonts_verified": {
+        "fontdata_fontdata01.exp": 11189,
+        "fontdata_fontdata02.exp": 11189
+      },
+      "ideographic_space_0x8140_preserved": true
+    },
+    "nsoa": {
+      "mapped_chars": 6792,
+      "u2s_asymmetric_entries": 0,
+      "s2u_compat_aliases": 377,
+      "ext_chars_luo_mu_verified": true,
+      "fonts_verified": {
+        "fontdata_fontdata01.exp": 11168,
+        "fontdata_fontdata02.exp": 11189
+      },
+      "ideographic_space_0x8140_preserved": true
+    }
+  },
+  "overall_status": "ALL_PASS"
+}
