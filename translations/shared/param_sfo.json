@@ -8,7 +8,7 @@
       "source_file": "sce_sys/param.sfo",
       "category": "param_sfo",
       "jp": "蒼き翼のシュバリエ",
-      "zh": "",
+      "zh": "苍翼的骑士",
       "speaker": "",
       "encoding": "utf-8",
       "max_bytes": 127,
@@ -19,7 +19,7 @@
       "meta": {
         "key": "TITLE"
       },
-      "translation_status": "pending_translation",
+      "translation_status": "translated",
       "review_status": "needs_review",
       "review_flags": [
         "extract_only"
@@ -31,7 +31,7 @@
       "source_file": "sce_sys/param.sfo",
       "category": "param_sfo",
       "jp": "蒼き翼のシュバリエ",
-      "zh": "",
+      "zh": "苍翼的骑士",
       "speaker": "",
       "encoding": "utf-8",
       "max_bytes": 127,
@@ -42,7 +42,7 @@
       "meta": {
         "key": "STITLE"
       },
-      "translation_status": "pending_translation",
+      "translation_status": "translated",
       "review_status": "needs_review",
       "review_flags": [
         "extract_only"
