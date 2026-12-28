@@ -5,7 +5,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "【現代への帰還者　計%s名】",
-    "zh": "",
+    "zh": "【返回现代者　共%s名】",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 38,
@@ -20,8 +20,8 @@
       "orig_bytes": 38,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -30,7 +30,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　……それはまさしく奇跡だった……",
-    "zh": "",
+    "zh": "　　　　　　　……那简直就是奇迹……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -43,8 +43,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -53,7 +53,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　白い宝珠の輝きは「彼女」の魂を\n　　　　　　　現代へと導いた。そして……",
-    "zh": "",
+    "zh": "　　　　　　　白色宝珠的光芒将“她”的灵魂\n　　　　　　　引导回了现代。然后……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 127,
@@ -68,8 +68,8 @@
       "orig_bytes": 127,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -78,7 +78,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　　彼女は愛する者の所へ帰った。",
-    "zh": "",
+    "zh": "　　　　　　　　她回到了心爱之人的身边。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -91,8 +91,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -101,7 +101,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　剣の街で抱いた想いを伝えるには\n　　　　　　　まだまだ年月が必要だろう。",
-    "zh": "",
+    "zh": "　　　　　　　若要传达在剑之街怀抱的心意\n　　　　　　　大概还需要漫长的岁月吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 127,
@@ -116,8 +116,8 @@
       "orig_bytes": 127,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -126,7 +126,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　　でもいつか通じ合えるはず……",
-    "zh": "",
+    "zh": "　　　　　　　　但总有一天定能心意相通……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -139,8 +139,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -149,7 +149,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　今の彼女にはそのための時間があるのだから。",
-    "zh": "",
+    "zh": "　　　　　如今的她，已经拥有为此所需的时间。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 78,
@@ -162,8 +162,8 @@
       "orig_bytes": 78,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -172,7 +172,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　　黒い宝珠の輝きは「彼」の魂を\n　　　　　　　　現代へと導いた。そして……",
-    "zh": "",
+    "zh": "　　　　　　　　黑色宝珠的光芒将“他”的灵魂\n　　　　　　　　引导回了现代。然后……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 130,
@@ -187,8 +187,8 @@
       "orig_bytes": 130,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -197,7 +197,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　　　彼はこの世界へと戻ってきた。",
-    "zh": "",
+    "zh": "　　　　　　　　他回到了这个世界。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -210,8 +210,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -220,7 +220,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　だが、かつての日常には戻れなかった。",
-    "zh": "",
+    "zh": "　　　　　　然而，他再也回不到从前的日常。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 72,
@@ -233,8 +233,8 @@
       "orig_bytes": 72,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -243,7 +243,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　やがて彼は特殊部隊に入り、戦火へ身を投じる。",
-    "zh": "",
+    "zh": "　　　　不久他加入了特种部队，投身于战火之中。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 78,
@@ -256,8 +256,8 @@
       "orig_bytes": 78,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -266,7 +266,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "　　　　　　いつか再び、血に塗れるその日まで\n　　　　　　『選ばれし者』として戦うために……",
-    "zh": "",
+    "zh": "　　　　　　为了在某天再次浴血奋战的那一刻到来\n　　　　　　作为“被选中者”而战……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 136,
@@ -281,8 +281,8 @@
       "orig_bytes": 136,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -291,7 +291,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "来栖　アンナ",
-    "zh": "",
+    "zh": "来栖　安娜",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -304,8 +304,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -314,7 +314,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "維光　響",
-    "zh": "",
+    "zh": "维光　响",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -327,8 +327,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -337,7 +337,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "セーブデータをロード中……",
-    "zh": "",
+    "zh": "正在读取存档数据……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -350,7 +350,7 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -362,7 +362,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "データをロードしました！",
-    "zh": "",
+    "zh": "已读取数据！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -375,8 +375,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -385,7 +385,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "このセーブデータを上書きしますか？",
-    "zh": "",
+    "zh": "要覆盖此存档数据吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -398,7 +398,7 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -410,7 +410,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "『剣の街の異邦人』のセーブデータを作成します。\nよろしいですか？",
-    "zh": "",
+    "zh": "将创建《剑之街的异邦人》的存档数据。\n确定吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 94,
@@ -425,7 +425,7 @@
       "orig_bytes": 94,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -438,7 +438,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "保存しています。\n本体の電源を切らないでください。",
-    "zh": "",
+    "zh": "正在保存。\n请勿关闭主机电源。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 73,
@@ -453,8 +453,8 @@
       "orig_bytes": 73,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -463,7 +463,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "データをセーブしました！",
-    "zh": "",
+    "zh": "已保存数据！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -476,8 +476,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -486,7 +486,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "サインアウトされました。\nサインインするまではランキングボードへのスコア登録は行われません。\n再度サインインしますか？",
-    "zh": "",
+    "zh": "已登出。\n在重新登录之前，分数不会登记至排行榜。\n要重新登录吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 173,
@@ -502,7 +502,7 @@
       "orig_bytes": 173,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -514,7 +514,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "現在よりも新しいバージョンで作成されたセーブデータ\nです。セーブデータをロードするためには、アプリケー\nションを最新バージョンにアップデートしてください。",
-    "zh": "",
+    "zh": "该存档数据由较新版本创建。\n若要读取该存档数据，请将应用\n程序更新至最新版本。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 227,
@@ -530,7 +530,7 @@
       "orig_bytes": 227,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -542,7 +542,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "セーブデータに含まれる追加コンテンツと\nインストール済みのコンテンツが一致しないため、\nこのセーブデータは使用できません。",
-    "zh": "",
+    "zh": "存档数据中包含的追加内容与\n已安装的内容不一致，\n无法使用此存档数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 179,
@@ -558,7 +558,7 @@
       "orig_bytes": 179,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -570,7 +570,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "以前に適用した追加コンテンツを\n全て再ダウンロードしてください。",
-    "zh": "",
+    "zh": "请重新下载此前应用过的\n全部追加内容。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 94,
@@ -585,8 +585,8 @@
       "orig_bytes": 94,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -595,7 +595,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "このセーブデータは体験版で使用できません。",
-    "zh": "",
+    "zh": "该存档数据无法在体验版中使用。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -608,7 +608,7 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_platform_review"
@@ -620,7 +620,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "ダミー",
-    "zh": "",
+    "zh": "虚拟项",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 9,
@@ -633,7 +633,7 @@
       "orig_bytes": 9,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -646,7 +646,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータを復元中です",
-    "zh": "",
+    "zh": "正在恢复系统数据",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -659,8 +659,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -669,7 +669,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータを保存中です",
-    "zh": "",
+    "zh": "正在保存系统数据",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -682,8 +682,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -692,7 +692,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータを保存しました。\nオプションの設定が初期化されました。",
-    "zh": "",
+    "zh": "已保存系统数据。\n设置选项已初始化。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 100,
@@ -707,8 +707,8 @@
       "orig_bytes": 100,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -717,7 +717,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータに存在しないセーブデータを見つけました。\nシステムデータを更新します。",
-    "zh": "",
+    "zh": "发现了不存在于系统数据中的存档数据。\n正在更新系统数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 124,
@@ -732,7 +732,7 @@
       "orig_bytes": 124,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -745,7 +745,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータを更新しています。",
-    "zh": "",
+    "zh": "正在更新系统数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -758,7 +758,7 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -771,7 +771,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "システムデータを保存しました。",
-    "zh": "",
+    "zh": "已保存系统数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -784,8 +784,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -875,7 +875,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "範囲外の数値が指定されました(%d)\n",
-    "zh": "",
+    "zh": "指定了超出范围的数值(%d)\n",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 47,
@@ -891,8 +891,8 @@
       "orig_bytes": 47,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -928,7 +928,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "ネットワークに接続できませんでした。\n再接続しますか？\nネットワーク機能が有効になっているか\n確認してください。",
-    "zh": "",
+    "zh": "无法连接至网络。\n要重新连接吗？\n请确认网络功能是否\n已开启。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 162,
@@ -945,7 +945,7 @@
       "orig_bytes": 162,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -958,7 +958,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "変更を反映せずに終了します。よろしいですか？",
-    "zh": "",
+    "zh": "将不应用变更并退出。确定吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -971,8 +971,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -981,7 +981,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "ダミー施設",
-    "zh": "",
+    "zh": "虚拟设施",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 15,
@@ -994,8 +994,8 @@
       "orig_bytes": 15,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1004,7 +1004,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "全景",
-    "zh": "",
+    "zh": "全景",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 6,
@@ -1017,7 +1017,7 @@
       "orig_bytes": 6,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_unchanged"
@@ -1029,7 +1029,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "異邦人ギルド",
-    "zh": "",
+    "zh": "异邦人公会",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -1042,8 +1042,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1052,7 +1052,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "王宮",
-    "zh": "",
+    "zh": "王宫",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 6,
@@ -1065,8 +1065,8 @@
       "orig_bytes": 6,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1075,7 +1075,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "メデル商会",
-    "zh": "",
+    "zh": "梅德尔商会",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 15,
@@ -1088,8 +1088,8 @@
       "orig_bytes": 15,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1098,7 +1098,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "居住区",
-    "zh": "",
+    "zh": "居住区",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 9,
@@ -1111,7 +1111,7 @@
       "orig_bytes": 9,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_unchanged"
@@ -1123,7 +1123,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "団長室",
-    "zh": "",
+    "zh": "团长室",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 9,
@@ -1136,8 +1136,8 @@
       "orig_bytes": 9,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1146,7 +1146,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "商店",
-    "zh": "",
+    "zh": "商店",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 6,
@@ -1159,7 +1159,7 @@
       "orig_bytes": 6,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_unchanged"
@@ -1171,7 +1171,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "戻る",
-    "zh": "",
+    "zh": "返回",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 6,
@@ -1184,8 +1184,8 @@
       "orig_bytes": 6,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1194,7 +1194,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "%s に進入します。\nよろしいですか？",
-    "zh": "",
+    "zh": "即将进入 %s。\n确定吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 49,
@@ -1210,8 +1210,8 @@
       "orig_bytes": 49,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1247,7 +1247,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "新釈・剣の街の異邦人 ～黒の宮殿～",
-    "zh": "",
+    "zh": "新释·剑之街的异邦人 ～黑之宫殿～",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 49,
@@ -1260,7 +1260,7 @@
       "orig_bytes": 49,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1273,7 +1273,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "サインアウトされました。\n再度サインインしますか？",
-    "zh": "",
+    "zh": "已登出。\n要重新登录吗？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 73,
@@ -1288,7 +1288,7 @@
       "orig_bytes": 73,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1301,7 +1301,7 @@
     "source_file": "decrypted/nsoa.self",
     "category": "eboot_ui",
     "jp": "剣の町の異邦人",
-    "zh": "",
+    "zh": "剑之街的异邦人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 21,
@@ -1314,7 +1314,7 @@
       "orig_bytes": 21,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1327,7 +1327,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_header",
     "jp": "新釈・剣の街の異邦人 ～黒の宮殿～",
-    "zh": "",
+    "zh": "新释·剑之街的异邦人 ～黑之宫殿～",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1338,7 +1338,7 @@
     "meta": {
       "xml_tag": "title-name"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1352,7 +1352,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_header",
     "jp": "新釈・剣の街の異邦人 トロフィーセット",
-    "zh": "",
+    "zh": "新释·剑之街的异邦人 奖杯组",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1363,7 +1363,7 @@
     "meta": {
       "xml_tag": "title-detail"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1377,7 +1377,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・剣の街の異邦人",
-    "zh": "",
+    "zh": "新释·剑之街的异邦人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1390,7 +1390,7 @@
       "field": "name",
       "ttype": "P"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1404,7 +1404,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "新釈・剣の街の異邦人　黒の宮殿の全トロフィーを取得しました。\nここまで遊んでくれてありがとう！",
-    "zh": "",
+    "zh": "已获取《新释·剑之街的异邦人　黑之宫殿》的全部奖杯。\n感谢您游玩至此！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1419,7 +1419,7 @@
       "field": "detail",
       "ttype": "P"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1433,7 +1433,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・異邦人",
-    "zh": "",
+    "zh": "新释·异邦人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1446,7 +1446,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1460,7 +1460,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "選ばれし者として異邦人ギルドに登録されました。",
-    "zh": "",
+    "zh": "作为被选中者登记进了异邦人公会。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1473,7 +1473,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1487,7 +1487,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・旅立ち",
-    "zh": "",
+    "zh": "新释·启程",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1500,7 +1500,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1514,7 +1514,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "迷宮に潜む血統種の討伐を開始しました。",
-    "zh": "",
+    "zh": "开始讨伐潜伏于迷宫中的血统种。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1527,7 +1527,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1541,7 +1541,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・わしのともだち",
-    "zh": "",
+    "zh": "新释·俺的朋友",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1554,7 +1554,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1568,7 +1568,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "グヌータからの依頼を達成しました。",
-    "zh": "",
+    "zh": "完成了格努塔的委托。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1581,7 +1581,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1595,7 +1595,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・魂を削る粉末",
-    "zh": "",
+    "zh": "新释·削魂粉末",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1608,7 +1608,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1622,7 +1622,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ラ・マンサを討伐し、クエスト【毒には毒を】を完了しました。",
-    "zh": "",
+    "zh": "讨伐拉·曼萨，完成了任务【以毒攻毒】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1635,7 +1635,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1649,7 +1649,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・鬼教官",
-    "zh": "",
+    "zh": "新释·魔鬼教官",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1662,7 +1662,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1676,7 +1676,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "甲冑兵の評価試験を行い、クエスト【甲冑兵との立ち会い】を完了しました。",
-    "zh": "",
+    "zh": "进行甲胄兵评估测试，完成了任务【与甲胄兵交手】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1689,7 +1689,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1703,7 +1703,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・意図せぬ厄災",
-    "zh": "",
+    "zh": "新释·意外灾厄",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1716,7 +1716,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1730,7 +1730,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "モノリスにて儀式を行い、クエスト【異界への扉】を完了しました。",
-    "zh": "",
+    "zh": "在独石碑举行仪式，完成了任务【通往异界之门】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1743,7 +1743,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1757,7 +1757,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・ドラゴンキラー",
-    "zh": "",
+    "zh": "新释·屠龙者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1770,7 +1770,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1784,7 +1784,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "デスドラゴンを討伐し、クエスト【老人の助言】を完了しました。",
-    "zh": "",
+    "zh": "讨伐死亡之龙，完成了任务【老人的建言】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1797,7 +1797,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1811,7 +1811,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・商会のなわばり",
-    "zh": "",
+    "zh": "新释·商会的地盘",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1824,7 +1824,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1838,7 +1838,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "兄弟団からの依頼を達成し、クエスト【不死鳥の兄弟団】を完了しました。",
-    "zh": "",
+    "zh": "完成兄弟团的委托，完成了任务【不死鸟兄弟团】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1851,7 +1851,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1865,7 +1865,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・狂気の裏切り",
-    "zh": "",
+    "zh": "新释·疯狂的背叛",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1878,7 +1878,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1892,7 +1892,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "廃者の谷に赴き、クエスト【キョウからの呼び出し】を完了しました。",
-    "zh": "",
+    "zh": "前往废者之谷，完成了任务【恭的传唤】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1905,7 +1905,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1919,7 +1919,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・アンナとの別離",
-    "zh": "",
+    "zh": "新释·与安娜的别离",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1932,7 +1932,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1946,7 +1946,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "クエスト【不意の旅立ち】を完了しました。",
-    "zh": "",
+    "zh": "完成了任务【突如其来的启程】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1959,7 +1959,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -1973,7 +1973,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・水底に沈む秘密",
-    "zh": "",
+    "zh": "新释·沉于水底的秘密",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -1986,7 +1986,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2000,7 +2000,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "湖の最深部に辿り着き、マリリスの秘密を知りました。",
-    "zh": "",
+    "zh": "抵达湖泊最深处，得知了玛莉莉丝的秘密。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2013,7 +2013,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2027,7 +2027,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・アルムの覚醒",
-    "zh": "",
+    "zh": "新释·阿尔姆的觉醒",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2040,7 +2040,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2054,7 +2054,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "老人の魔手から逃れ、クエスト【始まりの地へ】を完了しました。",
-    "zh": "",
+    "zh": "逃离老人的魔爪，完成了任务【前往起始之地】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2067,7 +2067,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2081,7 +2081,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・凍りついた真実",
-    "zh": "",
+    "zh": "新释·冻结的真相",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2094,7 +2094,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2108,7 +2108,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "氷結の廟の最深部へと到達しました。 ",
-    "zh": "",
+    "zh": "抵达了冰结之庙的最深处。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2121,7 +2121,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2135,7 +2135,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・天空の船の墓場",
-    "zh": "",
+    "zh": "新释·天空船墓场",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2148,7 +2148,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2162,7 +2162,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "カロンを討伐し、クエスト【嵐の廟へ】を完了しました。",
-    "zh": "",
+    "zh": "讨伐卡戎，完成了任务【前往风暴之庙】。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2175,7 +2175,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2189,7 +2189,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・裏切り者の末路",
-    "zh": "",
+    "zh": "新释·背叛者的末路",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2202,7 +2202,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2216,7 +2216,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ギルドを襲撃したキョウを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了袭击公会的恭。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2229,7 +2229,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2243,7 +2243,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・神の御心",
-    "zh": "",
+    "zh": "新释·神之意旨",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2256,7 +2256,7 @@
       "field": "name",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2270,7 +2270,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ストーリーのエンディングに到達しました。",
-    "zh": "",
+    "zh": "抵达了故事的结局。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2283,7 +2283,7 @@
       "field": "detail",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2297,7 +2297,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・竜の神に選ばれし者",
-    "zh": "",
+    "zh": "新释·龙神所选之人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2310,7 +2310,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2324,7 +2324,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "竜の神の試練を終え、運命の鎖から解き放たれました。",
-    "zh": "",
+    "zh": "完成龙神的试炼，从命运的枷锁中获得解放。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2337,7 +2337,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2351,7 +2351,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "救済の始まり",
-    "zh": "",
+    "zh": "救济之始",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2364,7 +2364,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2378,7 +2378,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "魂のかけらを入手しました。",
-    "zh": "",
+    "zh": "获得了灵魂碎片。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2391,7 +2391,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2405,7 +2405,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "白き魂の救済",
-    "zh": "",
+    "zh": "白魂的救济",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2418,7 +2418,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2432,7 +2432,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "迷える白き魂を救済しました。",
-    "zh": "",
+    "zh": "救济了迷惘的白魂。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2445,7 +2445,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2459,7 +2459,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "黒き魂の救済",
-    "zh": "",
+    "zh": "黑魂的救济",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2472,7 +2472,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2486,7 +2486,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "迷える黒き魂を救済しました。",
-    "zh": "",
+    "zh": "救济了迷惘的黑魂。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2499,7 +2499,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2513,7 +2513,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "時を遡る奇跡",
-    "zh": "",
+    "zh": "溯时奇迹",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2526,7 +2526,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2540,7 +2540,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "過去へ遡り、器の者との決戦を再体験しました。",
-    "zh": "",
+    "zh": "回溯至过去，重温了与器之人的决战。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2553,7 +2553,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2567,7 +2567,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・血統種狩人",
-    "zh": "",
+    "zh": "新释·血统种猎人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2580,7 +2580,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2594,7 +2594,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種の再討伐を行いました。",
-    "zh": "",
+    "zh": "再次讨伐了血统种。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2607,7 +2607,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2621,7 +2621,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・蝶採集家",
-    "zh": "",
+    "zh": "新释·蝴蝶采集家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2634,7 +2634,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2648,7 +2648,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "蝶の巣を発見しました。",
-    "zh": "",
+    "zh": "发现了蝴蝶之巢。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2661,7 +2661,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2675,7 +2675,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・幻の小刀",
-    "zh": "",
+    "zh": "新释·梦幻小刀",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2688,7 +2688,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2702,7 +2702,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "小村正を入手しました。",
-    "zh": "",
+    "zh": "获得了小村正。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2715,7 +2715,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2729,7 +2729,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・幻の妖刀",
-    "zh": "",
+    "zh": "新释·梦幻妖刀",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2742,7 +2742,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2756,7 +2756,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "幻の妖刀、村正を入手しました。",
-    "zh": "",
+    "zh": "获得了梦幻妖刀村正。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2769,7 +2769,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2783,7 +2783,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・忌まわしき呪刀",
-    "zh": "",
+    "zh": "新释·不祥咒刀",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2796,7 +2796,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2810,7 +2810,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "呪われし最強の巨刀を入手しました。",
-    "zh": "",
+    "zh": "获得了受诅咒的最强巨刀。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2823,7 +2823,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2837,7 +2837,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・棚からぼた餅",
-    "zh": "",
+    "zh": "新释·天上掉馅饼",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2850,7 +2850,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2864,7 +2864,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "物干しから盗まれたグルルバの赤パンを取り戻しました。",
-    "zh": "",
+    "zh": "夺回了从晾衣杆上被偷走的古鲁鲁巴的红内裤。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2877,7 +2877,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2891,7 +2891,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・漁夫の利",
-    "zh": "",
+    "zh": "新释·渔翁之利",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2904,7 +2904,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2918,7 +2918,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "物干しから盗まれたアンナの下着を取り戻しました。",
-    "zh": "",
+    "zh": "夺回了从晾衣杆上被偷走的安娜的内衣。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2931,7 +2931,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2945,7 +2945,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ｅランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ｅ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2958,7 +2958,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2972,7 +2972,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ｅランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ｅ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -2985,7 +2985,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -2999,7 +2999,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ｄランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ｄ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3012,7 +3012,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3026,7 +3026,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ｄランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ｄ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3039,7 +3039,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3053,7 +3053,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ｃランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ｃ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3066,7 +3066,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3080,7 +3080,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ｃランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ｃ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3093,7 +3093,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3107,7 +3107,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ｂランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ｂ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3120,7 +3120,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3134,7 +3134,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ｂランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ｂ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3147,7 +3147,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3161,7 +3161,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ａランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ａ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3174,7 +3174,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3188,7 +3188,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ａランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ａ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3201,7 +3201,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3215,7 +3215,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・Ｓランクアイテムコレクター",
-    "zh": "",
+    "zh": "新释·Ｓ级道具收藏家",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3228,7 +3228,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3242,7 +3242,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "Ｓランクの装備アイテムを手に入れました。",
-    "zh": "",
+    "zh": "获得了Ｓ级装备道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3255,7 +3255,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3269,7 +3269,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・待ち伏せ初級者",
-    "zh": "",
+    "zh": "新释·埋伏初学者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3282,7 +3282,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3296,7 +3296,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "初めて待ち伏せ戦闘に勝利しました。",
-    "zh": "",
+    "zh": "首次在埋伏战斗中获胜。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3309,7 +3309,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3323,7 +3323,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・待ち伏せ中級者",
-    "zh": "",
+    "zh": "新释·埋伏中级者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3336,7 +3336,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3350,7 +3350,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "待ち伏せ戦闘に２０回勝利しました。",
-    "zh": "",
+    "zh": "在埋伏战斗中获胜２０次。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3363,7 +3363,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3377,7 +3377,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・待ち伏せ上級者",
-    "zh": "",
+    "zh": "新释·埋伏上级者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3390,7 +3390,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3404,7 +3404,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "待ち伏せ戦闘に５０回勝利しました。",
-    "zh": "",
+    "zh": "在埋伏战斗中获胜５０次。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3417,7 +3417,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3431,7 +3431,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "偉業への挑戦者",
-    "zh": "",
+    "zh": "伟业挑战者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3444,7 +3444,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3458,7 +3458,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "初めて討伐チャレンジに成功しました。",
-    "zh": "",
+    "zh": "首次成功完成讨伐挑战。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3471,7 +3471,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3485,7 +3485,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "戦闘の熟達者",
-    "zh": "",
+    "zh": "战斗熟达者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3498,7 +3498,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3512,7 +3512,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "討伐チャレンジに５回成功しました。",
-    "zh": "",
+    "zh": "成功完成５次讨伐挑战。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3525,7 +3525,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3539,7 +3539,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "防御は最大の攻撃なり",
-    "zh": "",
+    "zh": "防御乃最强攻击",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3552,7 +3552,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3566,7 +3566,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ガードカウンターに１０回成功しました。",
-    "zh": "",
+    "zh": "成功发动１０次防御反击。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3579,7 +3579,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3593,7 +3593,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・チョコレートマニア",
-    "zh": "",
+    "zh": "新释·巧克力狂魔",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3606,7 +3606,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3620,7 +3620,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種ムカブ・ザ・サードを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了血统种穆卡布三世。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3633,7 +3633,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3647,7 +3647,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・意外な強敵",
-    "zh": "",
+    "zh": "新释·意外强敌",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3660,7 +3660,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3674,7 +3674,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種ブルーヘッドを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了血统种蓝首。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3687,7 +3687,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3701,7 +3701,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・遅れてきた英雄",
-    "zh": "",
+    "zh": "新释·迟来的英雄",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3714,7 +3714,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3728,7 +3728,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種キャプテン・ゴーストを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了血统种幽灵船长。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3741,7 +3741,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3755,7 +3755,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・大飯食らい",
-    "zh": "",
+    "zh": "新释·大胃王",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3768,7 +3768,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3782,7 +3782,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種ユルムンガンドを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了血统种耶梦加得。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3795,7 +3795,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3809,7 +3809,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・バタフライエフェクト",
-    "zh": "",
+    "zh": "新释·蝴蝶效应",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3822,7 +3822,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3836,7 +3836,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "血統種トリコロールを討伐しました。",
-    "zh": "",
+    "zh": "讨伐了血统种三色蝶。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3849,7 +3849,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3863,7 +3863,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "逸品への道",
-    "zh": "",
+    "zh": "逸品之路",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3876,7 +3876,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3890,7 +3890,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ギリウスに装備品を１０回強化してもらいました。",
-    "zh": "",
+    "zh": "请吉利乌斯强化了１０次装备品。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3903,7 +3903,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3917,7 +3917,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "新釈・サポートメンバー",
-    "zh": "",
+    "zh": "新释·支援成员",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3930,7 +3930,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3944,7 +3944,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "初めて自分でキャラクターを作りました。",
-    "zh": "",
+    "zh": "首次自行创建了角色。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3957,7 +3957,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3971,7 +3971,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "ギルド警備員",
-    "zh": "",
+    "zh": "公会警卫员",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -3984,7 +3984,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",
@@ -3998,7 +3998,7 @@
     "source_file": "sce_sys/trophy/NPWR10902_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "初めてフリーマンの団員が誕生しました。",
-    "zh": "",
+    "zh": "首次诞生了自由人团员。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -4011,7 +4011,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "audit_manual_translation_required",

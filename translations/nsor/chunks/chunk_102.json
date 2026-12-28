@@ -5,7 +5,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敏捷性 ",
-    "zh": "",
+    "zh": "敏捷 ",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 10,
@@ -18,8 +18,8 @@
       "orig_bytes": 10,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -28,7 +28,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "運 ",
-    "zh": "",
+    "zh": "运 ",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 4,
@@ -41,8 +41,8 @@
       "orig_bytes": 4,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -51,7 +51,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "最大ＨＰ",
-    "zh": "",
+    "zh": "最大ＨＰ",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -64,8 +64,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -74,7 +74,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "最大ＭＰ",
-    "zh": "",
+    "zh": "最大ＭＰ",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -87,8 +87,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -97,7 +97,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "経験値",
-    "zh": "",
+    "zh": "经验值",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 9,
@@ -110,8 +110,8 @@
       "orig_bytes": 9,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -120,7 +120,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "円卓の生徒\n　　　　　―闇を打ち払いし者たち",
-    "zh": "",
+    "zh": "圆桌的学徒\n　　　　　―驱散黑暗之人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 64,
@@ -135,8 +135,8 @@
       "orig_bytes": 64,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -145,7 +145,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒から騎士へ。\n　\nアルダに光を取り戻した彼らは、\n名実共に『円卓の騎士』となった。\n　\nそしてその後も、\n世界に多く貢献したと伝えられる。",
-    "zh": "",
+    "zh": "从学徒到骑士。\n　\n为阿尔达重夺光明的他们，\n成为了名副其实的『圆桌骑士』。\n　\n而在此之后，\n据说他们也为世界作出了众多贡献。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 201,
@@ -165,8 +165,8 @@
       "orig_bytes": 201,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -175,7 +175,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "　　　　　円卓の絆と、　　　　　\n　\n　　　それぞれの思いを胸に。　　\n　\n　　　　それぞれの道を――　　　",
-    "zh": "",
+    "zh": "　　　　怀着圆桌的羁绊，　　　　　\n　\n　　　　　与各自的思念。　　\n　\n　　　　　踏上各自的道路――　　　",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 154,
@@ -193,8 +193,8 @@
       "orig_bytes": 154,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -203,7 +203,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊先生名＊>・ランドライト\n　　　　　　　　　―物語を紡ぐ者",
-    "zh": "",
+    "zh": "<＊先生名＊>·兰德莱特\n　　　　　　　　　―编织物语之人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 87,
@@ -218,8 +218,8 @@
       "orig_bytes": 87,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -228,7 +228,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "王国の復興の後、\n<＊先生名＊>の姿もまた、\n歴史から消えている。\n　\n王女と密会している。\n　\n妖精や人形と旅をする姿を見た。\n　\nエルフの里で余生を\n過ごしている。",
-    "zh": "",
+    "zh": "王国复兴之后，\n<＊先生名＊>的身影也从\n历史中消失了。\n　\n与公主密会。\n　\n有人看见他与妖精和人偶同行。\n　\n在精灵之里\n度过余生。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 230,
@@ -251,8 +251,8 @@
       "orig_bytes": 230,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -261,7 +261,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "噂は絶えなかったが、\n真実を知る者は一人しかいない。\n　\nそう、それは自身である者。\n　\nその中にこそ、\n　　　　　　あるべきなのだから。",
-    "zh": "",
+    "zh": "传闻从未断绝，\n但知晓真相的只有一人。\n　\n没错，那就是你自身。\n　\n因为真相，\n　　　　　　本就该在心中。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 195,
@@ -281,8 +281,8 @@
       "orig_bytes": 195,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -291,7 +291,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊サウル＊>・ハイフィールド\n　　　　　―心優しき円卓の継承者",
-    "zh": "",
+    "zh": "<＊萨乌鲁＊>·海菲尔德\n　　　　　―温柔的圆桌继承者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 90,
@@ -306,8 +306,8 @@
       "orig_bytes": 90,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -316,7 +316,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "父の遺志を継ぎ王国の騎士に。\n　\n戦乱となれば進んで先頭に立ち、\n命を顧みず弱きを救った。\n　\n名誉の負傷で戦場を退いた後も、\n彼は多くの騎士を育て\n「円卓の教え」を伝えた。\n　\n彼の周囲はいつも、彼を慕う多くの\n生徒の声で満たされていたという。",
-    "zh": "",
+    "zh": "继承父亲遗志成为王国骑士。\n　\n每逢战乱他都主动冲锋在前，\n不顾性命拯救弱者。\n　\n即使因光荣负伤退下战场，\n他也培养了众多骑士，\n传承「圆桌的教诲」。\n　\n听说他身边总是\n围绕着敬爱他的学徒们的声音。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 349,
@@ -340,8 +340,8 @@
       "orig_bytes": 349,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -350,7 +350,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊エルサ＊>・アーレンティール\n　　　　　　　　―魔を統べる聖者",
-    "zh": "",
+    "zh": "<＊艾尔莎＊>·亚伦蒂尔\n　　　　　　　　―统御魔法的圣者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 93,
@@ -365,8 +365,8 @@
       "orig_bytes": 93,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -375,7 +375,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "偉大な騎士と賢者、\nその血を受け継ぐ者。\nそして、エルフの長となる者。\n　\nその者には大きな使命があった。\n　\n魔力は光も闇も等しく育てる。\nそして卑しき魔力は、\n闇を再び呼び覚ます。",
-    "zh": "",
+    "zh": "继承伟大骑士与贤者之血，\n并将成为精灵之长之人。\n　\n她肩负着巨大的使命。\n　\n魔力同等孕育光明与黑暗。\n而卑劣的魔力，\n会再次唤醒黑暗。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 260,
@@ -397,8 +397,8 @@
       "orig_bytes": 260,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -407,7 +407,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "彼女は魔を見張る灯台となり、\nこれからも世界を\n照らしていくだろう。\n　\n母の魂と父との誓いを胸に。",
-    "zh": "",
+    "zh": "她将成为监视魔力的灯塔，\n今后也继续\n照亮世界吧。\n　\n怀着母亲的灵魂与和父亲的誓言。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 142,
@@ -425,8 +425,8 @@
       "orig_bytes": 142,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -435,7 +435,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊ロロン＊>\n　　　　　　―病と闘う小さき天使",
-    "zh": "",
+    "zh": "<＊萝萝＊>\n　　　　　―与病魔抗争的小小天使",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -450,8 +450,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -460,7 +460,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "闇の傷跡として、\n大地に残された風土病。\n　\n彼女は癒しの力をもって、\nどんな病とも闘った。\n　\n病があれば大陸のどこへでも赴き、\nたとえ患者が闇の住人であっても、\n分け隔てなく。",
-    "zh": "",
+    "zh": "作为黑暗的伤痕，\n遗留在大地上的地方病。\n　\n她以治愈之力，\n与一切病魔抗争。\n　\n只要有疾病，她便前往大陆任何角落，\n哪怕患者是黑暗的居民，\n也一视同仁。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 254,
@@ -482,8 +482,8 @@
       "orig_bytes": 254,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -492,7 +492,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "晩年、フェニックス医療基金が\n設立された後も、彼女は第一線で\n病と闘ったといわれる。\n　\nリトルマザーと謳われる\n　　　　　　　　　　その日まで。",
-    "zh": "",
+    "zh": "晚年，即使凤凰医疗基金\n成立之后，据说她仍在前线\n与病魔抗争。\n　\n直到被誉为「小母亲」的\n　　　　　　　　　　那一天。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 209,
@@ -511,8 +511,8 @@
       "orig_bytes": 209,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -521,7 +521,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊ルーミ＊>・Ｃ・グロムバルク\n　　　―聡明にして公平無私の女王",
-    "zh": "",
+    "zh": "<＊露米＊>·Ｃ·格罗姆巴尔克\n　　　―聪慧而公平无私的女王",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 93,
@@ -536,8 +536,8 @@
       "orig_bytes": 93,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -546,7 +546,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "光の加護の元、\n大国の女王となった<＊ルーミ＊>。\n　\n後の歴史は、彼女の時代の統治を\n高く評価している。",
-    "zh": "",
+    "zh": "在光明的加护下，\n成为大国女王的<＊露米＊>。\n　\n后世历史高度评价了\n她统治的时代。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 147,
@@ -564,8 +564,8 @@
       "orig_bytes": 147,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -574,7 +574,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "特に女王制から議会制による\n民主統治への移行。\n　\nそして運河によって砂漠を\n穀倉地へと変えた手腕。\n　\nまたエルフを信じ、\nその知恵を活かした点は、\n賞賛をもって語られている。",
-    "zh": "",
+    "zh": "尤其是从女王制向议会制\n民主统治的过渡。\n　\n以及借由运河将沙漠变为\n粮仓的手腕。\n　\n同时信任精灵、\n活用其智慧的举措，\n也备受赞誉。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 251,
@@ -596,8 +596,8 @@
       "orig_bytes": 251,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -606,7 +606,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "しかし歴史書に、彼女の私生活を\n記す行はほとんどない。\n　\n後に女王を退いた彼女は、\n短い言葉を残している。\n　\n「我が身は女王だったが、\n　　心はいつも円卓と共にあった」",
-    "zh": "",
+    "zh": "然而史书中，几乎没有\n记载她私生活的文字。\n　\n后来退位的她，\n留下了简短的话语。\n　\n「我虽身为女王，\n　　心却始终与圆桌同在。」",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 244,
@@ -627,8 +627,8 @@
       "orig_bytes": 244,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -637,7 +637,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊バーゴ＊>・フィンブルタール\n　　　　　　　　　―航海時代の父",
-    "zh": "",
+    "zh": "<＊巴戈＊>·芬布尔塔尔\n　　　　　　　　　―航海时代之父",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 93,
@@ -652,8 +652,8 @@
       "orig_bytes": 93,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -662,7 +662,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "大海を渡る！\n　\nそれが怖れをもって\n語られた時代は、\n一人の男によって幕を閉じた。\n　\n水や海獣に臆さない\nそのドワーフは、\n海運ギルド『バスクル』を統べ、\n互いを知らない大陸の\n架け橋となった。",
-    "zh": "",
+    "zh": "横渡大海！\n　\n那个令人畏惧谈论的时代，\n被一个男人画上了句号。\n　\n不畏风浪与海兽的矮人，\n统领海运公会『巴斯克鲁』，\n成为了互不相识的大陆之间的\n桥梁。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 277,
@@ -686,8 +686,8 @@
       "orig_bytes": 277,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -696,7 +696,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "それから時は流れ―\n　\n今も世界中の船には、\n航海の無事を祈る\n同じ言葉が刻まれている。\n　\n『光の加護を受けし船』",
-    "zh": "",
+    "zh": "此后时光流逝―\n　\n如今全世界的船上，\n仍刻着祈愿航行平安的\n同一句话。\n　\n『受光明加护之船』",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 162,
@@ -716,8 +716,8 @@
       "orig_bytes": 162,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -726,7 +726,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊ミンツ＊>・フェアグリン\n　　　　　　　―学問を照らす太陽",
-    "zh": "",
+    "zh": "<＊明茨＊>·菲亚格林\n　　　　　　　―照亮学问的太阳",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 87,
@@ -741,8 +741,8 @@
       "orig_bytes": 87,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -751,7 +751,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "王女は彼に言った。\n　\n王都に学問の殿堂を\n築いて欲しいと。\n　\n彼が持つエルフの知恵は、\n王国の復興と発展を促進し、\n学問の歴史を１００年\n早めたともいわれる。",
-    "zh": "",
+    "zh": "公主曾对他说。\n　\n希望他在王都\n筑起学问的殿堂。\n　\n他所拥有的精灵智慧，\n促进了王国的复兴与发展，\n据说让学问的历史\n提前了１００年。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 227,
@@ -773,8 +773,8 @@
       "orig_bytes": 227,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -783,7 +783,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ゆえに彼は天才と\n呼ばれる事も多かったが、\nその度にそれを否定したという。\n　\nエルフの寿命は長い。\nだからその分、\n知識も経験も多い。\n　\nそして、良き友たちと\n出会うチャンスも多い、と。",
-    "zh": "",
+    "zh": "因此他常被称为天才，\n但据说每次他都予以否认。\n　\n精灵的寿命很长。\n所以相应的，\n知识与经验也更丰富。\n　\n而且，遇到良友的\n机会也更多，他如是说。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 267,
@@ -806,8 +806,8 @@
       "orig_bytes": 267,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -816,7 +816,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊ポポログ＊>\n　　　―世界で一番大きい家族の長",
-    "zh": "",
+    "zh": "<＊波波洛格＊>\n　　　―世界最大一家之长",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -831,8 +831,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -841,7 +841,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "闇が倒れた後、彼は冒険家として\n名を馳せ、加えて行商ギルドに\nよって大きな富をつかんだ。\n　\nだが「家族」という願いが、\n誰の胸にもあると知った時、\n彼は使命を感じずには\nいられなかったという。",
-    "zh": "",
+    "zh": "黑暗被击败后，他作为冒险家\n声名远扬，又借由行商公会\n获得了巨大的财富。\n　\n但当他得知「家人」的愿望\n存在于每个人心中时，\n他说自己不禁感受到了使命。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 277,
@@ -862,8 +862,8 @@
       "orig_bytes": 277,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -872,7 +872,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "そうして、彼の私財は\n大陸中の孤児を家族に\nするためのものとなった。\n　\nその孤児院は、\n空を飛ぶ美しい城。\n　\n名を『ロンドエール』という。",
-    "zh": "",
+    "zh": "于是，他的私财\n化为了将大陆各地的孤儿\n收为家人的资金。\n　\n那座孤儿院，\n是翱翔于天空的美丽城堡。\n　\n名为『隆德艾尔』。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 199,
@@ -893,8 +893,8 @@
       "orig_bytes": 199,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -903,7 +903,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊マイ＊>・セーリュー\n　　　　　　　　　　―女王の懐刀",
-    "zh": "",
+    "zh": "<＊迈＊>·塞琉\n　　　　　　　　　　―女王的利刃",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 81,
@@ -918,8 +918,8 @@
       "orig_bytes": 81,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -928,7 +928,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "私は騎士の長に過ぎない。\n主君とは導く民を持つ者。\n　\n<＊先生名＊>の言葉に彼女は\n真に仕えるべき存在に気づいた。",
-    "zh": "",
+    "zh": "我不过是骑士之长。\n君主才是引导民众之人。\n　\n<＊先生名＊>的话语让她\n意识到了真正应效忠的存在。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 162,
@@ -946,8 +946,8 @@
       "orig_bytes": 162,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -956,7 +956,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "その後王国にも\n幾度か戦乱が起き、女王の命が\n脅かされる場面もあった。\n　\nそんな折、彼女は真っ先に\nその身を挺した。\n　\nかつて自分にそうした\n　　　　　<＊先生名＊>のように。",
-    "zh": "",
+    "zh": "此后王国也数次遭遇战乱，\n女王的性命\n一度面临威胁。\n　\n每当此时，她都率先\n挺身而出。\n　\n就像曾经为自己挺身而出的\n　　　　　<＊先生名＊>一样。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 250,
@@ -978,8 +978,8 @@
       "orig_bytes": 250,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -988,7 +988,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊チュップ＊>\n　　　　　　　　―大地を癒す妖精",
-    "zh": "",
+    "zh": "<＊丘普＊>\n　　　　　　　　―治愈大地的妖精",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -1003,8 +1003,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1013,7 +1013,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "光が照らし、すべての生命が\n自らの意思で生きられる時代。\n　\nしかしこれまで、\n闇の支配は長かった。\n　\nその後遺症は今も\n大地や命を蝕んでいる。",
-    "zh": "",
+    "zh": "光明照耀，所有生命\n都能依自己意志生存的时代。\n　\n然而此前，\n黑暗的统治太过漫长。\n　\n其后遗症至今仍在\n侵蚀着大地与生命。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 205,
@@ -1034,8 +1034,8 @@
       "orig_bytes": 205,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1044,7 +1044,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "彼女は竜の力をもって\n闇を浄化するため、\n今もこの世界に小さな身体を\n羽ばたかせている。\n　\n<＊先生名＊>と共にいたい、\n　　その想いを大切に育てながら。",
-    "zh": "",
+    "zh": "她为了用龙之力\n净化黑暗，\n如今仍在这世界上挥动着\n小小的翅膀。\n　\n将想与<＊先生名＊>在一起的\n　　这份心意珍藏培育。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 218,
@@ -1064,8 +1064,8 @@
       "orig_bytes": 218,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1074,7 +1074,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊マァリン＊>\n　　　　　　　―眠りにつく不死鳥",
-    "zh": "",
+    "zh": "<＊玛琳＊>\n　　　　　　　―沉睡的不死鸟",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -1089,8 +1089,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1099,7 +1099,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "光が闇に勝利してしばらくの後、\n彼女を見た者はいない。\n　\n光の城より、\nいつ、どこへ去ったのか。\n　\nそれを知る者はいない。",
-    "zh": "",
+    "zh": "光明战胜黑暗不久之后，\n再没有人见过她。\n　\n何时、从光之城\n去往了何方。\n　\n没有人知晓。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 177,
@@ -1119,8 +1119,8 @@
       "orig_bytes": 177,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1129,7 +1129,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "古の言い伝えには、こうある。\n　\n“闇が失せる時、\n　　　　　　　光もまた姿を失う”\n　\n言い伝えはこう続く。\n　\n“光も闇も心に住まう”と。",
-    "zh": "",
+    "zh": "古老的传说中，如此记载。\n　\n“黑暗消逝之时，\n　　　　　　　光明亦会隐去”\n　\n传说又继续道。\n　\n“光明与黑暗皆存于心中”。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 199,
@@ -1150,8 +1150,8 @@
       "orig_bytes": 199,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1160,7 +1160,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "フューミ渓谷",
-    "zh": "",
+    "zh": "芙米溪谷",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -1173,8 +1173,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1183,7 +1183,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "モルロック",
-    "zh": "",
+    "zh": "摩洛克",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 15,
@@ -1196,8 +1196,8 @@
       "orig_bytes": 15,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1206,7 +1206,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "イーンシリン",
-    "zh": "",
+    "zh": "因西林",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -1219,8 +1219,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1229,7 +1229,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "エセルガルド",
-    "zh": "",
+    "zh": "艾塞尔加德",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -1242,8 +1242,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1252,7 +1252,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "バルハール大坑道",
-    "zh": "",
+    "zh": "巴尔哈尔大坑道",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 24,
@@ -1265,8 +1265,8 @@
       "orig_bytes": 24,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1275,7 +1275,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "エスリンの神殿",
-    "zh": "",
+    "zh": "艾斯林神殿",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 21,
@@ -1288,8 +1288,8 @@
       "orig_bytes": 21,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1298,7 +1298,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "死霊の道",
-    "zh": "",
+    "zh": "死灵之道",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -1311,8 +1311,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1321,7 +1321,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ドレイゴオル",
-    "zh": "",
+    "zh": "德雷戈尔",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 18,
@@ -1334,8 +1334,8 @@
       "orig_bytes": 18,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1344,7 +1344,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "鏡の迷宮",
-    "zh": "",
+    "zh": "镜之迷宫",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -1357,8 +1357,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1367,7 +1367,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "冥府の城",
-    "zh": "",
+    "zh": "冥府之城",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 12,
@@ -1380,8 +1380,8 @@
       "orig_bytes": 12,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1390,7 +1390,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "神の座",
-    "zh": "",
+    "zh": "神之座",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 9,
@@ -1403,8 +1403,8 @@
       "orig_bytes": 9,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1413,7 +1413,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "現在よりも新しいバージョンで作成されたセーブデータ\nです。セーブデータをロードするためには、アプリケー\nションを最新バージョンにアップデートしてください。",
-    "zh": "",
+    "zh": "该存档数据是由较新的版本创建的。\n若要读取该存档数据，请将应用程序\n更新至最新版本。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 227,
@@ -1429,8 +1429,8 @@
       "orig_bytes": 227,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1439,7 +1439,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "セーブデータに含まれる追加コンテンツと\nインストール済みのコンテンツが一致しないため、\nこのセーブデータは使用できません。",
-    "zh": "",
+    "zh": "存档数据中包含的追加内容与\n已安装的内容不一致，\n无法使用该存档数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 179,
@@ -1455,8 +1455,8 @@
       "orig_bytes": 179,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1465,7 +1465,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "以前に適用した追加コンテンツを\n全て再ダウンロードしてください。",
-    "zh": "",
+    "zh": "请重新下载先前适用的\n全部追加内容。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 94,
@@ -1480,8 +1480,8 @@
       "orig_bytes": 94,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1490,7 +1490,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "このセーブデータは体験版で使用できません。",
-    "zh": "",
+    "zh": "该存档数据无法在体验版中使用。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -1503,8 +1503,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1513,7 +1513,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ＮＧをクリアしました。\nここまでのプレイをセーブしますか？",
-    "zh": "",
+    "zh": "已通关ＮＧ。\n是否保存至此的进度？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 85,
@@ -1528,8 +1528,8 @@
       "orig_bytes": 85,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1538,7 +1538,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "\nクリアセーブデータ",
-    "zh": "",
+    "zh": "\n通关存档数据",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 28,
@@ -1553,8 +1553,8 @@
       "orig_bytes": 28,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1563,7 +1563,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "破損したシステムデータを読み込みました。\n環境設定を初期化します。",
-    "zh": "",
+    "zh": "读取到了损坏的系统数据。\n将初始化环境设置。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 97,
@@ -1578,8 +1578,8 @@
       "orig_bytes": 97,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1588,7 +1588,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "システムデータの保存中です。",
-    "zh": "",
+    "zh": "正在保存系统数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -1601,8 +1601,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1611,7 +1611,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "システムデータを保存しました。",
-    "zh": "",
+    "zh": "已保存系统数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -1624,8 +1624,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1634,7 +1634,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "友好的なモンスターと会話します。",
-    "zh": "",
+    "zh": "与友好的怪物对话。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -1647,8 +1647,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1657,7 +1657,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "友好的なモンスターにアイテムを使います。",
-    "zh": "",
+    "zh": "对友好的怪物使用道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 60,
@@ -1670,8 +1670,8 @@
       "orig_bytes": 60,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1680,7 +1680,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "この場から立ち去ります。",
-    "zh": "",
+    "zh": "离开此地。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -1693,8 +1693,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1703,7 +1703,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "自分と生徒たちの情報を確認します。",
-    "zh": "",
+    "zh": "确认自己与学徒们的信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -1716,8 +1716,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1726,7 +1726,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "現在いる場所を調べます。《便利な操作：迷宮移動中に〇ボタン》",
-    "zh": "",
+    "zh": "调查当前所在位置。《便捷操作：迷宫移动中按〇键》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 90,
@@ -1739,8 +1739,8 @@
       "orig_bytes": 90,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1749,7 +1749,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "作戦や課題の内容、進行状況を確認できます。",
-    "zh": "",
+    "zh": "可确认作战、课题的内容与进行情况。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -1762,8 +1762,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1772,7 +1772,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "円卓の生徒の経験した様々な情報を確認できます。",
-    "zh": "",
+    "zh": "可确认圆桌学徒经历的各种信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -1785,8 +1785,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1795,7 +1795,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "セーブやロード、ゲーム内環境設定の変更が行えます。",
-    "zh": "",
+    "zh": "可进行存档、读档与更改游戏环境设置。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 75,
@@ -1808,8 +1808,8 @@
       "orig_bytes": 75,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1818,7 +1818,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "迷宮の地図を見ます。《便利な操作：迷宮移動中に□ボタン》",
-    "zh": "",
+    "zh": "查看迷宫地图。《便捷操作：迷宫移动中按□键》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 84,
@@ -1831,8 +1831,8 @@
       "orig_bytes": 84,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1841,7 +1841,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルを使用してアイテムの呪いを解きます。",
-    "zh": "",
+    "zh": "使用咒语解除道具的诅咒。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -1854,8 +1854,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1864,7 +1864,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "現在のデータを保存します。",
-    "zh": "",
+    "zh": "保存当前数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -1877,8 +1877,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1887,7 +1887,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "セーブデータをロードします。",
-    "zh": "",
+    "zh": "读取存档数据。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -1900,8 +1900,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1910,7 +1910,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "タイトル画面に戻ります。",
-    "zh": "",
+    "zh": "返回标题画面。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -1923,8 +1923,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1933,7 +1933,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ゲーム内の環境設定を変更できます。設定を変更後にＯＫを選ぶと有効になります。",
-    "zh": "",
+    "zh": "可更改游戏环境设置。更改后选择ＯＫ即可生效。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 114,
@@ -1946,8 +1946,8 @@
       "orig_bytes": 114,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1956,7 +1956,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "メンバーを決定して迷宮へ向かいます。",
-    "zh": "",
+    "zh": "决定队员并前往迷宫。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -1969,8 +1969,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -1979,7 +1979,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "村の取引所を訪ねます。",
-    "zh": "",
+    "zh": "拜访村里的交易所。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -1992,8 +1992,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2002,7 +2002,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "村長であるボーノンの家を訪れます。",
-    "zh": "",
+    "zh": "拜访村长博农的家。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -2015,8 +2015,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2025,7 +2025,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "エルフの交易所を訪ねます。",
-    "zh": "",
+    "zh": "拜访精灵的交易所。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -2038,8 +2038,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2048,7 +2048,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "エルフの長のいる大樹の館を訪れます。",
-    "zh": "",
+    "zh": "拜访精灵之长所在的大树之馆。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -2061,8 +2061,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2071,7 +2071,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "付近を往来する行商人を訪ねます。",
-    "zh": "",
+    "zh": "拜访在附近往来的行商人。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -2084,8 +2084,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2094,7 +2094,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ピロスの待つ正門前を訪れます。",
-    "zh": "",
+    "zh": "前往皮罗斯等候的正门前。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -2107,8 +2107,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2117,7 +2117,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ドワーフの商店を訪ねます。",
-    "zh": "",
+    "zh": "拜访矮人的商店。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -2130,8 +2130,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2140,7 +2140,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "一族の長、ギルバロを訪れます。",
-    "zh": "",
+    "zh": "拜访一族之长吉尔巴罗。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -2153,8 +2153,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2163,7 +2163,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "街の商店を訪ねます。",
-    "zh": "",
+    "zh": "拜访街上的商店。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -2176,8 +2176,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2186,7 +2186,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "グロムバルク王宮を訪れます。",
-    "zh": "",
+    "zh": "拜访格罗姆巴尔克王宫。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -2199,8 +2199,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2209,7 +2209,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ロンドエールへ帰還します。",
-    "zh": "",
+    "zh": "返回隆德艾尔。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -2222,8 +2222,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2232,7 +2232,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "アイテムを使用します。",
-    "zh": "",
+    "zh": "使用道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -2245,8 +2245,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2255,7 +2255,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルを使用します。",
-    "zh": "",
+    "zh": "使用咒语。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -2268,8 +2268,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2278,7 +2278,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スキルを使用します。",
-    "zh": "",
+    "zh": "使用技能。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -2291,8 +2291,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2301,7 +2301,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "自分や生徒たちの装備を変更します。",
-    "zh": "",
+    "zh": "更改自己与学徒们的装备。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -2314,8 +2314,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2324,7 +2324,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "習得スペルやスキルを確認できます。",
-    "zh": "",
+    "zh": "可确认已习得的咒语与技能。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -2337,8 +2337,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2347,7 +2347,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "自分や生徒たちの並び順を変更できます。",
-    "zh": "",
+    "zh": "可更改自己与学徒们的队列顺序。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 57,
@@ -2360,8 +2360,8 @@
       "orig_bytes": 57,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2370,7 +2370,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "道具袋のアイテムを使用します。",
-    "zh": "",
+    "zh": "使用道具袋中的道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -2383,8 +2383,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2393,7 +2393,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "道具袋のアイテムを捨てます。",
-    "zh": "",
+    "zh": "丢弃道具袋中的道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -2406,8 +2406,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2416,7 +2416,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "アイテムを購入します。",
-    "zh": "",
+    "zh": "购买道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -2429,8 +2429,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2439,7 +2439,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "アイテムを売却します。",
-    "zh": "",
+    "zh": "出售道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -2452,8 +2452,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2462,7 +2462,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒を部屋へ呼び出します。",
-    "zh": "",
+    "zh": "将学徒叫到房间。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -2475,8 +2475,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2485,7 +2485,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "自分や生徒のプロフィールを見る事が出来ます。",
-    "zh": "",
+    "zh": "可查看自己与学徒的个人资料。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -2498,8 +2498,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2508,7 +2508,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "自分の転生を行う事ができます。",
-    "zh": "",
+    "zh": "可为自己进行转生。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -2521,8 +2521,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2531,7 +2531,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒たちの集まる団らんの場です。掲示板や円卓辞典があります。",
-    "zh": "",
+    "zh": "学徒们聚集的团聚之所。设有公告栏与圆桌辞典。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 90,
@@ -2544,8 +2544,8 @@
       "orig_bytes": 90,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2554,7 +2554,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "魔法の炉や調合釜がある地下室です。アイテム管理が行える倉庫もあります。",
-    "zh": "",
+    "zh": "设有魔法炉与调合釜的地下室。还有可管理道具的仓库。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 105,
@@ -2567,8 +2567,8 @@
       "orig_bytes": 105,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2577,7 +2577,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "<＊先生名＊>の部屋です。生徒を呼び、面談や食事をする事ができます。",
-    "zh": "",
+    "zh": "<＊先生名＊>的房间。可叫来学徒进行面谈或用餐。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 98,
@@ -2590,8 +2590,8 @@
       "orig_bytes": 98,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2600,7 +2600,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "アルダの世界地図です。次の目的地を決める事ができます。",
-    "zh": "",
+    "zh": "阿尔达的世界地图。可决定下一个目的地。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 81,
@@ -2613,8 +2613,8 @@
       "orig_bytes": 81,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2623,7 +2623,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "現在ロンドエールのある拠点へ移動します。",
-    "zh": "",
+    "zh": "移动至隆德艾尔目前所在的据点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 60,
@@ -2636,8 +2636,8 @@
       "orig_bytes": 60,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2646,7 +2646,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "魔法の炉に武具を投入する事ができます。",
-    "zh": "",
+    "zh": "可将武具投入魔法炉。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 57,
@@ -2659,8 +2659,8 @@
       "orig_bytes": 57,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2669,7 +2669,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "調合釜で食品（調合品）の調合・合成・分解を行います。",
-    "zh": "",
+    "zh": "在调合釜进行食品（调合品）的调合、合成与分解。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 78,
@@ -2682,8 +2682,8 @@
       "orig_bytes": 78,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2692,7 +2692,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "倉庫にアイテムを保管できます。必要のないものは預けておきましょう。",
-    "zh": "",
+    "zh": "可在仓库保管道具。不需要的东西就寄存起来吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 99,
@@ -2705,8 +2705,8 @@
       "orig_bytes": 99,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2715,7 +2715,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ギム（ＧＰ）を預けたり、引き出したりできます。",
-    "zh": "",
+    "zh": "可寄存或取出吉姆（ＧＰ）。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -2728,8 +2728,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2738,7 +2738,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒と面談を行います。",
-    "zh": "",
+    "zh": "与学徒进行面谈。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -2751,8 +2751,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2761,7 +2761,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒と食事を行い、絆を深めます。",
-    "zh": "",
+    "zh": "与学徒用餐以加深羁绊。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -2774,8 +2774,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2784,7 +2784,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "呼び出した生徒の転生を行う事ができます。",
-    "zh": "",
+    "zh": "可为叫来的学徒进行转生。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 60,
@@ -2797,8 +2797,8 @@
       "orig_bytes": 60,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2807,7 +2807,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "生徒を退室させます。",
-    "zh": "",
+    "zh": "让学徒退出房间。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -2820,8 +2820,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2830,7 +2830,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "道具袋のアイテムから調合を行います。",
-    "zh": "",
+    "zh": "使用道具袋中的道具进行调合。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -2843,8 +2843,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2853,7 +2853,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "倉庫の中にあるアイテムから調合を行います。",
-    "zh": "",
+    "zh": "使用仓库中的道具进行调合。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -2866,8 +2866,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2876,7 +2876,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "調合品のレシピを見る事ができます。",
-    "zh": "",
+    "zh": "可查看调合品的配方。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -2889,8 +2889,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2899,7 +2899,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "どれを仕掛けますか？",
-    "zh": "",
+    "zh": "要设置哪一个？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -2912,8 +2912,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2922,7 +2922,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "調合品から別の調合品を作り出します。",
-    "zh": "",
+    "zh": "由调合品制作出其他调合品。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -2935,8 +2935,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2945,7 +2945,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "調合品の合成を行います。",
-    "zh": "",
+    "zh": "进行调合品的合成。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -2958,8 +2958,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2968,7 +2968,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "調合品の分解を行います。",
-    "zh": "",
+    "zh": "进行调合品的分解。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -2981,8 +2981,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -2991,7 +2991,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "手持ちのギム（ＧＰ）を預ける事ができます。",
-    "zh": "",
+    "zh": "可寄存持有的吉姆（ＧＰ）。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -3004,8 +3004,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3014,7 +3014,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "預けたギム（ＧＰ）を引き出す事ができます。",
-    "zh": "",
+    "zh": "可取出寄存的吉姆（ＧＰ）。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -3027,8 +3027,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3037,7 +3037,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スキルの習得情報を確認できます。",
-    "zh": "",
+    "zh": "可确认技能的习得信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -3050,8 +3050,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3060,7 +3060,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルの習得情報を確認できます。",
-    "zh": "",
+    "zh": "可确认咒语的习得信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -3073,8 +3073,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3083,7 +3083,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ユニオンスキルの習得情報を確認できます。",
-    "zh": "",
+    "zh": "可确认联合技能的习得信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 60,
@@ -3096,8 +3096,8 @@
       "orig_bytes": 60,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3106,7 +3106,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "クラスのレベルを確認できます。",
-    "zh": "",
+    "zh": "可确认职业等级。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -3119,8 +3119,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3129,7 +3129,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ゲームの難易度を変更できます。",
-    "zh": "",
+    "zh": "可更改游戏难度。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -3142,8 +3142,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3152,7 +3152,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "戦闘やステータスで入力したコマンドを記憶しておくかどうか選べます。",
-    "zh": "",
+    "zh": "可选择是否记忆战斗或状态中输入的指令。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 99,
@@ -3165,8 +3165,8 @@
       "orig_bytes": 99,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3175,7 +3175,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "プレイ中に再生するＢＧＭの種類を選べます。",
-    "zh": "",
+    "zh": "可选择游玩时播放的ＢＧＭ种类。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -3188,8 +3188,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3198,7 +3198,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "キャラがダメージを受けた時にボイスを再生するかどうか選べます。",
-    "zh": "",
+    "zh": "可选择角色受伤时是否播放语音。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 93,
@@ -3211,8 +3211,8 @@
       "orig_bytes": 93,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3221,7 +3221,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "迷宮移動時に方向キー下を入力した時の動作を選べます。",
-    "zh": "",
+    "zh": "可选择迷宫移动中按下方向键下时的动作。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 78,
@@ -3234,8 +3234,8 @@
       "orig_bytes": 78,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3244,7 +3244,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "迷宮移動時に出るミニマップを表示するかどうか選べます。",
-    "zh": "",
+    "zh": "可选择是否显示迷宫移动时的小地图。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 81,
@@ -3257,8 +3257,8 @@
       "orig_bytes": 81,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3267,7 +3267,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ＢＧＭとＳＥの音量を方向キー左右で変更できます。",
-    "zh": "",
+    "zh": "可用左右方向键更改ＢＧＭ与ＳＥ音量。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 72,
@@ -3280,8 +3280,8 @@
       "orig_bytes": 72,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3290,7 +3290,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "設定を変更する場合はＯＫを選びます。",
-    "zh": "",
+    "zh": "要更改设置请选择ＯＫ。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -3303,8 +3303,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3313,7 +3313,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "迷宮から拠点へ帰還した時に出る拠点リザルトを表示するかどうか選べます。",
-    "zh": "",
+    "zh": "可选择从迷宫返回据点时是否显示据点结算。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 105,
@@ -3326,8 +3326,8 @@
       "orig_bytes": 105,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3336,7 +3336,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "装備変更時に装備できないアイテムを表示するかどうか選べます。",
-    "zh": "",
+    "zh": "可选择更改装备时是否显示无法装备的道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 90,
@@ -3349,8 +3349,8 @@
       "orig_bytes": 90,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3359,7 +3359,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "名前を変更します。苗字は固定です。\n文字数は５文字以内で記号は使用できません。",
-    "zh": "",
+    "zh": "更改名字。姓氏固定。\n字数需在５字以内且不可使用符号。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 115,
@@ -3374,8 +3374,8 @@
       "orig_bytes": 115,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3384,7 +3384,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "性別を変更します。\n変更できるのは主人公だけです。",
-    "zh": "",
+    "zh": "更改性别。\n仅主人公可更改。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 73,
@@ -3399,8 +3399,8 @@
       "orig_bytes": 73,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3409,7 +3409,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ビジュアルを変更します。\nシナリオの内容、イベントビジュアル、能力には影響しません。",
-    "zh": "",
+    "zh": "更改外观。\n不影响剧情内容、事件立绘与能力。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 124,
@@ -3424,8 +3424,8 @@
       "orig_bytes": 124,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3434,7 +3434,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "メインクラスを変更します。\n主人公はヴァリアントから変更できません。",
-    "zh": "",
+    "zh": "更改主职业。\n主人公无法从勇者更改。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 100,
@@ -3449,8 +3449,8 @@
       "orig_bytes": 100,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3459,7 +3459,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "転生時、サブクラスを変更します。\n主人公以外はソウルランクが５以上ないと変更できません。",
-    "zh": "",
+    "zh": "转生时更改副职业。\n主人公以外需灵魂等级达到５以上方可更改。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 130,
@@ -3474,8 +3474,8 @@
       "orig_bytes": 130,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3484,7 +3484,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "能力の元となる種族の魂を選びます。\n選んだ魂によって基礎特性値などが決まります。",
-    "zh": "",
+    "zh": "选择作为能力之源的种族之魂。\n基础属性等将由所选之魂决定。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 118,
@@ -3499,8 +3499,8 @@
       "orig_bytes": 118,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3509,7 +3509,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "魂の元型で選んだ種族の基礎特性値にボーナスポイントを配分します。\nボーナスポイントはメインクラスのレベルで決定します。",
-    "zh": "",
+    "zh": "将奖励点数分配至所选种族魂原型的基础属性中。\n奖励点数由主职业等级决定。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 175,
@@ -3524,8 +3524,8 @@
       "orig_bytes": 175,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3534,7 +3534,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "キャラクターメイキングを完了します。\n未確定の項目が残っている場合は完了することができません。",
-    "zh": "",
+    "zh": "完成角色创建。\n若仍有未确定的项目则无法完成。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 139,
@@ -3549,8 +3549,8 @@
       "orig_bytes": 139,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3559,7 +3559,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "方向キー左右でビジュアルを選択後、○ボタンで決定します。\nシナリオの内容、イベントビジュアル、能力には影響しません。",
-    "zh": "",
+    "zh": "用左右方向键选择外观后按○键确认。\n不影响剧情内容、事件立绘与能力。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 172,
@@ -3574,8 +3574,8 @@
       "orig_bytes": 172,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3584,7 +3584,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "前衛に立って仲間たちを指揮する光の守護者。\n攻守ともに優れており特別なスペルも使用できる。",
-    "zh": "",
+    "zh": "站在前排指挥同伴的光之守护者。\n攻守兼备，亦可使用特别咒语。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 133,
@@ -3599,8 +3599,8 @@
       "orig_bytes": 133,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3609,7 +3609,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "前衛での近接戦を得意とする生粋の戦士。\n強力な武器を扱い瞬間破壊力は最強。",
-    "zh": "",
+    "zh": "擅长前排近战的纯粹战士。\n使用强力武器，瞬间破坏力最强。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 109,
@@ -3624,8 +3624,8 @@
       "orig_bytes": 109,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3634,7 +3634,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "前衛で敵の攻撃から仲間を守る聖騎士。\n槍や剣を用いた攻撃も得意としている。",
-    "zh": "",
+    "zh": "在前排保护同伴免受攻击的圣骑士。\n也擅长使用枪与剑进行攻击。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 109,
@@ -3649,8 +3649,8 @@
       "orig_bytes": 109,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3659,7 +3659,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "前衛に立って異国の剣術で敵を狩る戦士。\n得意の二刀流で敵の群れを次々となぎ倒す。",
-    "zh": "",
+    "zh": "站在前排以异国剑术狩猎敌人的战士。\n以擅长的二刀流接连斩倒敌群。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 118,
@@ -3674,8 +3674,8 @@
       "orig_bytes": 118,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3684,7 +3684,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "弓による遠距離攻撃を得意とする狩人。\nトレジャーハンターとしての能力も優秀。",
-    "zh": "",
+    "zh": "擅长以弓进行远距离攻击的猎人。\n作为寻宝猎人的能力也很优秀。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 112,
@@ -3699,8 +3699,8 @@
       "orig_bytes": 112,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3709,7 +3709,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敵を攻撃するスペルに長けた魔法使い。\n非力なため、前衛に立つことは向いてない。",
-    "zh": "",
+    "zh": "擅长攻击咒语的魔法师。\n因体弱，不适合站在前排。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 115,
@@ -3724,8 +3724,8 @@
       "orig_bytes": 115,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3734,7 +3734,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "仲間を回復するスペルに長けた癒し手。\n鈍器を扱えるので前衛で戦うこともできる。",
-    "zh": "",
+    "zh": "擅长恢复同伴咒语的治愈者。\n因可使用钝器，也可在前排战斗。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 115,
@@ -3749,8 +3749,8 @@
       "orig_bytes": 115,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3759,7 +3759,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敵を状態異常にするスペルに長けた錬金術師。\nアイテムの扱いが得意でどこでも調合ができる。",
-    "zh": "",
+    "zh": "擅长赋予敌人异常状态咒语的炼金术师。\n擅长使用道具，可在任何地方调合。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 130,
@@ -3774,8 +3774,8 @@
       "orig_bytes": 130,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3784,7 +3784,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "竜の守護の下、魔物を操ることができるクラス。\n自然の力で様々な現象を起こすスペルも使える。",
-    "zh": "",
+    "zh": "在龙的守护下可操控魔物的职业。\n亦可使用借助自然之力引发各种现象的咒语。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 133,
@@ -3799,8 +3799,8 @@
       "orig_bytes": 133,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3809,7 +3809,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "サブクラスを設定しません。",
-    "zh": "",
+    "zh": "不设置副职业。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -3822,8 +3822,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3832,7 +3832,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ヒューマンの能力を秘めた元型。平均的な能力を持つ。\n＜基礎特性値：力９　知９　神９　体９　敏９　運９＞",
-    "zh": "",
+    "zh": "蕴含人类能力的原型。能力平均。\n＜基础属性：力９　知９　神９　体９　敏９　运９＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 151,
@@ -3847,8 +3847,8 @@
       "orig_bytes": 151,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3857,7 +3857,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "エルフの能力を秘めた元型。知性に秀でた後衛型。\n＜基礎特性値：力７　知１３　神９　体７　敏８　運９＞",
-    "zh": "",
+    "zh": "蕴含精灵能力的原型。知性出众的后排型。\n＜基础属性：力７　知１３　神９　体７　敏８　运９＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 148,
@@ -3872,8 +3872,8 @@
       "orig_bytes": 148,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3882,7 +3882,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ドワーフの能力を秘めた元型。力と体力に秀でた前衛型。\n＜基礎特性値：力１３　知５　神８　体１３　敏６　運７＞",
-    "zh": "",
+    "zh": "蕴含矮人能力的原型。力量与体力出众的前排型。\n＜基础属性：力１３　知５　神８　体１３　敏６　运７＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 160,
@@ -3897,8 +3897,8 @@
       "orig_bytes": 160,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3907,7 +3907,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ミグミィの能力を秘めた元型。神秘性と敏捷性に秀でた後衛型。\n＜基礎特性値：力６　知６　神１３　体６　敏１１　運１０＞",
-    "zh": "",
+    "zh": "蕴含米古米能力的原型。神秘性与敏捷出众的后排型。\n＜基础属性：力６　知６　神１３　体６　敏１１　运１０＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 172,
@@ -3922,8 +3922,8 @@
       "orig_bytes": 172,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3932,7 +3932,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ネイの能力を秘めた元型。敏捷性に秀でた前衛型。\n＜基礎特性値：力９　知７　神６　体９　敏１２　運９＞",
-    "zh": "",
+    "zh": "蕴含奈伊能力的原型。敏捷出众的前排型。\n＜基础属性：力９　知７　神６　体９　敏１２　运９＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 148,
@@ -3947,8 +3947,8 @@
       "orig_bytes": 148,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3957,7 +3957,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "フェアリーの能力を秘めた元型。敏捷性と運に秀でた後衛型。\n＜基礎特性値：力５　知９　神９　体５　敏１３　運１１＞",
-    "zh": "",
+    "zh": "蕴含妖精能力的原型。敏捷与运势出众的后排型。\n＜基础属性：力５　知９　神９　体５　敏１３　运１１＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 166,
@@ -3972,8 +3972,8 @@
       "orig_bytes": 166,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -3982,7 +3982,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "セラフの能力を秘めた元型。神の化身以外はこの魂を宿せない。\n＜基礎特性値：力１０　知１０　神１０　体１０　敏１０　運１０＞",
-    "zh": "",
+    "zh": "蕴含炽天使能力的原型。除神之化身外无法寄宿此魂。\n＜基础属性：力１０　知１０　神１０　体１０　敏１０　运１０＞",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 181,
@@ -3997,8 +3997,8 @@
       "orig_bytes": 181,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4007,7 +4007,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "武器攻撃やヴァリアント呪文のダメージに影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响武器攻击与勇者咒语的伤害。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 135,
@@ -4022,8 +4022,8 @@
       "orig_bytes": 135,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4032,7 +4032,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "最大ＭＰやウィザード呪文を中心とした各種呪文の効果に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响最大ＭＰ及以法师咒语为主的各种咒语效果。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 156,
@@ -4047,8 +4047,8 @@
       "orig_bytes": 156,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4057,7 +4057,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "最大ＭＰやヒーラー呪文を中心とした各種呪文の効果に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响最大ＭＰ及以治愈咒语为主的各种咒语效果。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 153,
@@ -4072,8 +4072,8 @@
       "orig_bytes": 153,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4082,7 +4082,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "最大ＨＰや防御に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响最大ＨＰ与防御。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 102,
@@ -4097,8 +4097,8 @@
       "orig_bytes": 102,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4107,7 +4107,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "命中や戦闘の行動順に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响命中与战斗行动顺序。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 108,
@@ -4122,8 +4122,8 @@
       "orig_bytes": 108,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4132,7 +4132,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "宝箱の中身や一部呪文の効果など様々な箇所に影響。\n［○ボタン：特性値＋１　×ボタン：特性値－１］",
-    "zh": "",
+    "zh": "影响宝箱内容与部分咒语效果等各种方面。\n［○键：属性＋１　×键：属性－１］",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 141,
@@ -4147,8 +4147,8 @@
       "orig_bytes": 141,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4157,7 +4157,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "現状のボーナスポイントの配分で特性値を確定します。\nボーナスポイントを全て配分していないと完了できません。",
-    "zh": "",
+    "zh": "按当前奖励点数分配确认属性。\n必须分配完所有奖励点数才能完成。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 157,
@@ -4172,8 +4172,8 @@
       "orig_bytes": 157,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4182,7 +4182,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "装備を変更します。この行動でターンは消費しません。",
-    "zh": "",
+    "zh": "更改装备。此行动不消耗回合。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 75,
@@ -4195,8 +4195,8 @@
       "orig_bytes": 75,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4205,7 +4205,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "使用者以外のＭＰを完全に回復する。",
-    "zh": "",
+    "zh": "完全恢复使用者以外的ＭＰ。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4218,8 +4218,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4228,7 +4228,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "全員の状態とＨＰがすべて回復する。",
-    "zh": "",
+    "zh": "完全恢复全员的状态与ＨＰ。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4241,8 +4241,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4251,7 +4251,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルを無効化する障壁が出現する。",
-    "zh": "",
+    "zh": "出现使咒语无效的屏障。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4264,8 +4264,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4274,7 +4274,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "特殊攻撃を無効化する障壁が出現する。",
-    "zh": "",
+    "zh": "出现使特殊攻击无效的屏障。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 54,
@@ -4287,8 +4287,8 @@
       "orig_bytes": 54,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4297,7 +4297,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "隊全員の回避が増大する。",
-    "zh": "",
+    "zh": "全队回避大幅提升。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -4310,8 +4310,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4320,7 +4320,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "隊全員のスペル効果が強化される。",
-    "zh": "",
+    "zh": "全队咒语效果强化。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -4333,8 +4333,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4343,7 +4343,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "神秘の力でユニオンゲージが溜まる。",
-    "zh": "",
+    "zh": "凭借神秘之力积蓄联合槽。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4356,8 +4356,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4366,7 +4366,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "方向キー：カーソル移動",
-    "zh": "",
+    "zh": "方向键：移动光标",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -4379,8 +4379,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4389,7 +4389,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "これまでに取得したアイテムの情報を見る事ができます。",
-    "zh": "",
+    "zh": "可查看迄今为止取得的道具信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 78,
@@ -4402,8 +4402,8 @@
       "orig_bytes": 78,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4412,7 +4412,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "これまでに遭遇したモンスターの情報を見る事ができます。",
-    "zh": "",
+    "zh": "可查看迄今为止遭遇的怪物信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 81,
@@ -4425,8 +4425,8 @@
       "orig_bytes": 81,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4435,7 +4435,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "これまでに探索した迷宮の地図を見る事ができます。",
-    "zh": "",
+    "zh": "可查看迄今为止探索的迷宫地图。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 72,
@@ -4448,8 +4448,8 @@
       "orig_bytes": 72,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4458,7 +4458,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "これまでの戦歴を見る事ができます。",
-    "zh": "",
+    "zh": "可查看迄今为止的战绩。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4471,8 +4471,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4481,7 +4481,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "使命の遂行に役立つ、様々な情報を確認できます。",
-    "zh": "",
+    "zh": "可确认有助于完成使命的各种信息。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 69,
@@ -4494,8 +4494,8 @@
       "orig_bytes": 69,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4504,7 +4504,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰がスペルを使用しますか？",
-    "zh": "",
+    "zh": "由谁使用咒语？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -4517,8 +4517,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4527,7 +4527,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敵に攻撃します。レンジの長い武器を装備すれば、後列にも攻撃できます。",
-    "zh": "",
+    "zh": "攻击敌人。装备长射程武器即可攻击后排。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 102,
@@ -4540,8 +4540,8 @@
       "orig_bytes": 102,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4550,7 +4550,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敵の攻撃を防御します。回避率も上がります。",
-    "zh": "",
+    "zh": "防御敌人攻击。回避率也会提升。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 63,
@@ -4563,8 +4563,8 @@
       "orig_bytes": 63,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4573,7 +4573,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルを使用します。スペルなら後列にも攻撃もできます。",
-    "zh": "",
+    "zh": "使用咒语。咒语也可攻击后排。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 81,
@@ -4586,8 +4586,8 @@
       "orig_bytes": 81,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4596,7 +4596,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "敵から逃走を試みます。",
-    "zh": "",
+    "zh": "尝试从敌人处逃走。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 33,
@@ -4609,8 +4609,8 @@
       "orig_bytes": 33,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4619,7 +4619,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "ユニオンスキルを使用します。",
-    "zh": "",
+    "zh": "使用联合技能。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -4632,8 +4632,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4642,7 +4642,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "呪いを解かずに宝箱を開きます。",
-    "zh": "",
+    "zh": "不解除诅咒直接打开宝箱。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 45,
@@ -4655,8 +4655,8 @@
       "orig_bytes": 45,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4665,7 +4665,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペルもしくはアイテムを使用して呪いを解きます。",
-    "zh": "",
+    "zh": "使用咒语或道具解除诅咒。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 72,
@@ -4678,8 +4678,8 @@
       "orig_bytes": 72,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4688,7 +4688,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "呪いの宝箱を開けずに立ち去ります。",
-    "zh": "",
+    "zh": "不打开诅咒宝箱直接离开。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4701,8 +4701,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4711,7 +4711,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "スペル「リファイン」または「クリーンカース」を使用します。",
-    "zh": "",
+    "zh": "使用咒语「净化」或「解咒」。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 87,
@@ -4724,8 +4724,8 @@
       "orig_bytes": 87,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4734,7 +4734,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "アイテム「宝箱の鍵」を使用します。",
-    "zh": "",
+    "zh": "使用道具「宝箱钥匙」。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4747,8 +4747,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4757,7 +4757,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰がこじ開けますか？",
-    "zh": "",
+    "zh": "由谁撬开？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 30,
@@ -4770,8 +4770,8 @@
       "orig_bytes": 30,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4780,7 +4780,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "購入するアイテムを選択して下さい。",
-    "zh": "",
+    "zh": "请选择要购买的道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4793,8 +4793,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4803,7 +4803,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "売却するアイテムを選択して下さい。",
-    "zh": "",
+    "zh": "请选择要出售的道具。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 51,
@@ -4816,8 +4816,8 @@
       "orig_bytes": 51,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4826,7 +4826,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰を呼びますか？",
-    "zh": "",
+    "zh": "要叫谁？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 24,
@@ -4839,8 +4839,8 @@
       "orig_bytes": 24,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4849,7 +4849,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰のプロフィールを見ますか？",
-    "zh": "",
+    "zh": "要查看谁的资料？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -4862,8 +4862,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4872,7 +4872,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰の状態を確認しますか？",
-    "zh": "",
+    "zh": "要确认谁的状态？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -4885,8 +4885,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4895,7 +4895,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "クエスト内容を確認し、受領や報告ができます。《ＬＲ：タブ切替》",
-    "zh": "",
+    "zh": "可确认任务内容，进行接取与报告。《ＬＲ：切换标签》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 93,
@@ -4908,8 +4908,8 @@
       "orig_bytes": 93,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4918,7 +4918,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "クエストを選んで決定すると、進行状況を確認できます。《ＬＲ：タブ切替》",
-    "zh": "",
+    "zh": "选择任务并确认即可查看进行情况。《ＬＲ：切换标签》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 105,
@@ -4931,8 +4931,8 @@
       "orig_bytes": 105,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4941,7 +4941,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "どの項目を確認しますか？",
-    "zh": "",
+    "zh": "要确认哪一项？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -4954,8 +4954,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4964,7 +4964,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰の装備を変更しますか？",
-    "zh": "",
+    "zh": "要更改谁的装备？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -4977,8 +4977,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -4987,7 +4987,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "《左右キー：桁の移動 / 上下キー：金額の入力》",
-    "zh": "",
+    "zh": "《左右键：移动位数 / 上下键：输入金额》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 66,
@@ -5000,8 +5000,8 @@
       "orig_bytes": 66,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5010,7 +5010,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "移動先を選択し、決定して下さい。《方向キー：カーソル移動》",
-    "zh": "",
+    "zh": "请选择移动目的地并确认。《方向键：移动光标》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 87,
@@ -5023,8 +5023,8 @@
       "orig_bytes": 87,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5033,7 +5033,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "隊に入る生徒を選択して下さい。隊のメンバーの並び順の変更もできます。",
-    "zh": "",
+    "zh": "请选择编入队伍的学徒。也可更改队员顺序。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 102,
@@ -5046,8 +5046,8 @@
       "orig_bytes": 102,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5056,7 +5056,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "習得できるスキルの一覧です。灰色のものは未習得。",
-    "zh": "",
+    "zh": "可习得的技能一览。灰色为未习得。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 72,
@@ -5069,8 +5069,8 @@
       "orig_bytes": 72,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5079,7 +5079,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "習得できるユニオンスキルの一覧です。灰色のものは未習得。《ＬＲ：タブ切替》",
-    "zh": "",
+    "zh": "可习得的联合技能一览。灰色为未习得。《ＬＲ：切换标签》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 111,
@@ -5092,8 +5092,8 @@
       "orig_bytes": 111,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5102,7 +5102,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "習得できるスペルの一覧です。灰色のものは未習得。《ＬＲ：タブ切替》",
-    "zh": "",
+    "zh": "可习得的咒语一览。灰色为未习得。《ＬＲ：切换标签》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 99,
@@ -5115,8 +5115,8 @@
       "orig_bytes": 99,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5125,7 +5125,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "各クラスのレベルの一覧です。",
-    "zh": "",
+    "zh": "各职业等级一览。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -5138,8 +5138,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5148,7 +5148,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰が「リファイン」または「クリーンカース」を使いますか？",
-    "zh": "",
+    "zh": "由谁使用「净化」或「解咒」？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 84,
@@ -5161,8 +5161,8 @@
       "orig_bytes": 84,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5171,7 +5171,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "隊の並び順を決定して下さい。",
-    "zh": "",
+    "zh": "请决定队伍顺序。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -5184,8 +5184,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5194,7 +5194,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "使用するスペルを選択して下さい。《ＬＲ：タブ切替》",
-    "zh": "",
+    "zh": "请选择要使用的咒语。《ＬＲ：切换标签》",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 75,
@@ -5207,8 +5207,8 @@
       "orig_bytes": 75,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5217,7 +5217,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰にスペルを使いますか？",
-    "zh": "",
+    "zh": "要对谁使用咒语？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 36,
@@ -5230,8 +5230,8 @@
       "orig_bytes": 36,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5240,7 +5240,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "誰にアイテムを使いますか？",
-    "zh": "",
+    "zh": "要对谁使用道具？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 39,
@@ -5253,8 +5253,8 @@
       "orig_bytes": 39,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5263,7 +5263,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "使用するスキルを選択して下さい。",
-    "zh": "",
+    "zh": "请选择要使用的技能。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 48,
@@ -5276,8 +5276,8 @@
       "orig_bytes": 48,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5286,7 +5286,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "どのモンスターを帰しますか？",
-    "zh": "",
+    "zh": "要让哪只怪物回去？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 42,
@@ -5299,8 +5299,8 @@
       "orig_bytes": 42,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5309,7 +5309,7 @@
     "source_file": "decrypted/eboot.bin",
     "category": "eboot_ui",
     "jp": "サインアウトされました。\n再度サインインしますか？",
-    "zh": "",
+    "zh": "已注销登录。\n是否重新登录？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": 73,
@@ -5324,8 +5324,8 @@
       "orig_bytes": 73,
       "is_likely_debug": false
     },
-    "translation_status": "pending_translation",
-    "review_status": "pending_translation",
+    "translation_status": "translated",
+    "review_status": "needs_review",
     "review_flags": []
   },
   {
@@ -5334,7 +5334,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_header",
     "jp": "蒼き翼のシュバリエ",
-    "zh": "",
+    "zh": "苍翼的骑士",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5345,7 +5345,7 @@
     "meta": {
       "xml_tag": "title-name"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5357,7 +5357,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_header",
     "jp": "蒼き翼のシュバリエ トロフィーセット",
-    "zh": "",
+    "zh": "苍翼的骑士 奖杯集",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5368,7 +5368,7 @@
     "meta": {
       "xml_tag": "title-detail"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5380,7 +5380,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "蒼き翼のシュバリエ",
-    "zh": "",
+    "zh": "苍翼的骑士",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5393,7 +5393,7 @@
       "field": "name",
       "ttype": "P"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5405,7 +5405,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "蒼き翼のシュバリエの全トロフィーを取得しました。ここまで遊んでくれてありがとうございます！",
-    "zh": "",
+    "zh": "获得了苍翼的骑士的全部奖杯。感谢你游玩至此！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5418,7 +5418,7 @@
       "field": "detail",
       "ttype": "P"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5430,7 +5430,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "初めての生徒",
-    "zh": "",
+    "zh": "第一位学徒",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5443,7 +5443,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5455,7 +5455,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "最初の生徒が仲間に加わりました。長い戦いの始まりです。",
-    "zh": "",
+    "zh": "第一位学徒加入了队伍。漫长的战斗就此开始。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5468,7 +5468,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5480,7 +5480,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "天駆ける城の復活",
-    "zh": "",
+    "zh": "翱翔天际之城的复活",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5493,7 +5493,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5505,7 +5505,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ロンドエールを手に入れました。円卓の騎士の伝説が蘇ります。",
-    "zh": "",
+    "zh": "获得了隆德艾尔。圆桌骑士的传说得以复苏。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5518,7 +5518,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5530,7 +5530,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "不死鳥のかけら",
-    "zh": "",
+    "zh": "不死鸟碎片",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5543,7 +5543,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5555,7 +5555,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "最初のリーアリスを解放しました。フェニックスの力を取り戻すに残りのリーアリスを探しましょう。",
-    "zh": "",
+    "zh": "解放了第一个莉亚里斯。为了重获凤凰之力，去寻找剩余的莉亚里斯吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5568,7 +5568,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5580,7 +5580,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "集う円卓の生徒達",
-    "zh": "",
+    "zh": "齐聚的圆桌学徒们",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5593,7 +5593,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5605,7 +5605,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "生徒の数が９人になりました。後は絆を深めるだけです。",
-    "zh": "",
+    "zh": "学徒数量达到了９人。接下来只需加深羁绊。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5618,7 +5618,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5630,7 +5630,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "深まる絆",
-    "zh": "",
+    "zh": "加深的羁绊",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5643,7 +5643,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5655,7 +5655,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "いずれかの生徒のソウルランクを５に上げました。サブクラスを活用してみましょう。",
-    "zh": "",
+    "zh": "将任意一位学徒的灵魂等级提升到了５。试着善用副职业吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5668,7 +5668,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5680,7 +5680,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "竜の子との遭遇",
-    "zh": "",
+    "zh": "与龙之子的遭遇",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5693,7 +5693,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5705,7 +5705,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "魔王のしもべと化したオル=ペイデと遭遇しました。はたして救う事ができるでしょうか？",
-    "zh": "",
+    "zh": "遭遇了沦为魔王仆从的奥尔=佩德。究竟能否拯救他呢？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5718,7 +5718,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5730,7 +5730,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "伝説のシュバリエユース",
-    "zh": "",
+    "zh": "传说的骑士之剑",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5743,7 +5743,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5755,7 +5755,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "クラゼリオスとクランナリンを入手しました。しかしまだ伝説の武器は輝きを取り戻していません。",
-    "zh": "",
+    "zh": "获得了克拉泽利奥斯与克兰纳林。但传说武器尚未恢复光辉。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5768,7 +5768,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5780,7 +5780,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "闇を切り裂く希望",
-    "zh": "",
+    "zh": "斩开黑暗的希望",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5793,7 +5793,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5805,7 +5805,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "精霊神の力で闇のヴェールを突破しました。ここから先は敵の本拠地です。",
-    "zh": "",
+    "zh": "借由精灵神之力突破了黑暗之幕。前面就是敌人的据点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5818,7 +5818,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5830,7 +5830,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "純白の乙女たち",
-    "zh": "",
+    "zh": "纯白的少女们",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5843,7 +5843,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5855,7 +5855,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "生徒たちがシュバリエの力に目覚めました。決戦の時は近い…",
-    "zh": "",
+    "zh": "学徒们觉醒了骑士之力。决战时刻已近……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5868,7 +5868,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5880,7 +5880,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "取り戻した平和",
-    "zh": "",
+    "zh": "重夺的和平",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5893,7 +5893,7 @@
       "field": "name",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5905,7 +5905,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "魔王オル＝オーマを倒してエンディングを迎えました。百年越しの勝利です。",
-    "zh": "",
+    "zh": "击败魔王奥尔＝奥玛并迎来结局。这是跨越百年的胜利。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5918,7 +5918,7 @@
       "field": "detail",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5930,7 +5930,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "最後の生徒",
-    "zh": "",
+    "zh": "最后一位学徒",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5943,7 +5943,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5955,7 +5955,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "最後の生徒が加わりました。ビシバシと鍛えてあげましょう。",
-    "zh": "",
+    "zh": "最后一位学徒加入了队伍。好好严格锻炼他们吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5968,7 +5968,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -5980,7 +5980,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "永遠の絆",
-    "zh": "",
+    "zh": "永恒的羁绊",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -5993,7 +5993,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6005,7 +6005,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "いずれかの生徒のソウルランクを１０に上げました。更に仲良くなるとプレゼントがもらえるかもしれません。",
-    "zh": "",
+    "zh": "将任意一位学徒的灵魂等级提升到了１０。关系更好或许能收到礼物。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6018,7 +6018,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6030,7 +6030,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "冥府の王の覚醒",
-    "zh": "",
+    "zh": "冥府之王的觉醒",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6043,7 +6043,7 @@
       "field": "name",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6055,7 +6055,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "冥府の王を倒しました。蘇ったらまた倒してやりましょう。",
-    "zh": "",
+    "zh": "击败了冥府之王。等他复活后再击败他吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6068,7 +6068,7 @@
       "field": "detail",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6080,7 +6080,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "竜を倒せし者",
-    "zh": "",
+    "zh": "屠龙之人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6093,7 +6093,7 @@
       "field": "name",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6105,7 +6105,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "神の座をクリアしました。しかしあなたはまだオブリスの本当の力を知らない…",
-    "zh": "",
+    "zh": "通关了神之座。但你仍未见识到奥布里斯真正的力量……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6118,7 +6118,7 @@
       "field": "detail",
       "ttype": "G"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6130,7 +6130,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "試練を越えし者",
-    "zh": "",
+    "zh": "跨越试炼之人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6143,7 +6143,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6155,7 +6155,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "特殊訓練「人」を達成しました。それは百年前の「もしも」の可能性…",
-    "zh": "",
+    "zh": "完成了特殊训练「人」。那是百年前的「如果」之可能……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6168,7 +6168,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6180,7 +6180,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "隠された武器庫",
-    "zh": "",
+    "zh": "隐藏的武器库",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6193,7 +6193,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6205,7 +6205,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "エセルガルドの隠された武器庫の財宝を発見しました。",
-    "zh": "",
+    "zh": "发现了艾塞尔加德隐藏武器库的财宝。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6218,7 +6218,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6230,7 +6230,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "アマイノダイスキ♪",
-    "zh": "",
+    "zh": "最喜欢甜的♪",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6243,7 +6243,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6255,7 +6255,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "ムカブにチョコレートを与えました。クロイカタマリ、ダイスキ！",
-    "zh": "",
+    "zh": "给了穆卡布巧克力。最喜欢黑块块了！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6268,7 +6268,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6280,7 +6280,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "さまよえる太古の精霊",
-    "zh": "",
+    "zh": "徘徊的太古精灵",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6293,7 +6293,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6305,7 +6305,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "エルダーウィスプを倒しました。稀に貴重な宝石を落とす事があるそうです。",
-    "zh": "",
+    "zh": "击败了长老鬼火。据说偶尔会掉落贵重宝石。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6318,7 +6318,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6330,7 +6330,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "ゴブリンハンター",
-    "zh": "",
+    "zh": "哥布林猎人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6343,7 +6343,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6355,7 +6355,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "フューミ渓谷のトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了芙米溪谷的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6368,7 +6368,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6380,7 +6380,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "深緑を駆ける狩人",
-    "zh": "",
+    "zh": "驰骋深绿的猎人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6393,7 +6393,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6405,7 +6405,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "モルロックのトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了摩洛克的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6418,7 +6418,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6430,7 +6430,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "祭殿の守護者",
-    "zh": "",
+    "zh": "祭殿的守护者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6443,7 +6443,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6455,7 +6455,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "イーンシリンのトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了因西林的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6468,7 +6468,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6480,7 +6480,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "死者にやすらぎを",
-    "zh": "",
+    "zh": "愿死者安息",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6493,7 +6493,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6505,7 +6505,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "エセルガルドのトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了艾塞尔加德的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6518,7 +6518,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6530,7 +6530,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "廃坑の制圧者",
-    "zh": "",
+    "zh": "废坑压制者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6543,7 +6543,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6555,7 +6555,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "バルハール大坑道のトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了巴尔哈尔大坑道的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6568,7 +6568,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6580,7 +6580,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "海底の覇者",
-    "zh": "",
+    "zh": "海底霸者",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6593,7 +6593,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6605,7 +6605,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "エスリンの神殿のトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了艾斯林神殿的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6618,7 +6618,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6630,7 +6630,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "道が無ければ切り開け",
-    "zh": "",
+    "zh": "无路便辟开",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6643,7 +6643,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6655,7 +6655,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "死者の道のトラップポイントを全て制圧しました。",
-    "zh": "",
+    "zh": "压制了死者之道的全部陷阱点。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6668,7 +6668,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6680,7 +6680,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "許すまじ魔物ども",
-    "zh": "",
+    "zh": "不可饶恕的魔物们",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6693,7 +6693,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6705,7 +6705,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "討伐クエストのランク９にしました。闇の魔物どもにかける慈悲はなし！",
-    "zh": "",
+    "zh": "将讨伐任务升至等级９。对黑暗魔物绝不留情！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6718,7 +6718,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6730,7 +6730,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "炉の達人",
-    "zh": "",
+    "zh": "熔炉达人",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6743,7 +6743,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6755,7 +6755,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "強化クエストのランク９にしました。高性能な武具ほど強化の加護を大きく受けるようです。",
-    "zh": "",
+    "zh": "将强化任务升至等级９。越高性能的武具越能获得强化的加护。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6768,7 +6768,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6780,7 +6780,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "神殺しの斧",
-    "zh": "",
+    "zh": "弑神之斧",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6793,7 +6793,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6805,7 +6805,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "バールスレイヤーを手に入れました。「神殺しの斧」という名にふさわしい威力です。",
-    "zh": "",
+    "zh": "获得了巴尔屠戮者。名副其实的「弑神之斧」之威力。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6818,7 +6818,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6830,7 +6830,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "千年の刻を越えた究極の味",
-    "zh": "",
+    "zh": "跨越千年时光的究极美味",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6843,7 +6843,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6855,7 +6855,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "神歴納豆を手に入れました。納豆への愛が極まっています。",
-    "zh": "",
+    "zh": "获得了神历纳豆。对纳豆的爱达到了极致。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6868,7 +6868,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6880,7 +6880,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "妖刀村正",
-    "zh": "",
+    "zh": "妖刀村正",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6893,7 +6893,7 @@
       "field": "name",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6905,7 +6905,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "村正を手に入れてロンドエールへ持ち帰りました。伝説の妖刀で敵を一刀両断しましょう。",
-    "zh": "",
+    "zh": "获得了村正并带回隆德艾尔。用传说妖刀将敌人一刀两断吧。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6918,7 +6918,7 @@
       "field": "detail",
       "ttype": "S"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6930,7 +6930,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "村正を超えたもの",
-    "zh": "",
+    "zh": "超越村正之物",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6943,7 +6943,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6955,7 +6955,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "大村正を手に入れてロンドエールへ持ち帰りました。その強運には感服するばかりです。",
-    "zh": "",
+    "zh": "获得了大村正并带回隆德艾尔。令人折服的强运。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6968,7 +6968,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -6980,7 +6980,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "好きで堪らないんだろう？",
-    "zh": "",
+    "zh": "你最喜欢这个吧？",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -6993,7 +6993,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -7005,7 +7005,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "生徒に大好物の食事を食べさせました。生徒の心と胃袋をわしづかみにする姿は「食卓の騎士」と呼ぶに相応しいでしょう。",
-    "zh": "",
+    "zh": "让学徒吃了最喜欢的料理。牢牢抓住学徒的心与胃，无愧于「餐桌骑士」之名。",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -7018,7 +7018,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -7030,7 +7030,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_name",
     "jp": "四の五の言わずに食べろ！",
-    "zh": "",
+    "zh": "别废话快吃！",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -7043,7 +7043,7 @@
       "field": "name",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
@@ -7055,7 +7055,7 @@
     "source_file": "sce_sys/trophy/NPWR18000_00/TROPHY.TRP/TROP.SFM",
     "category": "trophy_detail",
     "jp": "生徒に大嫌いな食事を食べさせました。イジメはほどほどに…",
-    "zh": "",
+    "zh": "让学徒吃了最讨厌的料理。欺负要适可而止……",
     "speaker": "",
     "encoding": "utf-8",
     "max_bytes": null,
@@ -7068,7 +7068,7 @@
       "field": "detail",
       "ttype": "B"
     },
-    "translation_status": "pending_translation",
+    "translation_status": "translated",
     "review_status": "needs_review",
     "review_flags": [
       "extract_only"
