@@ -13337,7 +13337,7 @@
     "source_file": "event_script.dat",
     "category": "dialogue",
     "jp": "あたし、 @0r来栖　アンナ @0r（くるす・あんな）。",
-    "zh": "我叫 @0r来栖　安娜 @0r（くるす・あんな）。",
+    "zh": "我叫 @0r来栖　安娜 @0r。",
     "speaker": "アンナ",
     "encoding": "cp932",
     "max_bytes": null,

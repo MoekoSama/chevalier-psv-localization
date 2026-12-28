@@ -5459,7 +5459,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "戦術の幅も広がりますね。",
-    "zh": "战术の幅也会随之拓宽呢。",
+    "zh": "战术的选择面也会随之拓宽呢。",
     "speaker": "@y11",
     "encoding": "cp932",
     "max_bytes": null,
