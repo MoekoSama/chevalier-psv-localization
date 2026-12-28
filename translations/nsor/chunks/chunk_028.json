@@ -6622,7 +6622,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "文字盤には@3r聖暦@-1r・@3r魔暦@-1r・@3r神暦@-1rと",
-    "zh": "表盘上分别刻着@3r圣历@-1r・@3r魔历@-1r・@3r神历@-1r",
+    "zh": "表盘上分别刻着@3r圣历@-1r·@3r魔历@-1r·@3r神历@-1r",
     "speaker": "@y6",
     "encoding": "cp932",
     "max_bytes": null,

@@ -12845,7 +12845,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "光なる騎士@3r@y0・ランドライト@-1rの墓",
-    "zh": "光之骑士@3r@y0・兰德莱特@-1r之墓",
+    "zh": "光之骑士@3r@y0·兰德莱特@-1r之墓",
     "speaker": "扉の銘文",
     "encoding": "cp932",
     "max_bytes": null,

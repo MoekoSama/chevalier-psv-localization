@@ -7397,7 +7397,7 @@
     "source_file": "event_script.dat",
     "category": "dialogue",
     "jp": "ただし、転職後のＨＰ・ＭＰには、",
-    "zh": "不过，转职后的HP・MP，",
+    "zh": "不过，转职后的HP·MP，",
     "speaker": "リウ",
     "encoding": "cp932",
     "max_bytes": null,

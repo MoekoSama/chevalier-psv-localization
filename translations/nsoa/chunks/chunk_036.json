@@ -1642,7 +1642,7 @@
     "source_file": "event_script.dat",
     "category": "dialogue",
     "jp": " @0r軽刃 @0r・ @0r重刃 @0rの心得がある。",
-    "zh": " @0r轻刃 @0r・ @0r重刃 @0r的心得。",
+    "zh": " @0r轻刃 @0r· @0r重刃 @0r的心得。",
     "speaker": "ギリウス",
     "encoding": "cp932",
     "max_bytes": null,

@@ -499,7 +499,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "@y6・フィンブルタール。",
-    "zh": "@y6・芬布尔塔尔。",
+    "zh": "@y6·芬布尔塔尔。",
     "speaker": "@y11",
     "encoding": "cp932",
     "max_bytes": null,

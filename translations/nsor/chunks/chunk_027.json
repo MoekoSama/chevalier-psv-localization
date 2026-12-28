@@ -9001,7 +9001,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "兄、@y6・フィンブルタール。",
-    "zh": "兄长，@y6・芬布尔塔尔。",
+    "zh": "兄长，@y6·芬布尔塔尔。",
     "speaker": "@y6",
     "encoding": "cp932",
     "max_bytes": null,

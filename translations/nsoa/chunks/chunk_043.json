@@ -167,7 +167,7 @@
     "source_file": "table_tablepack.dat/item.dat",
     "category": "table_item_desc",
     "jp": "ぼんやりと光る蝶の鱗粉\n使用：未鑑定・呪い状態の\n　　　アイテムを鑑定する",
-    "zh": "散发微光的蝴蝶鳞粉\n使用：鉴定未鉴定・诅咒状态的\n　　　道具",
+    "zh": "散发微光的蝴蝶鳞粉\n使用：鉴定未鉴定·诅咒状态的\n　　　道具",
     "speaker": "",
     "encoding": "cp932",
     "max_bytes": 109,

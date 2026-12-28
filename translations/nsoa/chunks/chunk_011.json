@@ -6828,7 +6828,7 @@
     "source_file": "event_script.dat",
     "category": "dialogue",
     "jp": "（キャラクターの切り替えは［Ｌ・Ｒ］）",
-    "zh": "（切换角色按［Ｌ・Ｒ］）",
+    "zh": "（切换角色按［Ｌ·Ｒ］）",
     "speaker": "装備の仕方",
     "encoding": "cp932",
     "max_bytes": null,

@@ -5036,7 +5036,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "@4r道具：不死鳥の涙@-1r・@4r道具：不死鳥の尾羽@-1rを",
-    "zh": "获得了@4r道具：不死鸟之泪@-1r・@4r道具：不死鸟之尾羽@-1r！",
+    "zh": "获得了@4r道具：不死鸟之泪@-1r·@4r道具：不死鸟之尾羽@-1r！",
     "speaker": "",
     "encoding": "cp932",
     "max_bytes": null,

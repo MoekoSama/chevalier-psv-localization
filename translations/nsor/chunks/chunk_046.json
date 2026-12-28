@@ -10367,7 +10367,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "我は@y5・クライス・グロムバルク！",
-    "zh": "我乃@y5・克莱斯・格罗姆巴尔克！",
+    "zh": "我乃@y5·克莱斯·格罗姆巴尔克！",
     "speaker": "@y5",
     "encoding": "cp932",
     "max_bytes": null,

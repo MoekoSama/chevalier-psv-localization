@@ -2213,7 +2213,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "@3r@y9・セーリュー@-1rです。",
-    "zh": "@3r@y9・塞琉@-1r。",
+    "zh": "@3r@y9·塞琉@-1r。",
     "speaker": "@y11",
     "encoding": "cp932",
     "max_bytes": null,

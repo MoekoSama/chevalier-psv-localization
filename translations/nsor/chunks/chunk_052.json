@@ -5268,7 +5268,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "@3r【精霊討伐ランク１】@-1r・@3r【不死討伐ランク１】@-1r",
-    "zh": "@3r【精灵讨伐等级１】@-1r・@3r【不死讨伐等级１】@-1r",
+    "zh": "@3r【精灵讨伐等级１】@-1r·@3r【不死讨伐等级１】@-1r",
     "speaker": "",
     "encoding": "cp932",
     "max_bytes": null,

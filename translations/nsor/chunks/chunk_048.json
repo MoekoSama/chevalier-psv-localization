@@ -461,7 +461,7 @@
     "source_file": "nsor/event_script.dat",
     "category": "dialogue",
     "jp": "@3r【獣人討伐ランク１】@-1r・@3r【生物討伐ランク１】@-1r",
-    "zh": "@3r【兽人讨伐等级１】@-1r・@3r【生物讨伐等级１】@-1r",
+    "zh": "@3r【兽人讨伐等级１】@-1r·@3r【生物讨伐等级１】@-1r",
     "speaker": "",
     "encoding": "cp932",
     "max_bytes": null,
